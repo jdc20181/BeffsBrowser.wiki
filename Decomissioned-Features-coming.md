@@ -12,6 +12,6 @@ These features are being discontinued for many reasons:
 These features are:
 
  - BeffsFilterBrowser
- -BeffsEasyLogin
+ - BeffsEasyLogin
 
 This list will be updated daily as I decide what is useful and not useful, if you disagree and can prove a good reason to keep any of the above features please create a issue, I will listen to each and everyone!
