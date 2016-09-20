@@ -1,1 +1,1 @@
- .
+Flash is not supported in BeffsBrowser due to 1) Compatibility 2) Security 3) Because most browsers are putting it out of their browser. 
