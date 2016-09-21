@@ -10,4 +10,4 @@ If you have one you would like to see added request it!*
 
 Release is scheduled for sometime in Early october 2016. 
 
-* Yahoo Search can't be added at this time due to how the engine works. I appologize if this is your favorite engine but it isn't possible.
+*Yahoo Search can't be added at this time due to how the engine works. I appologize if this is your favorite engine but it isn't possible.
