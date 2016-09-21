@@ -3,7 +3,7 @@
  - Some features are decommisioned. 
  - A few bugs have been squashed. 
  - Added more Default search engine sites. 
-
+ - UI Tweaks.
 Added: Ask.com And AolSearch.
 
 If you have one you would like to see added request it!*
