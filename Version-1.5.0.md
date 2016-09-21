@@ -4,6 +4,6 @@
  - A few bugs have been squashed. 
  - Added more Default search engine sites. 
 
-Yahoo, AOL, WebSearch, and Ask.com  If you have one you would like to see added request it!
+Yahoo, AOL, and Ask.com  If you have one you would like to see added request it!
 
 Release is scheduled for sometime in Early october 2016. 
