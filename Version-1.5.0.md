@@ -3,4 +3,4 @@
  - Some features are decommisioned. 
  - A few bugs have been squashed. 
  
-Release is scheduled for sometime in october 2016. 
+Release is scheduled for sometime in Early october 2016. 
