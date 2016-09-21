@@ -4,6 +4,10 @@
  - A few bugs have been squashed. 
  - Added more Default search engine sites. 
 
- AOL, and Ask.com  If you have one you would like to see added request it!
+Added: Ask.com And AolSearch.
+
+If you have one you would like to see added request it!*
 
 Release is scheduled for sometime in Early october 2016. 
+
+* Yahoo Search can't be added at this time due to how the engine works. I appologize if this is your favorite engine but it isn't possible.
