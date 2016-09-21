@@ -3,8 +3,8 @@
  - Some features are decommisioned. 
  - A few bugs have been squashed. 
  - UI Tweaks.
- - Added more Default search engine sites. 
- - Decomissioned Features are marked (see <a href="https://github.com/jdc20181/BeffsBrowser/wiki/Decomissioned-Features-coming">The Full List</a>
+ - Decomissioned Features are marked (see <a href="https://github.com/jdc20181/BeffsBrowser/wiki/Decomissioned-Features-coming">The Full List</a>)
+- Added more Default search engine sites. 
 Added: Ask.com And AolSearch.
 
 If you have one you would like to see added request it!*
