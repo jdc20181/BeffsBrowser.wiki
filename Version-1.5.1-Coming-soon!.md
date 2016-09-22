@@ -23,3 +23,5 @@ Ctrl + Tab = New tab
 Ctrl + X = Refresh
 
 Ctrl + E = Stop
+
+Ctrl + F = FullScreen
