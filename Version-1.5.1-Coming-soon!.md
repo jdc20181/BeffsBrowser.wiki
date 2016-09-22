@@ -25,3 +25,5 @@ Ctrl + X = Refresh
 Ctrl + E = Stop
 
 Ctrl + F = FullScreen
+
+Ctrl + Shift + E = Exit FullScreen
