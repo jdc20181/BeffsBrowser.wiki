@@ -27,3 +27,7 @@ Ctrl + E = Stop
 Ctrl + F = FullScreen
 
 Ctrl + Shift + E = Exit FullScreen
+
+#Release Date
+
+Scheduled for sometime in late October/ Early November
