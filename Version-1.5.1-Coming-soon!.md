@@ -1,10 +1,15 @@
+*BeffsBrowser Additions*
  - Adding Shortcuts (see below)
+
+*Fixes or Tweaks*
 
  - UI adjustments
 
  - Removing access to decomissioned features. 
 
- 
+*Hangman*
+
+- Added more words. 
 
 #ShortCuts!
 
