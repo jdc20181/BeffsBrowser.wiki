@@ -30,4 +30,12 @@ And you can keep or remove the tool bar above the browsing toolbar (where the na
 
 Due to the extent of the task it is to change a UI this much, I will only be slowly able to add the features - you can use the "Preview New UI" coming in Version 1.5.2 I will have the Buttons there then and so forth. Again, it will take hours to program this into BeffsBrowser and make it a centerpiece of the whole program
 
-The preview is not perminant, nor will it change the look of the browser window, you will just get to preview the new interface to navigate the entire program.
+The preview is not perminant, nor will it change the look of the browser window, you will just get to preview the new interface to navigate the entire program. Not all the options will be visiable at once as I still have to update the existing features and fix things, while also adding this new interface. 
+
+#Suggestions
+
+If you have a feature request or a suggestion on the UI changes, please create a issue like this-
+
+Suggestion: "Title of suggestion"
+
+
