@@ -1,0 +1,27 @@
+#Releases bringing changes!
+
+In the works as of now, I am working on a better UI, this will be optional with the new way or the traditional way which ever suites your interest.
+
+At start up instead of traditionally, the browser window you will get a personal UI - Your Navigation Panel will allow you to go to different parts of BeffsBrowser, removing all the extra tool bars and such. 
+
+Now, as promised, you can start it up traditionally! 
+
+And it *Will* when you first download that release, you will have to change this in your settings. 
+
+Then navigation panel will be customizable in the future, some basics will not be removed such as the browser window or settings. As doing so would remove access from these crucial parts of the progam. 
+
+#Now, When is this coming?
+
+I would estimate this to *Start* rolling in a couple releases, I have hours of coding to bring this change to you and it will take me a while to do so. 
+
+#An OverView
+
+What does these changes include?
+
+ - Being able to remove or keep the tool bar, but still have access to all of BeffsBrowser's features.
+ - Easier open what you opened BeffsBrowser for without opening the browser window if you don't need it. 
+ - More Customizing options.
+
+So, in review, the changes will bring two things, A Navigation panel, that will not be closed unless you close the program, so in order to exit the program you must choose exit. 
+And you can keep or remove the tool bar above the browsing toolbar (where the navigation buttons are) - but still have access to all the features of BeffsBrowser. 
+
