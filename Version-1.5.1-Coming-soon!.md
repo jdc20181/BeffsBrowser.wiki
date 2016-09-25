@@ -24,7 +24,7 @@ Ctrl + P = Print Preview
 
 Ctrl + Shift + S = Settings
 
-Ctrl + F = Forward
+ALT+ F = Forward *Tweak Due to a issue with another shortcut native to the browser wrapper, I changed the Shortcut*
 
 Ctrl + B = Backward
 
