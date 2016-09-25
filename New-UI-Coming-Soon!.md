@@ -6,7 +6,7 @@ At start up instead of traditionally, the browser window you will get a personal
 
 Now, as promised, you can start it up traditionally! 
 
-And it *Will* when you first download that release, you will have to change this in your settings. 
+And it *Will* be in the traditional setting when you first download that release, you will have to change this in your settings. 
 
 Then navigation panel will be customizable in the future, some basics will not be removed such as the browser window or settings. As doing so would remove access from these crucial parts of the progam. 
 
