@@ -5,6 +5,7 @@ I am working on a new UI See <a href="https://github.com/jdc20181/BeffsBrowser/w
 
 *BeffsBrowser Additions*
  - Adding Shortcuts (see below)
+ - Adding a Check for Updates Mechanism.
 
 *Fixes or Tweaks*
 
