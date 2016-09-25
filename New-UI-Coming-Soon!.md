@@ -25,3 +25,7 @@ What does these changes include?
 So, in review, the changes will bring two things, A Navigation panel, that will not be closed unless you close the program, so in order to exit the program you must choose exit. 
 And you can keep or remove the tool bar above the browsing toolbar (where the navigation buttons are) - but still have access to all the features of BeffsBrowser. 
 
+
+#Changes Will occur over a period of time *Not* one release
+
+Due to the extent of the task it is to change a UI this much, I will only be slowly able to add the features - you can use the "Preview New UI" coming in Version 1.5.2 I will have the Buttons there then and so forth. Again, it will take hours to program this into BeffsBrowser and make it a centerpiece of the whole program
