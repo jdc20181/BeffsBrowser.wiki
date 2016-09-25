@@ -12,7 +12,7 @@ Then navigation panel will be customizable in the future, some basics will not b
 
 #Now, When is this coming?
 
-I would estimate this to *Start* rolling in a couple releases, I have hours of coding to bring this change to you and it will take me a while to do so. 
+I would *estimate* this to *Start* rolling in a couple releases, I have hours of coding to bring this change to you and it will take me a while to do so. 
 
 #An OverView
 
@@ -26,6 +26,8 @@ So, in review, the changes will bring two things, A Navigation panel, that will 
 And you can keep or remove the tool bar above the browsing toolbar (where the navigation buttons are) - but still have access to all the features of BeffsBrowser. 
 
 
-#Changes Will occur over a period of time *Not* one release
+#Changes Will occur over a period of time *Not*  in one release
 
 Due to the extent of the task it is to change a UI this much, I will only be slowly able to add the features - you can use the "Preview New UI" coming in Version 1.5.2 I will have the Buttons there then and so forth. Again, it will take hours to program this into BeffsBrowser and make it a centerpiece of the whole program
+
+The preview is not perminant, nor will it change the look of the browser window, you will just get to preview the new interface to navigate the entire program.
