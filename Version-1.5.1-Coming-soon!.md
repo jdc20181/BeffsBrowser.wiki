@@ -52,4 +52,4 @@ You can do this once every 2 weeks without having to check back here!
 
 #Release Date
 
-Scheduled for sometime in late October/ Early November
+Scheduled for sometime in Early october
