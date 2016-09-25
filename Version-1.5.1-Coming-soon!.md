@@ -44,6 +44,12 @@ Ctrl + F = FullScreen
 
 Ctrl + Shift + E = Exit FullScreen
 
+#How to check for updates!
+
+Click the version label in the main window, it will show a dialog with a button "Check For updates" click it.
+
+You can do this once every 2 weeks without having to check back here!
+
 #Release Date
 
 Scheduled for sometime in late October/ Early November
