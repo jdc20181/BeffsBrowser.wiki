@@ -1,7 +1,7 @@
 
 *Notice*
 
-I am working on a new UI See <a href="https://github.com/jdc20181/BeffsBrowser/wiki/New-UI-Coming-Soon!">Here</a>for details.
+I am working on a new UI See <a href="https://github.com/jdc20181/BeffsBrowser/wiki/New-UI-Coming-Soon!">Here</a> for details.
 *BeffsBrowser Additions*
  - Adding Shortcuts (see below)
 
