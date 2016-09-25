@@ -15,7 +15,7 @@
 
  - Added more levels 
 
- - Added a better UI
+ - Changed UI Slightly
 #ShortCuts!
 
 ctrl + S = Save Page
