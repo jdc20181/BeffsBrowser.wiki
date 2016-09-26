@@ -7,6 +7,7 @@ I am working on a new UI See <a href="https://github.com/jdc20181/BeffsBrowser/w
  - Adding Shortcuts (see below)
  - Adding a Check for Updates Mechanism.
  - New Bug Report Form now using Google Forms - which is better than the old form!
+
 *Fixes or Tweaks*
  
  - Added new Icon
