@@ -39,7 +39,7 @@ Ctrl + B = Backward
 
 Ctrl + Tab = New tab
 
-Ctrl + X = Refresh
+Ctrl + Alt + R = Refresh
 
 Ctrl + E = Stop
 
