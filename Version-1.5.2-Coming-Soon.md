@@ -12,7 +12,7 @@ The Stage 2.2  - Public beta will be added so all users can use the new UI and g
   
     - Task Manager 
 
-     - Number rounder
+    - Number rounder
 
  - Removing the following features : 
 
