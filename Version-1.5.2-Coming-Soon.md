@@ -19,3 +19,8 @@ The Stage 2.2  - Public beta will be added so all users can use the new UI and g
   - Screen Resolution. 
 
  - Last but not least - Check internet connect will still be marked as Beta.
+
+
+#New to BeffsBrowser
+
+*TBA*
