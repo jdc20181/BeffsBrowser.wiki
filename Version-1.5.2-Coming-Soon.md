@@ -11,12 +11,13 @@ The Stage 2.2  - Public beta will be added so all users can use the new UI and g
  - Taking the following feature(s) out of beta : 
   
     - Task Manager 
+    - New And improved number rounder (see removing features below)
 
-    - Number rounder
 
  - Removing the following features : 
 
   - Screen Resolution. 
+  - Number Rounder *To be redesigned and replaced by a new version*
 
  - Last but not least - Check internet connect will still be marked as Beta.
 
