@@ -49,17 +49,17 @@ The planning stage is where I take time to code something to near perfection and
 
 Stage 2 (prepare)
 
-*We are here now*
+
 
 Next, I must prepare you the users for the changes - this comes in three (3) sub stages that won't release this major change too quickly. 
 
  - Set a preview version to allow users to give feedback of the new UI
 
- - Release a Public Beta version so ever user can test the new UI
+ - Release a Public Beta version so ever user can test the new UI *Version 1.5.2 will allow all users to test the new UI*
 
- - Start a beta version - with more tweaks as needed
+ - Start a beta version - with more tweaks as needed  *Version 1.5.3 to Version 1.5.5 will have tweaks before going into the final stages*
  
-Stage 3 (Releasing - and Editing)
+Stage 3 (Releasing - and Editing) *Version TBD*
 
 Once released, the re-planning and preparing takes place, I make tweaks based on user ideas, and general fixes. 
 
