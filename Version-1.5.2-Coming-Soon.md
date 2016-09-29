@@ -24,7 +24,9 @@ The Stage 2.2  - Public beta will be added so all users can use the new UI and g
 
 #New to BeffsBrowser
 
- - Video Capture Feature 
+ - Video Capture Feature *Feature Started, Coming soon*
+     - Capture video and save it in a flash. 
+     - A work in progress, feature may not be ready before release. 
  
  - GIF Converter
 
