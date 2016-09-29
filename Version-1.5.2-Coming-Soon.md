@@ -32,7 +32,7 @@ The Stage 2.2  - Public beta will be added so all users can use the new UI and g
 
 
  - Task Manager 
-      - Adding a right click menu.
+   
       - All tasks will be shown when loaded you won't need to refresh to see them. 
       -  Better UI
 
