@@ -9,19 +9,15 @@ The Stage 2.2  - Public beta will be added so all users can use the new UI and g
  - UI Tweaks
 
  - Taking the following feature(s) out of beta : 
-  
-    - Task Manager 
-      - Adding a right click menu.
-      - All tasks will be shown when loaded you won't need to refresh to see them. 
-      -  Better UI
 
-    - New And improved number rounder (see removing features below)
+    - Task Manager 
+    - New And improved number rounder 
 
 
  - Removing the following features : 
 
   - Screen Resolution. 
-  - Number Rounder *To be redesigned and replaced by a new version*
+
 
  - Last but not least - Check internet connect will still be marked as Beta.
 
@@ -31,3 +27,15 @@ The Stage 2.2  - Public beta will be added so all users can use the new UI and g
  - Video Capture Feature 
  
  - GIF Converter
+
+#Updated Features 
+
+
+ - Task Manager 
+      - Adding a right click menu.
+      - All tasks will be shown when loaded you won't need to refresh to see them. 
+      -  Better UI
+
+ - Number rounder
+   - New UI
+   - Bug fixes
