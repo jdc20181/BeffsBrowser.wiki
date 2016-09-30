@@ -23,5 +23,5 @@ To be determined.
 
 
 
-#Offical issue thread
-The offical <a href="https://github.com/jdc20181/BeffsBrowser/issues/1">Thread</a>
+#official issue thread
+The official <a href="https://github.com/jdc20181/BeffsBrowser/issues/1">Thread</a>
