@@ -1,4 +1,27 @@
-I am working on fixing this issue. It seems to occur only if you have a lot of words. I am testing this in VS now, and seeing if a exception will come up, otherwise it is in the "Plugin" itself and has nothing to do with the word count. 
+#Opening Statement.
+
+This bug is found in BeffsEasyNotes - with the Text to Speech feature. 
+
+What happens? 
+
+BeffsEasyNotes and the main window both don't respond resulting in crashing some time later. 
+
+What is known:
+
+(Update 1) We can assume that the number of words must be large for the bug to occur, as it does fine under small amounts of words. 
+
+(Update 2) Update 1 has been confirmed, and as a result, BeffsEasyNotes' Text To Speech will go into maintaince as of version 1.5.2  If the bug is fixed before the Version 1.5.2 release, I will take it back out of maintaince. 
+
+
+#Time Line on a fix. 
+
+To be determined. 
+
+
+
+
+
+
 
 
 The offical <a href="https://github.com/jdc20181/BeffsBrowser/issues/1">Thread</a>
