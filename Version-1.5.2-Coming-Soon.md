@@ -8,7 +8,7 @@ The Stage 2.2  - Public beta will be added so all users can use the new UI and g
 
  - UI Tweaks
  
- - Fixing : Speech to Text <a href="https://github.com/jdc20181/BeffsBrowser/wiki/Dev-Log-on-Text-To-Speech-Crash-Bug">Crash</a> bug
+ - Fixing :  Text to speech <a href="https://github.com/jdc20181/BeffsBrowser/wiki/Dev-Log-on-Text-To-Speech-Crash-Bug">Crash</a> bug
  - Taking the following feature(s) out of beta : 
 
     - Task Manager 
