@@ -13,9 +13,10 @@ What is known:
 (Update 2) Update 1 has been confirmed, and as a result, BeffsEasyNotes' Text To Speech will go into maintaince as of version 1.5.2  If the bug is fixed before the Version 1.5.2 release, I will take it back out of maintaince. 
 
 
-#Time Line on a fix. 
+(Update 3) Seems to be solved by using another method. 
 
-To be determined. 
+
+Issue status : Fixed.
 
 
 
