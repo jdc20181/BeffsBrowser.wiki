@@ -66,3 +66,30 @@ Once released, the re-planning and preparing takes place, I make tweaks based on
 Final stage
 
 Removing the old UI will also take some time, so you will see many versions with UI Tweaks
+
+
+#Effective Release has been set!
+
+I have decided to do a few releases of beta testing and tweaking and will officially make the new UI a part of BeffsBrowser as of Version 2.0 through 2.2.0 
+
+*What I have done so far*
+
+ - Changed the UI of many features
+
+ - Made Navigation bar Adjustments
+
+ - Added Shortcuts to make the user have more easy access to task e.g. Refreshing a page 
+
+ - Started the open beta (coming to version 1.5.2) on the new UI (will officially be part as of Version 2.0 and 2.2.0)
+
+ - More changes are to come. 
+
+#Don't like the new UI ?
+
+Please Try it before you decide if you like it or not. 
+
+Good news, if you still don't like it!
+
+Eventually, the UI will be fully customizable, and the background will be customized to you the user. This is farther in the future, and will not be completely custom but with a special set of background images, these will be in various colors and designs, and eventually will include custom photos. 
+
+And also the "Retro" layout will still be availble via the application settings. 
