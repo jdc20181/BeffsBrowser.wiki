@@ -29,7 +29,7 @@ The Stage 2.2  - Public beta will be added so all users can use the new UI and g
      - Capture video and save it in a flash. 
      - A work in progress, feature may not be ready before release. 
  
- - GIF Converter
+- GIF Converter *Removed Will be in a future release*
 
 #Updated Features 
 
