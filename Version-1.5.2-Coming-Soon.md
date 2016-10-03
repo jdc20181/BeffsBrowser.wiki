@@ -24,7 +24,7 @@ The Stage 2.2  - Public beta will be added so all users can use the new UI and g
 
 
 #New to BeffsBrowser
- - A Paint Program. 
+ - A Paint Program. *In progress*
    
  - Video Capture Feature *Feature Started, Coming soon*
      - Capture video and save it in a flash. 
