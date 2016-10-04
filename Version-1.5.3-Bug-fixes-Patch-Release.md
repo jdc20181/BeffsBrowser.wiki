@@ -17,5 +17,15 @@ This will be including a few fixes, tweaks, and finishings that I didn't do befo
   
   - And many more Fixes!
 
+*Fixes for BeffsEasyNotes*
+
+ - Fixed Copy Bug (wouldn't copy)
+ 
+ - Shortcuts will work now, they are native to Microsoft OS and do not require special code. 
+ 
+*Fixes for BeffsEasyCapture*
+
+ - Added copy right click menu.
+
 
 This of course is a patch release, so while there will be nothing new, the bugs above will be fixed. These are crucial things that will make BB more stable, fast, and powerful. 
