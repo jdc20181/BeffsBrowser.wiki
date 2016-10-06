@@ -1,4 +1,4 @@
-This is a *Future* release. After patch 1.5.3 I will begin working!
+Release will be ready shortly after the patch release is out. 
 
 #Inroducing Paint. 
 
