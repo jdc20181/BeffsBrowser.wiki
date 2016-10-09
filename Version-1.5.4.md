@@ -44,6 +44,15 @@ Unlike others you actually will have to select your images and audio then compil
 
 Think of it as more like Windows Movie Maker. 
 
+#BeffsSecure has been Retired.
+
+As of Version 1.5.4 due to updates, and general issues, I have decided to remove BeffsSecure. 
+
+
+#New UI
+
+Introducing the New UI! I have decided waiting has been around long enough its time to get it out there!
+
 
 #Bug Fixes!
 
