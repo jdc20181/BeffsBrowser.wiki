@@ -19,3 +19,7 @@ Ctrl + E = Stop
 Ctrl + F = FullScreen
 
 Ctrl + Shift + E = Exit FullScreen
+
+Ctrl + Alt + F = Save Site To Favorites
+
+Ctrl + Shift + F = Manage Favorites
