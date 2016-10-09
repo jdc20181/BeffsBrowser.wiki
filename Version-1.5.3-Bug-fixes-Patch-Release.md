@@ -1,6 +1,4 @@
-*In Development*
-
-I will have this release ready by no later than the end of next week. (Week of October 10)
+Version 1.5.3 has been released!
 
 This will be including a few fixes, tweaks, and finishings that I didn't do before I released 1.5.2 due to installation issues. 
 
