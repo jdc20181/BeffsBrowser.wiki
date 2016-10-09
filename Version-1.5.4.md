@@ -53,6 +53,13 @@ As of Version 1.5.4 due to updates, and general issues, I have decided to remove
 
 Introducing the New UI! I have decided waiting has been around long enough its time to get it out there!
 
+#Favorites Updates
+
+ - Added a Shortcut to Save a site to Favorites. (Use CTRL + Alt + F)
+
+ - Changed the Favorites To a drop down on the navigation toolbar. 
+
+ - Added a shortcut to launch Manage my Favorites. (Use CTRL + Shift + F )
 
 #Bug Fixes!
 
