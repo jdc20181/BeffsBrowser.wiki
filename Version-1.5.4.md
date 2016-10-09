@@ -44,11 +44,6 @@ Unlike others you actually will have to select your images and audio then compil
 
 Think of it as more like Windows Movie Maker. 
 
-#BeffsSecure has been Retired.
-
-As of Version 1.5.4 due to updates, and general issues, I have decided to remove BeffsSecure. 
-
-
 #New UI
 
 Introducing the New UI! I have decided waiting has been around long enough its time to get it out there!
@@ -64,6 +59,14 @@ Introducing the New UI! I have decided waiting has been around long enough its t
 #Bug Fixes!
 
 Even though a lot of these are gonna be taken care of in version 1.5.3 bugs are still creeping around. So,I will be fixing many things. 
+
+#BeffsSecure has been Retired.
+
+As of Version 1.5.4 due to updates, and general issues, I have decided to remove BeffsSecure. 
+
+#Soduku Has been Retired. 
+
+This is a buggy feature - that I do not want to spend time fixing constantly, therefore it is retired. 
 
 
 #Time line on release. 
