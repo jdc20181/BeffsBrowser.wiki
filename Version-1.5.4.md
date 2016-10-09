@@ -52,7 +52,4 @@ Even though a lot of these are gonna be taken care of in version 1.5.3 bugs are 
 
 #Time line on release. 
 
-
-Depending on how fast I can get started on these features, and finish them, I plan to take no longer than the end of October or early November. 
-
-Then its on to the New Years releases. 
+This is a big release with a lot of work. The time frame will be sometime between early/mid November to early December, depending on issues and obstacles I face.
