@@ -13,6 +13,11 @@ Location : Menu >Options > Operations > Restart.
 If it seems to help, then you are all set, if not continue - 
 
  - Reinstall or Update your browser (as of version 1.5.1) 
-Hit the version button on the navigation bar, and check for updates if you are up to date, either reinstall or continue if you reinstalled and the issue continues file a report via the in app form or using the github issues
+Hit the version button on the navigation bar, and check for updates if you are up to date, either reinstall or continue if you reinstalled and the issue continues file a report via the in app form or using the github issues.
 
-*To be continued*
+*Compatibility Requirements*
+
+Windows 7 or later.  
+
+At least 300 MB of space (the application itself doesn't take much but things like history, favorties and other data that is saved via in the application need extra storage)
+
