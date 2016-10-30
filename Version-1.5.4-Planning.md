@@ -1,4 +1,4 @@
-Release will be ready shortly after the patch release is out. 
+##The following has been moved to the release of Version 1.6.0!
 
 #Inroducing Paint. 
 
