@@ -68,6 +68,9 @@ As of Version 1.5.4 due to updates, and general issues, I have decided to remove
 
 This is a buggy feature - that I do not want to spend time fixing constantly, therefore it is retired. 
 
+#BeffsMedia has been dropped from development. 
+
+It is uncompatible with Windows 10 due to the removal of Windows Media player. VLC is a open source media player which I reccomend for your entertainment needs. 
 
 #Time line on release. 
 
