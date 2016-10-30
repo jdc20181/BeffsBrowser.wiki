@@ -1,5 +1,32 @@
 ##The following has been moved to the release of Version 1.6.0!
 
+
+#Favorites Updates
+
+ - Added a Shortcut to Save a site to Favorites. (Use CTRL + Alt + F)
+
+ - Changed the Favorites To a drop down on the navigation toolbar. 
+
+ - Added a shortcut to launch Manage my Favorites. (Use CTRL + Shift + F )
+
+#Bug Fixes!
+
+Even though a lot of these are gonna be taken care of in version 1.5.3 bugs are still creeping around. So,I will be fixing many things. 
+
+#BeffsSecure has been Retired.
+
+As of Version 1.5.4 due to updates, and general issues, I have decided to remove BeffsSecure. 
+
+#Soduku Has been Retired. 
+
+This is a buggy feature - that I do not want to spend time fixing constantly, therefore it is retired. 
+
+#BeffsMedia has been dropped from development. 
+
+It is uncompatible with Windows 10 due to the removal of Windows Media player. VLC is a open source media player which I reccomend for your entertainment needs. 
+
+# New items for Version 1.6.0
+
 #Inroducing Paint. 
 
 As you may have discovered I have already added the application. However, there are quite a few things missing and it may not be behaving right either. 
@@ -47,31 +74,3 @@ Think of it as more like Windows Movie Maker.
 #New UI
 
 Introducing the New UI! I have decided waiting has been around long enough its time to get it out there!
-
-#Favorites Updates
-
- - Added a Shortcut to Save a site to Favorites. (Use CTRL + Alt + F)
-
- - Changed the Favorites To a drop down on the navigation toolbar. 
-
- - Added a shortcut to launch Manage my Favorites. (Use CTRL + Shift + F )
-
-#Bug Fixes!
-
-Even though a lot of these are gonna be taken care of in version 1.5.3 bugs are still creeping around. So,I will be fixing many things. 
-
-#BeffsSecure has been Retired.
-
-As of Version 1.5.4 due to updates, and general issues, I have decided to remove BeffsSecure. 
-
-#Soduku Has been Retired. 
-
-This is a buggy feature - that I do not want to spend time fixing constantly, therefore it is retired. 
-
-#BeffsMedia has been dropped from development. 
-
-It is uncompatible with Windows 10 due to the removal of Windows Media player. VLC is a open source media player which I reccomend for your entertainment needs. 
-
-#Time line on release. 
-
-This is a big release with a lot of work. The time frame will be sometime between early/mid November to early December, depending on issues and obstacles I face.
