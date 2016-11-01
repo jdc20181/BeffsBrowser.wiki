@@ -1,3 +1,5 @@
+*These changes are going to begin as more versions progress until 2.0 when the final stages are completed*
+
 #Releases bringing changes!
 
 In the works as of now, I am working on a better UI, this will be optional with the new way or the traditional way which ever suites your interest.
