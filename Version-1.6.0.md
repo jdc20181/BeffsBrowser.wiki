@@ -6,7 +6,7 @@ Due to install issues 1.5.4 was released early in addition with below see <a hre
 
  - Fixed the small text on splashscreen.
 
- - Fixed a Issue with FullScreen
+ - Addresssed an Issue with FullScreen
 
 #What's new (in addition to what is listed in Version 1.5.4)
 
