@@ -20,4 +20,10 @@ Featured sites:
 
  - Youtube 
 
-For now that is what I have to offer. More will come soon!
+#Custom Start page
+
+Beginning sometime in the future you will be able to customize your start page, however, the catch is it will use cookies to save it, if you clear cookie data via your computer's control panel or via IE/Edge you will lose your custom settings. 
+
+This is the ONLY way to do it for now. As usual it will change in the future. 
+
+*More Details will be posted*
