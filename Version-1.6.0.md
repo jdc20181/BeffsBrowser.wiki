@@ -18,7 +18,13 @@ Due to install issues 1.5.4 was released early in addition with below see <a hre
 
  - Added a Panel that explains all of the Shortcuts.
 
+ - Updated some of the navigation icons, Removed Text 
 
+ - Added some more icons for some of the features without them, giving a more visual balance.
+
+#Restarting your computer from BeffsBrowser.
+
+ The feature has been removed for the time being. You won't see it showed when you load the form up.
 
 *More to be added*
 
