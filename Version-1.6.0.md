@@ -8,6 +8,8 @@ Due to install issues 1.5.4 was released early in addition with below see <a hre
 
  - Addresssed an Issue with FullScreen
 
+ - Addressed an Issue with the enter shortcut for URL Box for some users. *Fix is in progress*
+
 #What's new (in addition to what is listed in Version 1.5.4)
 
  - Updated SplashScreen to match New UI
