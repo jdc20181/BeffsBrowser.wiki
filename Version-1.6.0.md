@@ -28,5 +28,12 @@ Due to install issues 1.5.4 was released early in addition with below see <a hre
 
  The feature has been removed for the time being. You won't see it showed when you load the form up.
 
+
+#News
+
+After Version 1.6.0 is released work will begin on the next release with some under the hood changes. The change will bring improved stability, and fixes for some websites not loading appropraitely. 
+
+More news will come as I can give it, it is in the testing stages.
+
 *More to be added*
 
