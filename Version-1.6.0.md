@@ -31,9 +31,15 @@ Due to install issues 1.5.4 was released early in addition with below see <a hre
 
 #News
 
-After Version 1.6.0 is released work will begin on the next release with some under the hood changes. The change will bring improved stability, and fixes for some websites not loading appropraitely. 
+*Update* 
 
-More news will come as I can give it, it is in the testing stages.
+The under the hood changes will take effect in Version 1.6.0 
+
+This change will impact what version of the under the hood component you have. This will happen at each load up. And will be modified as more come available. 
+
+Windows 10 users you *Should* be using the Windows Edge wrapper. 
+
+The biggest change with this will come when I upgrade it and use alternative such as cef sharp
 
 *More to be added*
 
