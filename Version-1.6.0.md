@@ -1,5 +1,7 @@
 Due to install issues 1.5.4 was released early in addition with below see <a href="https://github.com/jdc20181/BeffsBrowser/wiki/Version-1.5.4"> Version 1.5.4 </a> for all the update information.
 
+
+
 #Bug Fixes
  
  - Fixed Update Panel display issue.
@@ -9,6 +11,8 @@ Due to install issues 1.5.4 was released early in addition with below see <a hre
  - Addresssed an Issue with FullScreen
 
  - Addressed an Issue with the enter shortcut for URL Box for some users. *Fix is in progress*
+
+ - Flash now works due to the under the hood upgrades.
 
 #What's new (in addition to what is listed in Version 1.5.4)
 
