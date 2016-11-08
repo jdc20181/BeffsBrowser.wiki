@@ -28,6 +28,18 @@ Due to install issues 1.5.4 was released early in addition with below see <a hre
 
  - Added some more icons for some of the features without them, giving a more visual balance.
 
+#Introducing Beff's Youtube Converter.
+
+This is gonna be ready to go in version 1.6.0!
+
+Features:
+
+ - Shows Download progress 
+ - Downloads with ease
+ - .MP3 Saved and ready to use!
+
+Great for using when needing to download public domain music for school projects!!
+
 #Restarting your computer from BeffsBrowser.
 
  The feature has been removed for the time being. You won't see it showed when you load the form up.
