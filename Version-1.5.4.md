@@ -13,11 +13,11 @@
 
 Even though a lot of these are gonna be taken care of in version 1.5.3 bugs are still creeping around. So,I will be fixing many things. 
 
-#BeffsSecure has been Retired.
+#BeffsSecure has been Retired.*Removal Complete*
 
 As of Version 1.5.4 due to updates, and general issues, I have decided to remove BeffsSecure. 
 
-#Soduku Has been Retired. 
+#Soduku Has been Retired. *Removal Complete*
 
 This is a buggy feature - that I do not want to spend time fixing constantly, therefore it is retired. 
 
@@ -63,14 +63,11 @@ Please remember some things are not disabled via browser - so data collected by 
 
 This feature is very very fresh and I am only adding it back because I think I can safely make it work. 
 
-#Introducing BeffsEasyVideoCapture.
 
-Now you can compile images into a video. 
-
-Unlike others you actually will have to select your images and audio then compile it via BeffsEasyVideoCapture.
-
-Think of it as more like Windows Movie Maker. 
 
 #New UI
 
 Introducing the New UI! I have decided waiting has been around long enough its time to get it out there!
+
+
+*Notice* BeffsEasyVideoScreenCapture is NOT going to be in BeffsBrowser at this time. *
