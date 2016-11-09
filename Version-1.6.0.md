@@ -40,7 +40,7 @@ Features:
 
 Great for using when needing to download public domain music for school projects!!
 
-#Restarting your computer from BeffsBrowser.
+#Restarting your computer from BeffsBrowser issues - Temp. Removal.
 
  The feature has been removed for the time being. You won't see it showed when you load the form up.
 
