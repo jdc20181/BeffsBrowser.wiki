@@ -27,7 +27,7 @@ It is uncompatible with Windows 10 due to the removal of Windows Media player. V
 
 # New items for Version 1.6.0
 
-#Inroducing Paint. 
+#Inroducing Paint. *On Hold*
 
 As you may have discovered I have already added the application. However, there are quite a few things missing and it may not be behaving right either. 
 
@@ -48,7 +48,7 @@ As you may have discovered I have already added the application. However, there 
 To make matters worse is I have no idea how long it will take me to get it complete. So, until then it will be removed - well the button will be disabled. The development and beta on this newest feature will come some time soon!
 
 
-#Introducing Start Page
+#Introducing Start Page *Completed*
 
 This is a popular feature in most browsers including major ones. The idea is to have the new UI look as a page with special links to popular sites such as Facebook, Google etc. 
 
