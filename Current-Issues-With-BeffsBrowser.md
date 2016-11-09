@@ -5,7 +5,7 @@ This is a *Very* common issue that everyone will experience. Each time you open 
 A solution to this issue will be coming in a later release. 
 
 
-#Issue 2 : Naviagtion issues. 
+#Issue 2 : Naviagtion issues. ##*Resolved*
 
 Some users could have issues with navigating - This is only with the Forward and Back function.
 
