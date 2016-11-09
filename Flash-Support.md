@@ -1,1 +1,4 @@
-Flash is not supported in BeffsBrowser due to 1) Compatibility 2) Security 3) Because most browsers are putting it out of their browser. 
+Update!
+
+Flash is NOW compatible in BeffsBrowser. Depending on what Version of IE (As BeffsBrowser is powered by IE) - will determine if you have it or not. 
+
