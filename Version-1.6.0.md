@@ -1,3 +1,5 @@
+*Been Released - Current Version!*
+
 Due to install issues 1.5.4 was released early in addition with below see <a href="https://github.com/jdc20181/BeffsBrowser/wiki/Version-1.5.4"> Version 1.5.4 </a> for all the update information.
 
 
