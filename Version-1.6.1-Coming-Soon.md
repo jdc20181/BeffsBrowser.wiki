@@ -8,6 +8,8 @@ This next release will be a Bug squisher - As well as some performance fixes - a
 
  - The bug with Text-to Speech is being addressed. 
 
+ - Addressing a bug with fullscreen. *In Progress*
+
  *More to be added*
 
 #Updates
@@ -15,6 +17,11 @@ This next release will be a Bug squisher - As well as some performance fixes - a
  - Changed the UI to match the new UI Fixing a bug that occurred with the visual look of the textbox
  
  - StartPage Version 1.1 will be released. Adding some more sites TBD 
+ 
+ -Button Game
+     - Adding more Levels
+     - Multiplying the score (For example now instead of 1m you will get 10m)
+     - New UI Changes (Not the same as the main UI)
 
 #Features/Changes
 
