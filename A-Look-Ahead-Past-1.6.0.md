@@ -11,3 +11,7 @@
  - Creating more graphical tiles on the UI 
  
  - *And much much more!!!*
+
+Looking ahead to Version 1.6.1 
+
+A few things will need to be addressed after the release of Version 1.6.0 including tweaks based from user feedback and extensive testing. 
