@@ -33,6 +33,7 @@ This next release will be a Bug squisher - As well as some performance fixes - a
 
  - Begin moving to a new menu to match other browsers. The menu strip will not be going anywhere!!
 
+  - Updated Icons for the new UI The changes are amazing!
 
 #New UI More changes!
 
