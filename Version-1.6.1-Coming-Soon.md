@@ -9,6 +9,10 @@ This next release will be a Bug squisher - As well as some performance fixes - a
  - The bug with Text-to Speech is being addressed. 
 
  - Addressing a bug with fullscreen. *In Progress*
+    - Menu Strip doesn't overlap anymore 
+    - Still addressing the overall bug with fullscreen. 
+ 
+ - Added the Icon for the New Startup Home Screen. I forgot to add it before the release. 
 
  *More to be added*
 
