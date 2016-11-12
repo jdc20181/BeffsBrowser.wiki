@@ -41,7 +41,7 @@ This next release will be a Bug squisher - As well as some performance fixes - a
  - Updated the navigation bar 
      - Removed "Central Navigation"  and replaced it with individual buttons on the Navigation bar. 
      - Added a "More" Drop down moving Manage Favorites, New Window and others to it instead of the old Central Navigation Bar. 
-      - New Icons to match the Slick - design for the buttons. The "Icons" representing features are considered different than the Button icons for the sake of design. 
+     - New Icons to match the Slick - design for the buttons. The "Icons" representing features are considered different than the Button icons for the sake of design. 
 
 
 More changes will be coming accordingly to make the UI more effective and easy to use. 
