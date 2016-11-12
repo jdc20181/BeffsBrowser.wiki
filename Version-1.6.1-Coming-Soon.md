@@ -6,14 +6,14 @@ This next release will be a Bug squisher - As well as some performance fixes - a
 
  - A Visual bug with the youtube downloader where the top bar of the form is overlapping with the textbox *Fixed*
 
- - The bug with Text-to Speech is being addressed. 
+ - The bug with Text-to Speech is being addressed. *In progress*
 
- - Addressing a bug with fullscreen. *In Progress*
+ - Addressing a bug with fullscreen. *Resolved*
     - Menu Strip doesn't overlap anymore 
-    - Still addressing the overall bug with fullscreen. 
+    - Fixed the Bug with FullScreen
  
  - Added the Icon for the New Startup Home Screen. I forgot to add it before the release. 
-
+ 
  *More to be added*
 
 #Updates
@@ -36,5 +36,12 @@ This next release will be a Bug squisher - As well as some performance fixes - a
   - Updated Icons for the new UI The changes are amazing!
 
 #New UI More changes!
+*Note some are minor changes and not listed*
 
-I am adding more - and more of the New UI changes in every release. Each of these are small so not all can be listed!
+ - Updated the navigation bar 
+     - Removed "Central Navigation"  and replaced it with individual buttons on the Navigation bar. 
+     - Added a "More" Drop down moving Manage Favorites, New Window and others to it instead of the old Central Navigation Bar. 
+      - New Icons to match the Slick - design for the buttons. The "Icons" representing features are considered different than the Button icons for the sake of design. 
+
+
+More changes will be coming accordingly to make the UI more effective and easy to use. 
