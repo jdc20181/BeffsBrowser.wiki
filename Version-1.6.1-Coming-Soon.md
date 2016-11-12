@@ -22,7 +22,7 @@ This next release will be a Bug squisher - As well as some performance fixes - a
  
  - StartPage Version 1.1 will be released. Adding some more sites TBD 
  
- -Button Game
+  - Button Game
      - Adding more Levels
      - Multiplying the score (For example now instead of 1m you will get 10m)
      - New UI Changes (Not the same as the main UI)
