@@ -45,3 +45,14 @@ This next release will be a Bug squisher - As well as some performance fixes - a
 
 
 More changes will be coming accordingly to make the UI more effective and easy to use. 
+
+
+#Arcade Updates
+
+ - Adding a few new games to the arcade. 
+ - Updating the Casino Game to be more tough - Higher Jackpot loads. (5% chance of winning 2.5M Jackpot)*
+ - Buttons Game has been updated.(See above)
+ - More information to be released!
+ 
+
+*DISCLAIMER: NOT REAL MONEY It is just a game!
