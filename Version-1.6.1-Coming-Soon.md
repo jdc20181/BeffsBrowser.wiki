@@ -17,6 +17,8 @@ This next release will be a Bug squisher - As well as some performance fixes - a
  *More to be added*
 
 #Updates
+ - BeffsEasyCapture 
+     - Easily Capture a image using shortcuts! *In progress*
 
  - Changed the UI to match the new UI Fixing a bug that occurred with the visual look of the textbox
  
