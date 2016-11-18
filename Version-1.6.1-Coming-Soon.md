@@ -22,7 +22,10 @@ This next release will be a Bug squisher - As well as some performance fixes - a
 
  - Changed the UI to match the new UI Fixing a bug that occurred with the visual look of the textbox
  
- - StartPage Version 1.1 will be released. Adding some more sites TBD 
+ - StartPage Version 0.2.0  will be released. Adding some more sites TBD 
+         - Updated Background color
+         - Added hover effect to the header adding a blended theme.
+         - Planning to add more sites. 
  
  - Button Game
      - Adding more Levels
