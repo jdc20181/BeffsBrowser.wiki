@@ -54,8 +54,8 @@ More changes will be coming accordingly to make the UI more effective and easy t
 
 #Arcade Updates
 
- - Adding a few new games to the arcade. 
- - Updating the Casino Game to be more tough - Higher Jackpot loads. (5% chance of winning 2.5M Jackpot)*
+ - Adding a few new games to the arcade. (in the making New games to be rolling out in 1.6.2 and beyond.)
+ - Updating the Casino Game to be more tough - Higher Jackpot loads. (5% chance of winning 2.5M Jackpot)* 
  - Buttons Game has been updated.(See above)
  - More information to be released!
  
