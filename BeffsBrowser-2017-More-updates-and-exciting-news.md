@@ -10,7 +10,7 @@ Needless to say, thanks for using BeffsBrowser.
 
 #2017 - Plans and news
 
-2017 will not only feature more releases of BeffsBrowser for Windows but a Mobile Browser - <a href="https://github.com/jdc20181/BeffsMobileBrowser">BeffsMobileBrowser</a> will be launched soon!
+2017 will not only feature more releases of BeffsBrowser for Windows but a Mobile Browser for Android. - <a href="https://github.com/jdc20181/BeffsMobileBrowser">BeffsMobileBrowser</a> will be launched soon!
 
 The entire goal of BeffsBrowser is to create a efficent browsing experience for all. 
 
