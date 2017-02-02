@@ -12,6 +12,11 @@ After the last few updates the performance has increased quite a bit, especially
 
   - Xbox Controller Compatibility
 
+*Feature could be delayed in release*
+
+Due to the complexity of adding compatibility, it could take a bit - So I am adding the disclaimer, that it could be delayed in a later release, sometimes features are added but not accessed because of issues. But I will get it rolled out as soon as I can, hopefully, it will be ready by the release date but no promises!
+
+
 This is something that is quite awesome, I am doing some research, which will take a while. 
 
 All in all the update is going to take lots of hours of work, so it will take just about every day for me to complete tasks to move a update by early March!
