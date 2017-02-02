@@ -22,3 +22,18 @@ This is something that is quite awesome, I am doing some research, which will ta
 All in all the update is going to take lots of hours of work, so it will take just about every day for me to complete tasks to move a update by early March!
 
 Full Details on this release can be found [here](https://github.com/jdc20181/BeffsBrowser/wiki/Version-1.6.1-Coming-Soon)
+
+
+#ScreenShots:
+
+New Menu - Settings, and many other items have been moved to a side drop down location
+
+New Icons - Updated the style - Made everything nice and clean looking!
+
+![](https://github.com/jdc20181/BeffsBrowser/blob/master/Photos/NewMenu.png)
+
+
+
+New UI - New Icons, the new UI Releases are just about done with - I think I am going to go back on some of the changes and just leave it as it is in the next update!
+
+![](https://github.com/jdc20181/BeffsBrowser/blob/master/Photos/NewUI.jpg)
