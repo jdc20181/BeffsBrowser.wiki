@@ -61,3 +61,6 @@ More changes will be coming accordingly to make the UI more effective and easy t
  
 
 *DISCLAIMER: NOT REAL MONEY It is just a game!
+
+
+See the [New Year](https://github.com/jdc20181/BeffsBrowser/wiki/First-Update-of-the-new-year!) Log, on this update
