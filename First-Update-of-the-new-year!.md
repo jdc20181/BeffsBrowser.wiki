@@ -37,3 +37,7 @@ New Icons - Updated the style - Made everything nice and clean looking!
 New UI - New Icons, the new UI Releases are just about done with - I think I am going to go back on some of the changes and just leave it as it is in the next update!
 
 ![](https://github.com/jdc20181/BeffsBrowser/blob/master/Photos/NewUI.jpg)
+
+Added the New Help Center removing the Help drop down, the above screenshot of the New Side menu is no longer valid as I just added this!
+
+![](https://github.com/jdc20181/BeffsBrowser/blob/master/Photos/Help%20Center.jpg)
