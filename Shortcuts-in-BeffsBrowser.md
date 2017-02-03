@@ -24,3 +24,9 @@ Ctrl + Shift + E = Exit FullScreen
 Ctrl + Alt + F = Save Site To Favorites
 
 Ctrl + Shift + F = Manage Favorites
+
+*BeffsEasyCapture*
+
+ CTRL+Shift+C= Capture
+
+ Alt+Shift+S = Save
