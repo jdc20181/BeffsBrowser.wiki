@@ -1,3 +1,9 @@
+**Version 1.6.2 Changes Read!**
+
+As of version 1.6.2 I changed the name of the text files storing favorites and history. The screenshots will still help you through the process the names are different though. 
+
+
+
 #Issues?
 
 Experiencing issues with BeffsBrowser? Slow? Not running right? Gotcha covered!
@@ -46,11 +52,7 @@ File Names:
 
 **Favs.txt**
 
-**TextFile1.txt**
-
-**TextFile2.txt**
-
-**TextFile3.txt**
+**History.txt**
 
 Now - If you kept your favs.txt, you can open teh Favs.txt and paste it DO NOT add any extra lines or blank lines make sure 1 url is on each line. If you mess up just delete and start over. **DO NOT TAMPER** with the files. They are important for BeffsBrowser to run. 
 
