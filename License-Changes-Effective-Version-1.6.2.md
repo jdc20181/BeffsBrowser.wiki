@@ -1,3 +1,7 @@
+**Effective 3.18.17 BeffsBrowser is now MIT licensed**
+
+**License Changes Help [Wiki](https://github.com/jdc20181/BeffsBrowser/wiki/License-Changes-Help-Wiki)**
+
 Effective as of Version 1.6.2 all new installations and updates will be under the jursidiction of the MIT License - 
 
 The changes are very small - it is less wording, and less stress over legal definitions. 
