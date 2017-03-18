@@ -1,0 +1,308 @@
+**ARCHIVE NOTICE**
+
+ALL VERSION NOTES ARE "AS IS" NO WARRANTIES OR SUPPORT QUESTIONS WILL BE ANSWERED PERTAINING TO PREVIOUS VERSIONS. THIS IS SIMPLY FOR ARCHIVE RECORD KEEPING PURPOSES. 
+
+**End Notice**
+
+# Version 1.6.0
+
+*Been Released - Current Version!*
+
+Due to install issues 1.5.4 was released early in addition with below see <a href="https://github.com/jdc20181/BeffsBrowser/wiki/Version-1.5.4"> Version 1.5.4 </a> for all the update information.
+
+
+
+#Bug Fixes
+ 
+ - Fixed Update Panel display issue.
+
+ - Fixed the small text on splashscreen.
+
+ - Addresssed an Issue with FullScreen
+
+ - Addressed an Issue with the enter shortcut for URL Box for some users. *Fix is in progress*
+
+ - Flash now works due to the under the hood upgrades.
+
+#What's new (in addition to what is listed in Version 1.5.4)
+
+ - Updated SplashScreen to match New UI
+
+ - Changed the Update panel so the install updates button is still visible but instead disabled, this was done due to issues with it displaying accordingly.
+
+ - Private Browsing has been added again, this of course has a restriction of featues. 
+
+ - Added a Panel that explains all of the Shortcuts.
+
+ - Updated some of the navigation icons, Removed Text 
+
+ - Added some more icons for some of the features without them, giving a more visual balance.
+
+#Introducing Beff's Youtube Converter.
+
+This is gonna be ready to go in version 1.6.0!
+
+Features:
+
+ - Shows Download progress 
+ - Downloads with ease
+ - .MP3 Saved and ready to use!
+
+Great for using when needing to download public domain music for school projects!!
+
+#Restarting your computer from BeffsBrowser issues - Temp. Removal.
+
+ The feature has been removed for the time being. You won't see it showed when you load the form up.
+
+
+#News
+
+*Update* 
+
+The under the hood changes will take effect in Version 1.6.0 
+
+This change will impact what version of the under the hood component you have. This will happen at each load up. And will be modified as more come available. 
+
+Windows 10 users you *Should* be using the Windows Edge wrapper. 
+
+The biggest change with this will come when I upgrade it and use alternative such as cef sharp
+
+*More to be added*
+
+
+
+# Version 1.5.4
+
+## The following has been moved to the release of Version 1.6.0!
+
+
+# Favorites Updates
+
+ - Added a Shortcut to Save a site to Favorites. (Use CTRL + Alt + F)
+
+ - Changed the Favorites To a drop down on the navigation toolbar. 
+
+ - Added a shortcut to launch Manage my Favorites. (Use CTRL + Shift + F )
+
+#Bug Fixes!
+
+Even though a lot of these are gonna be taken care of in version 1.5.3 bugs are still creeping around. So,I will be fixing many things. 
+
+#BeffsSecure has been Retired.*Removal Complete*
+
+As of Version 1.5.4 due to updates, and general issues, I have decided to remove BeffsSecure. 
+
+#Soduku Has been Retired. *Removal Complete*
+
+This is a buggy feature - that I do not want to spend time fixing constantly, therefore it is retired. 
+
+#BeffsMedia has been dropped from development. 
+
+It is uncompatible with Windows 10 due to the removal of Windows Media player. VLC is a open source media player which I reccomend for your entertainment needs. 
+
+# New items for Version 1.6.0
+
+# Inroducing Paint. *On Hold*
+
+As you may have discovered I have already added the application. However, there are quite a few things missing and it may not be behaving right either. 
+
+  - Doesn't have erasing
+
+  - Doesn't have saving or new 
+
+  - You can't resize
+
+  - You can't write text
+
+  - You can't change colors 
+
+  - you can't change background color 
+
+  To make it short with the above you can't do much. The lines are kind of random. 
+
+To make matters worse is I have no idea how long it will take me to get it complete. So, until then it will be removed - well the button will be disabled. The development and beta on this newest feature will come some time soon!
+
+
+# Introducing Start Page *Completed*
+
+This is a popular feature in most browsers including major ones. The idea is to have the new UI look as a page with special links to popular sites such as Facebook, Google etc. 
+
+This is *optional* and will eventually be able to be disabled in the settings. This will NOT replace your home page. 
+
+Eventually as we move along, I will add more features to this. Allowing you to save *your* favorite sites. 
+
+# Re-Introducing Private Browsing. 
+
+Please remember some things are not disabled via browser - so data collected by sites are not blocked. 
+
+
+This feature is very very fresh and I am only adding it back because I think I can safely make it work. 
+
+
+
+# New UI
+
+Introducing the New UI! I have decided waiting has been around long enough its time to get it out there!
+
+
+*Notice* BeffsEasyVideoScreenCapture is NOT going to be in BeffsBrowser at this time. *
+
+
+# Version 1.5.3 
+
+This will be including a few fixes, tweaks, and finishings that I didn't do before I released 1.5.2 due to installation issues. 
+
+  - Update Dialog Display Bug *Fixed*
+
+  - New UI Bugs *Fixed*
+  
+  - Attempting to fix a .exe only bug. (so you don't need to use the zip etc.) 
+
+
+  - Publisher Information Updated
+
+  - Fixed UI  on Update Dialog to match the rest of the new UI
+  
+  - And many more Fixes!
+
+*Fixes for BeffsEasyNotes*
+
+ - Fixed Copy Bug (wouldn't copy)
+ 
+ - Shortcuts will work now, they are native to Microsoft OS and do not require special code. 
+ 
+*Fixes for BeffsEasyCapture*
+
+ - Added copy right click menu.
+
+
+This of course is a patch release, so while there will be nothing new, the bugs above will be fixed. These are crucial things that will make BB more stable, fast, and powerful. 
+
+
+
+# Version 1.5.2
+
+*New UI See the full details <a href="https://github.com/jdc20181/BeffsBrowser/wiki/New-UI-Coming-Soon!">here</a>*
+
+#New UI Stage 2.2 will be released in this upcoming version.
+
+The Stage 2.2  - Public beta will be added so all users can use the new UI and give general feedback. A extra section will  be added to the bug report form to collect user feedback about the new UI. 
+
+# Fixes and Changes
+
+ - UI Tweaks
+ 
+ - Fixing :  Text to speech <a href="https://github.com/jdc20181/BeffsBrowser/wiki/Dev-Log-on-Text-To-Speech-Crash-Bug">Crash</a> bug (Fixed)
+ - Taking the following feature(s) out of beta : 
+
+    - Task Manager 
+    - New And improved number rounder 
+
+
+ - Removing the following features : 
+
+  - Screen Resolution. 
+
+
+ - Last but not least - Check internet connect will still be marked as Beta.
+
+
+# New to BeffsBrowser
+ - A Paint Program. *In progress*
+   
+ - Video Capture Feature *Feature Started, Coming soon*
+     - Capture video and save it in a flash. 
+     - A work in progress, feature may not be ready before release. 
+ 
+- GIF Converter *Removed Will be in a future release (release tbd)*
+
+# Updated Features 
+
+
+ - Task Manager 
+   
+      - All tasks will be shown when loaded you won't need to refresh to see them. 
+      -  Better UI
+
+ - Number rounder
+   - New UI
+   - Bug fixes
+
+
+
+
+# Version 1.5.1 
+
+*Notice*
+
+I am working on a new UI See <a href="https://github.com/jdc20181/BeffsBrowser/wiki/New-UI-Coming-Soon!">Here</a> for details.
+
+*BeffsBrowser Additions*
+ - Adding Shortcuts (see below)
+ - Adding a Check for Updates Mechanism.
+ - New Bug Report Form now using Google Forms - which is better than the old form!
+
+*Fixes or Tweaks*
+ 
+ - Added new Icon
+
+ - UI adjustments
+
+ - Removing access to decomissioned features. 
+
+*Hangman*
+
+- Added more words. 
+
+*Random Button Game*
+
+ - Added more levels 
+
+ - Changed UI Slightly
+#ShortCuts!
+
+ctrl + S = Save Page
+
+Ctrl + P = Print Preview
+
+Ctrl + Shift + S = Settings
+
+ALT+ F = Forward *Tweak Due to a issue with another shortcut native to the browser wrapper, I changed the Shortcut*
+
+Ctrl + B = Backward
+
+Ctrl + Tab = New tab
+
+Ctrl + Alt + R = Refresh *Changed based on user feedback*
+
+Ctrl + E = Stop
+
+Ctrl + F = FullScreen
+
+Ctrl + Shift + E = Exit FullScreen
+
+#How to check for updates!
+
+Click the version label in the main window, it will show a dialog with a button "Check For updates" click it.
+
+You can do this once every 2 weeks without having to check back here!
+
+#Release Date
+
+Scheduled for sometime in Early october
+
+# Version 1.5.0
+- Bug Fix once you close the last tab the window will now close. 
+ - Flash will not be added. 
+ - Some features are decommisioned. 
+ - A few bugs have been squashed. 
+ - UI Tweaks.
+ - Decomissioned Features are marked (see <a href="https://github.com/jdc20181/BeffsBrowser/wiki/Decomissioned-Features-coming">The Full List</a>)
+ - Added more Default search engine sites. 
+Added: Ask.com And AolSearch.
+
+If you have one you would like to see added request it!*
+
+
+
+*Yahoo Search can't be added at this time due to how the engine works. I appologize if this is your favorite engine but it isn't possible.
