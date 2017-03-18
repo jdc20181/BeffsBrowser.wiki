@@ -1,5 +1,5 @@
 
-** System Requirements **
+**System Requirements**
 
  **Minimum**
 
@@ -11,7 +11,7 @@ Windows 7
 
 **Reccomended**
 
-Windows 7 or newer 
+Windows 7 or newer (Developed on Windows 8.1)
 
 500 MB of storage space for the applications and keep around 1-2  GB free for data storage (Favorites, History etc)
 
