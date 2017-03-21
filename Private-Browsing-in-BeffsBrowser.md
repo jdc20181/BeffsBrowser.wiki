@@ -2,8 +2,7 @@
 
 **Go to the Menu drop down > Choose Private Browsing**
 
-![](http://screenshot.sh/mMdwXjn39ZeEV)
-
+See  screenshot for help
 
 # Settings
 
