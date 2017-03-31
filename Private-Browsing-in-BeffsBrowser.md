@@ -8,10 +8,9 @@ See  screenshot for help
 
 *Coming Version 1.6.3*
 
-By default the Private Browser will only allow navigation to sites with HTTPS (SSL). Just because a website uses HTTP (NOT SSL) doesn't mean its insecure but, the connection to the server is NOT private. 
+By Default, you will be warned against insecure websites. You can disable this in your settings. 
 
 To  **Disable** Click the Gear icon, and then unceck "Enable" and Check "Disable", and click the save button. 
 
-You will now be able to navigate sites without HTTPS.
-
+**Disabling Disables Secure Browsing**
 
