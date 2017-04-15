@@ -31,3 +31,8 @@ This is a little bit before the orignal launch date, which was July 4, 2015.
 *Did you know?* BeffsBrowser has gotten more than 1k downloads!
 
 
+# Release Notes 
+
+- Birthday Celebration
+
+**More will be announced soon!**
