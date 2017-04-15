@@ -1,0 +1,33 @@
+# Overview
+
+It has really been an awesome couple of years. And my project has made LOTS of improvments. When I first started on Codeplex, after moving from sourceforge, I was starting to get hundreds of downloads a week. And I really appreciate each and every user. The open source community is a wonderful place to be a part of, and I was amazed to see how big it really is. 
+
+To kick off the celebration:
+
+- BeffsBrowser Version 2.0 will be ready *before* the holiday (July 4th is a US holiday)
+
+- Fireworks and "Virtual" Birthday cake will be seen around BeffsBrowser. 
+
+- A boat load of new Beta features will be released, or at least a sneak peak of the features will be available. 
+
+After the celebrations, a patch update will remove all of the festivities, and bring a slick design that will launch us into a new era of development. 
+
+# Release Date
+
+At this time I am shooting to have it ready for June 24, 2017!
+
+This is a little bit before the orignal launch date, which was July 4, 2015. 
+
+# Did you know ?
+
+*Did you know?* BeffsBrowser was orignally named BeffsChromeProject becausee of the Chromium Browser Engine.
+
+*Did you know?* The first releases of BeffsBrowser wasn't in VB.net but, made with another application!
+
+*Did you know?* BeffsBrowser is **over** 200k lines of code. 
+
+*Did you know?* I have spent more than 1k hours coding BeffsBrowser Releases!
+
+*Did you know?* BeffsBrowser has gotten more than 1k downloads!
+
+
