@@ -35,4 +35,6 @@ This is a little bit before the orignal launch date, which was July 4, 2015.
 
 - Birthday Celebration
 
+- [Start-Page 2.0](https://github.com/jdc20181/BeffsBrowser/wiki/New-Start-Page-Coming-Soon!)
+
 **More will be announced soon!**
