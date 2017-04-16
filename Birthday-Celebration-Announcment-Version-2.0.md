@@ -33,8 +33,12 @@ This is a little bit before the orignal launch date, which was July 4, 2015.
 
 # Release Notes 
 
+*This release will feature a lot of new stuff, so many of the items listed have details within another page*
+
 - Birthday Celebration
 
 - [Start-Page 2.0](https://github.com/jdc20181/BeffsBrowser/wiki/New-Start-Page-Coming-Soon!)
+
+- [New Settings Layout (And more settings!)](https://github.com/jdc20181/BeffsBrowser/wiki/New-Settings-Area-Coming-V2)
 
 **More will be announced soon!**
