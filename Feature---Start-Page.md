@@ -1,4 +1,4 @@
-##Coming to version 1.6.0!
+
 
 Start page is a custom website, designed for you the users. 
 
@@ -20,7 +20,7 @@ Featured sites:
 
  - Youtube 
 
-#Custom Start page
+# Custom Start page
 
 Beginning sometime in the future you will be able to customize your start page, however, the catch is it will use cookies to save it, if you clear cookie data via your computer's control panel or via IE/Edge you will lose your custom settings. 
 
