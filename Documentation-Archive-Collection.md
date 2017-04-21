@@ -1,0 +1,124 @@
+# Mac OSX Support
+
+**Archived Documentation is no longer supported**
+
+# Coming soon!
+
+A light-weight browser for MacOSX is coming soon, built in C# and with the Mono Framework. 
+
+BeffsBrowser is coming to Mac, and it is coming soon!
+
+#Features
+
+  - Basic Browsing 
+
+  - Basic Settings 
+
+  - Many features of BeffsBrowser for windows. 
+
+  - And much much more. 
+
+I can't give too much information just yet, as I have just started working on it. But, I have a feeling it will be pretty cool once completed. 
+
+
+# New UI 
+
+**Archived Documentation is unsupported**
+
+*These changes are going to begin as more versions progress until 2.0 when the final stages are completed*
+
+# Releases bringing changes!
+
+In the works as of now, I am working on a better UI, this will be optional with the new way or the traditional way which ever suites your interest.
+
+At start up instead of traditionally, the browser window you will get a personal UI - Your Navigation Panel will allow you to go to different parts of BeffsBrowser, removing all the extra tool bars and such. 
+
+Now, as promised, you can start it up traditionally! 
+
+And it *Will* be in the traditional setting when you first download that release, you will have to change this in your settings. 
+
+Then navigation panel will be customizable in the future, some basics will not be removed such as the browser window or settings. As doing so would remove access from these crucial parts of the progam. 
+
+# Now, When is this coming?
+
+I would *estimate* this to *Start* rolling in a couple releases, I have hours of coding to bring this change to you and it will take me a while to do so. 
+
+# An OverView
+
+What does these changes include?
+
+ - Being able to remove or keep the tool bar, but still have access to all of BeffsBrowser's features.
+ - Easier open what you opened BeffsBrowser for without opening the browser window if you don't need it. 
+ - More Customizing options.
+
+So, in review, the changes will bring two things, A Navigation panel, that will not be closed unless you close the program, so in order to exit the program you must choose exit. 
+And you can keep or remove the tool bar above the browsing toolbar (where the navigation buttons are) - but still have access to all the features of BeffsBrowser. 
+
+
+# Changes Will occur over a period of time *Not*  in one release
+
+Due to the extent of the task it is to change a UI this much, I will only be slowly able to add the features - you can use the "Preview New UI" coming in Version 1.5.2 I will have the Buttons there then and so forth. Again, it will take hours to program this into BeffsBrowser and make it a centerpiece of the whole program
+
+The preview is not perminant, nor will it change the look of the browser window, you will just get to preview the new interface to navigate the entire program. Not all the options will be visiable at once as I still have to update the existing features and fix things, while also adding this new interface. 
+
+#S uggestions
+
+If you have a feature request or a suggestion on the UI changes, please create a issue like this-
+
+Suggestion: "Title of suggestion"
+
+
+# TimeLine of new UI
+
+Stage 1 (Planning)
+   
+
+
+The planning stage is where I take time to code something to near perfection and edit it in a later time
+
+Stage 2 (prepare)
+
+
+
+Next, I must prepare you the users for the changes - this comes in three (3) sub stages that won't release this major change too quickly. 
+
+ - Set a preview version to allow users to give feedback of the new UI
+
+ - Release a Public Beta version so ever user can test the new UI *Version 1.5.2 will allow all users to test the new UI*
+
+ - Start a beta version - with more tweaks as needed  *Version 1.5.3 to Version 1.5.5 will have tweaks before going into the final stages*
+ 
+Stage 3 (Releasing - and Editing) *Version TBD*
+
+Once released, the re-planning and preparing takes place, I make tweaks based on user ideas, and general fixes. 
+
+Final stage
+
+Removing the old UI will also take some time, so you will see many versions with UI Tweaks
+
+
+# Effective Release has been set!
+
+I have decided to do a few releases of beta testing and tweaking and will officially make the new UI a part of BeffsBrowser as of Version 2.0 through 2.2.0 
+
+*What I have done so far*
+
+ - Changed the UI of many features
+
+ - Made Navigation bar Adjustments
+
+ - Added Shortcuts to make the user have more easy access to task e.g. Refreshing a page 
+
+ - Started the open beta (coming to version 1.5.2) on the new UI (will officially be part as of Version 2.0 and 2.2.0)
+
+ - More changes are to come. 
+
+# Don't like the new UI ?
+
+Please Try it before you decide if you like it or not. 
+
+Good news, if you still don't like it!
+
+Eventually, the UI will be fully customizable, and the background will be customized to you the user. This is farther in the future, and will not be completely custom but with a special set of background images, these will be in various colors and designs, and eventually will include custom photos. 
+
+And also the "Retro" layout will still be availble via the application settings. 
