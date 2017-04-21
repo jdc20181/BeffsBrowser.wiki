@@ -1,6 +1,8 @@
+**Archived Documentation is unsupported**
+
 *These changes are going to begin as more versions progress until 2.0 when the final stages are completed*
 
-#Releases bringing changes!
+# Releases bringing changes!
 
 In the works as of now, I am working on a better UI, this will be optional with the new way or the traditional way which ever suites your interest.
 
@@ -12,11 +14,11 @@ And it *Will* be in the traditional setting when you first download that release
 
 Then navigation panel will be customizable in the future, some basics will not be removed such as the browser window or settings. As doing so would remove access from these crucial parts of the progam. 
 
-#Now, When is this coming?
+# Now, When is this coming?
 
 I would *estimate* this to *Start* rolling in a couple releases, I have hours of coding to bring this change to you and it will take me a while to do so. 
 
-#An OverView
+# An OverView
 
 What does these changes include?
 
@@ -28,20 +30,20 @@ So, in review, the changes will bring two things, A Navigation panel, that will 
 And you can keep or remove the tool bar above the browsing toolbar (where the navigation buttons are) - but still have access to all the features of BeffsBrowser. 
 
 
-#Changes Will occur over a period of time *Not*  in one release
+# Changes Will occur over a period of time *Not*  in one release
 
 Due to the extent of the task it is to change a UI this much, I will only be slowly able to add the features - you can use the "Preview New UI" coming in Version 1.5.2 I will have the Buttons there then and so forth. Again, it will take hours to program this into BeffsBrowser and make it a centerpiece of the whole program
 
 The preview is not perminant, nor will it change the look of the browser window, you will just get to preview the new interface to navigate the entire program. Not all the options will be visiable at once as I still have to update the existing features and fix things, while also adding this new interface. 
 
-#Suggestions
+#S uggestions
 
 If you have a feature request or a suggestion on the UI changes, please create a issue like this-
 
 Suggestion: "Title of suggestion"
 
 
-#TimeLine of new UI
+# TimeLine of new UI
 
 Stage 1 (Planning)
    
@@ -70,7 +72,7 @@ Final stage
 Removing the old UI will also take some time, so you will see many versions with UI Tweaks
 
 
-#Effective Release has been set!
+# Effective Release has been set!
 
 I have decided to do a few releases of beta testing and tweaking and will officially make the new UI a part of BeffsBrowser as of Version 2.0 through 2.2.0 
 
@@ -86,7 +88,7 @@ I have decided to do a few releases of beta testing and tweaking and will offici
 
  - More changes are to come. 
 
-#Don't like the new UI ?
+# Don't like the new UI ?
 
 Please Try it before you decide if you like it or not. 
 
