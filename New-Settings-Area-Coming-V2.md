@@ -1,8 +1,6 @@
 # Overview
 
-Right now, Settings is in need of a UI Touch up - So with the addition of a new look, Settings 2.0 will have a bigger platform, including individual windows for each settings area. E.g. BeffsBrowser.
-
-The changes will come in small intervals, hopefully fully released by V2.2
+V 1.6.3 will feature a new UI, and then after that more and more settings options will be added.
 
 # Features
 
@@ -16,4 +14,3 @@ The changes will come in small intervals, hopefully fully released by V2.2
 
   - Manage Visual Settings 
 
-*More will be announced!*
