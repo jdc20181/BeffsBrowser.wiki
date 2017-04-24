@@ -43,6 +43,6 @@ This is a little bit before the orignal launch date, which was July 4, 2015.
 
 - [Cookie Managment](https://github.com/jdc20181/BeffsBrowser/wiki/Cookies-Management-V2)
 
-
+- [Arcade Enhancments/NewFeatures](https://github.com/jdc20181/BeffsBrowser/wiki/Arcade-Enhancments-New-Features-V2)
 
 **More will be announced soon!**
