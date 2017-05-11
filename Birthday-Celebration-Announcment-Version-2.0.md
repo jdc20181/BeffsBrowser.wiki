@@ -46,4 +46,5 @@ This is a little bit before the orignal launch date, which was July 4, 2015.
 - [Arcade Enhancments/NewFeatures](https://github.com/jdc20181/BeffsBrowser/wiki/Arcade-Enhancments-New-Features-V2)
 
 - [BeffsBrowser Browser Enhancments](https://github.com/jdc20181/BeffsBrowser/wiki/BeffsBrowser-2.0-Enhancments)
+
 **More will be announced soon!**
