@@ -20,7 +20,7 @@ This is a little bit before the orignal launch date, which was July 4, 2015.
 
 # Did you know ?
 
-*Did you know?* BeffsBrowser was orignally named BeffsChromeProject becausee of the Chromium Browser Engine.
+*Did you know?* BeffsBrowser was orignally named BeffsChromeProject because of the Chromium Browser Engine.
 
 *Did you know?* The first releases of BeffsBrowser wasn't in VB.net but, made with another application!
 
@@ -29,6 +29,10 @@ This is a little bit before the orignal launch date, which was July 4, 2015.
 *Did you know?* I have spent more than 1k hours coding BeffsBrowser Releases!
 
 *Did you know?* BeffsBrowser has gotten more than 1k downloads!
+
+*Did you know?* Some versions of BeffsBrowser never made it to the public!
+
+*Did you know?* BeffsBrowser was the first thing I started to learn VB.Net.
 
 
 # Release Notes 
