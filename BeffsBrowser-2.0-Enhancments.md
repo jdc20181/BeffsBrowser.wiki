@@ -1,15 +1,14 @@
 # Features that make your browsing experience better
 
-**New Feature: BeffsBrowser Shudown - Enhancment**
+**Tab Warning Settings**
 
-Wanna close all other windows and fully exit BeffsBrowser when done browsing? Great! Coming 2.0, you will be able to use your settings, to toggle this feature. When enabled, you will be asked if you want to close ALL windows. I personally understand this *can* be useful or annoying, so you will be able to disable with ease! By default, this feature will be enabled.
+Some browsers like FireFox have a dialog that warns when you are closing a window with 2 or more tabs. While this feature has been around in BB for a while now, it needs a small enhancment. When you get v2.0 and open settings you will now be able to disable this dialog completely. **Work will be lost - so if you use any sites that may lose your work I suggest to keep warning enabled!**
 
-**More than 2 tabs Feature Upgrade**
+By **Default** it will be **enabled** so you will get this warning. 
 
-This feature is missing in some browsers, like Chrome, but enabled in BeffsBrowser, and Firefox. 
+**Bug Fix**
 
-This feature has been around for a while, so I am going to modify it where you can enable or disable it using settings. 
+The tab warning dialog would only appear if you had 2 tabs, it should have shown when you had 2 or MORE tabs. This has been resolved. 
 
 
 
-*Settings that matter most are little things that can improve your browsing experience signifcantly. Suggestions are welcome!*
