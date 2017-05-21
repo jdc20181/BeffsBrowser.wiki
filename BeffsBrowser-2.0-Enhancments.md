@@ -10,5 +10,8 @@ By **Default** it will be **enabled** so you will get this warning.
 
 The tab warning dialog would only appear if you had 2 tabs, it should have shown when you had 2 or MORE tabs. This has been resolved. 
 
+**NEW! BB will let you know you are offline!**
+
+From a older beta feature comes a new one! NetNotifier will be at your side telling you when you don't have access to the internet! This feature is in development and will have more details once it is done!
 
 
