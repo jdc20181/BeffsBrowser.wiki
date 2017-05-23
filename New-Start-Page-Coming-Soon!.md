@@ -1,14 +1,13 @@
 # OverView
 
-Currently Startpage 1.0 is loaded as a website page, like any other. Instead I want this to be a page that is loaded directly into the application natively. 
+Currently - V1 is a little short of a Custom experience. So I want to change that. 
 
-**Release Date**
+Coming in the update, you will now be able to save up to (5) sites. 
 
-Currently I hope to have the first version of this new design and product ready to go by v2 launch but it may not happen until the patch release set for Mid-July.
+Later on I will add Popular social media sites automatically so you can use your spaces for other stuff!
 
 
+SNEAK PEEK (Work in progress not completed product!)
 
-# Features
-
-Keep up to (5) of your most visited sites close to your fingertips with this wonderful new feature. These are loaded directly from your sites you choose in your settings. 
-
+This was taken in a seperate application away from the main code for extensive testing. All has passed only a few minor things you will barely notice :)
+![](https://jdc20181.github.io/StartPage/Startpagev2sneekpeek.png)
