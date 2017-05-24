@@ -27,8 +27,5 @@ Custom Background
 
 
 
+Finished product See the screenshot [here](http://prntscr.com/fblf7s)
 
-SNEAK PEEK (Work in progress not completed product!)
-
-This was taken in a seperate application away from the main code for extensive testing. All has passed only a few minor things you will barely notice :)
-![](http://prntscr.com/fblf7s)
