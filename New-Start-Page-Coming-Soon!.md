@@ -4,7 +4,28 @@ Currently - V1 is a little short of a Custom experience. So I want to change tha
 
 Coming in the update, you will now be able to save up to (5) sites. 
 
-Later on I will add Popular social media sites automatically so you can use your spaces for other stuff!
+**Features**
+
+Save up to (5) of your favorite sites 
+
+Popular Sites (Youtube, Facebook, Twitter just to name a few) Built in you can use your slots for something special!
+
+HTTPS Quality! I have taken pride in using my resources provided by github to my full advantage. Anything you navigate to by me is SECURE!
+
+And so much more!!!
+
+**FUTURE FEATURES**
+
+More slots. 
+
+Customize Default Slots
+
+Custom icons
+
+Custom Background
+
+
+
 
 
 SNEAK PEEK (Work in progress not completed product!)
