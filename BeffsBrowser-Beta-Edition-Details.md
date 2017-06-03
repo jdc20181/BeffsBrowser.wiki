@@ -15,3 +15,5 @@ And much more!
 *Features Explained*
 
 Currently there will *not* be any of the current BB features in this beta testing version, this is because I will be gradually adding them due to the fact of interferences with compatibility of the new webbrowser engine.
+
+Each feature will gradually get added as I do extensive testing on these changes. Another issue I am currently facing is a Windows 8 or later compatibility. I am using a Windows 8.1 machine, if I can't get it to work on my machine it can't be developed. 
