@@ -41,7 +41,7 @@ This is a little bit before the orignal launch date, which was July 4, 2015.
 
 - Birthday Celebration
 
-- [Start-Page 2.0](https://github.com/jdc20181/BeffsBrowser/wiki/New-Start-Page-Coming-Soon!)
+- [Start-Page 2.0](https://github.com/jdc20181/BeffsBrowser/wiki/New-Start-Page-Coming-Soon!) *Will not be released v2 due to the engine change*
 
 - [New Settings Layout (And more settings!)](https://github.com/jdc20181/BeffsBrowser/wiki/New-Settings-Area-Coming-V2)
 
@@ -50,5 +50,7 @@ This is a little bit before the orignal launch date, which was July 4, 2015.
 - [Arcade Enhancments/NewFeatures](https://github.com/jdc20181/BeffsBrowser/wiki/Arcade-Enhancments-New-Features-V2)
 
 - [BeffsBrowser Browser Enhancments](https://github.com/jdc20181/BeffsBrowser/wiki/BeffsBrowser-2.0-Enhancments)
+
+- BeffsBrowsers' Webbrowser Engine is being changed to Gecko! 
 
 **More will be announced soon!**
