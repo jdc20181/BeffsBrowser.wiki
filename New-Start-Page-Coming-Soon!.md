@@ -1,4 +1,4 @@
-**Currently this feature will not be released on time because of the upgrade with the browser engine. This feature may be completed by release but for now it is being marked for the next update!**
+**Resolved. Feature will be released as planned :)**
 
 # OverView
 
