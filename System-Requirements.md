@@ -3,7 +3,7 @@
 
  **Minimum**
 
-~~ Windows 7 ~~
+~~Windows 7~~
 
 
 200 MB of storage space + 1GB for data storage (See below for details)
