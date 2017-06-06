@@ -51,6 +51,6 @@ This is a little bit before the orignal launch date, which was July 4, 2015.
 
 - [BeffsBrowser Browser Enhancments](https://github.com/jdc20181/BeffsBrowser/wiki/BeffsBrowser-2.0-Enhancments)
 
-- BeffsBrowsers' Webbrowser Engine is being changed to Gecko! 
+- [BeffsBrowsers' Webbrowser Engine is being changed to Gecko!](https://github.com/jdc20181/BeffsBrowser/wiki/New-Webbrowser-Engine-for-V2-Update!)
 
 **More will be announced soon!**
