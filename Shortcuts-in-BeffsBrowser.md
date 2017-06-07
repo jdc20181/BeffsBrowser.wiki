@@ -1,9 +1,10 @@
 *Subject to change*
 
+Enter = Navigate
 
-ctrl + S = Save Page
+~~ctrl + S = Save Page~~ **Removed**
 
-Ctrl + P = Print Preview
+~~Ctrl + P = Print Preview~~ **Removed**
 
 Ctrl + Shift + S = Settings
 
@@ -13,9 +14,9 @@ Ctrl + B = Backward
 
 Ctrl + Tab = New tab
 
-Ctrl + Alt + R = Refresh *Changed based on user feedback*
+Ctrl + Alt + R = Refresh *Pending another change*
 
-Ctrl + E = Stop
+~~Ctrl + E = Stop~~ **Removed**
 
 Ctrl + F = FullScreen
 
