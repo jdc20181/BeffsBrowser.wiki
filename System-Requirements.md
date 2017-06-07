@@ -36,7 +36,7 @@ Just Reccomended Numbers for better performance!
 
 Windows 8 or newer
 
-1GB of storage space for the application and 1Gb for data storage (Favorites, History etc)
+350MB of storage space for the application and 1Gb for data storage (Favorites, History etc)
 
 4 GB of Ram or larger
 
