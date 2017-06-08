@@ -1,0 +1,25 @@
+# Version 2.1 is around the corner!
+
+With Version 2.0 Released, it will be time for some improvement, with a patch release. This release will include stability, and other misc. Fixes. 
+
+**Notes**
+
+- Fixing/Changing Mechanics for Favorites
+
+This will fix Double Entries indefiently. 
+
+- Updating the UI of Favorites and History
+
+The History, and Favorites UI will now match that of Settings page, with the same background. Grouping these special dialogs, and parts will make BB more professional.
+
+
+- Adding Weather Feature (BETA)
+
+- Removal of Top MenuStrip
+
+After hard debating, the removal of the menustrip will give BB a Clean Design. 
+
+**More information and more details on new additions will be released soon!**
+
+ 
+
