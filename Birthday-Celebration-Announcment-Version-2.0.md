@@ -14,6 +14,8 @@ After the celebrations, a patch update will remove all of the festivities, and b
 
 # Release Date
 
+**Released 6/8/17 ahead of schedule!**
+
 At this time I am shooting to have it ready for June 24, 2017!
 
 This is a little bit before the orignal launch date, which was July 4, 2015. 
