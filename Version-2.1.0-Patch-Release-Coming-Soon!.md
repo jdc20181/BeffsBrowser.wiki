@@ -19,6 +19,17 @@ The History, and Favorites UI will now match that of Settings page, with the sam
 
 After hard debating, the removal of the menustrip will give BB a Clean Design. 
 
+- Fixing Bugs to make performance better
+
+- Addressing the hangup on launch caused by Gecko (May be addressed using a second splash screen while it loads)
+
+- Cleaning up BeffsEasyNotes, and readdressing key issues.
+
+- Slots Game Fixes 
+   - Custom Quick Bets
+   - When you have less than required to bid, quick bets will be disabled e.g  Quick bets 100 and larger if you have a balance of less than 100.
+
+
 **More information and more details on new additions will be released soon!**
 
  
