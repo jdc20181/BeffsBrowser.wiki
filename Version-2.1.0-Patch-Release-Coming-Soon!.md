@@ -26,8 +26,11 @@ After hard debating, the removal of the menustrip will give BB a Clean Design.
 - Cleaning up BeffsEasyNotes, and readdressing key issues.
 
 - Slots Game Fixes 
-   - Custom Quick Bets
+   - Custom Quick Bets (WIP, you will have the option of 2 quickbets for now during testing)
    - When you have less than required to bid, quick bets will be disabled e.g  Quick bets 100 and larger if you have a balance of less than 100.
+   - Bug Fix
+   - Added some new mechanics (Can't say a lot right now, will add more details later!)
+ 
 
 
 **More information and more details on new additions will be released soon!**
