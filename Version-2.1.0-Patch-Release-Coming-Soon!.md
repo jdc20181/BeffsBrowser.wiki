@@ -31,6 +31,11 @@ After hard debating, the removal of the menustrip will give BB a Clean Design.
    - Bug Fix
    - Added some new mechanics (Can't say a lot right now, will add more details later!)
  
+- Discontinued Arcade Features:
+  - Math quiz 
+  - Hangman
+
+
 
 
 **More information and more details on new additions will be released soon!**
