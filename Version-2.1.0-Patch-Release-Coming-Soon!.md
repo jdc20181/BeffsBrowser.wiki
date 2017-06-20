@@ -13,7 +13,7 @@ This will fix Double Entries indefiently.
 The History, and Favorites UI will now match that of Settings page, with the same background. Grouping these special dialogs, and parts will make BB more professional.
 
 
-- Adding Weather Feature (BETA)
+~~- Adding Weather Feature (BETA)~~ *Won't be ready*
 
 - Removal of Top MenuStrip
 
@@ -34,6 +34,7 @@ After hard debating, the removal of the menustrip will give BB a Clean Design.
 - Discontinued Arcade Features:
   - Math quiz 
   - Hangman
+
 
 
 
