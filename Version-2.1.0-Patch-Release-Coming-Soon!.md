@@ -38,7 +38,6 @@ After hard debating, the removal of the menustrip will give BB a Clean Design.
 
 
 
-
 **More information and more details on new additions will be released soon!**
 
  
