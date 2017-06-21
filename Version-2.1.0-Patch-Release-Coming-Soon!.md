@@ -39,6 +39,15 @@ After hard debating, the removal of the menustrip will give BB a Clean Design.
   - Adding Windows Metro Framework. (see [here](http://www.c-sharpcorner.com/article/how-to-use-modernui-framework-in-windows-forms/ ) )
   - WIP, so may not be entirely added in this update. But it is happening.
 
+*Other Notes*
+
+I am working on a few tweaks, first off, revamping of BeffsEasyNotes, it will be getting a UI Revamp. I am working on a different settings layout, including redesigning using the Windows Metro Framework. Eliminating
+
+
+
+
+
+
 
 **More information and more details on new additions will be released soon!**
 
