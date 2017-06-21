@@ -41,7 +41,9 @@ After hard debating, the removal of the menustrip will give BB a Clean Design.
 
 *Other Notes*
 
-I am working on a few tweaks, first off, revamping of BeffsEasyNotes, it will be getting a UI Revamp. I am working on a different settings layout, including redesigning using the Windows Metro Framework. Eliminating
+I am working on a few tweaks, first off, revamping of BeffsEasyNotes, it will be getting a UI Revamp. I am working on a different settings layout, including redesigning using the Windows Metro Framework. I am also working on eliminating multiple checkboxes for settings, instead there will be toggle buttons.
+
+More details to come on these notes, and some may occcur in later releases. Undecided currently.
 
 
 
