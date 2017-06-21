@@ -37,7 +37,7 @@ After hard debating, the removal of the menustrip will give BB a Clean Design.
 
 - UI Upgrades 
   - Adding Windows Metro Framework. (see [here](http://www.c-sharpcorner.com/article/how-to-use-modernui-framework-in-windows-forms/ ) )
-
+  - WIP, so may not be entirely added in this update. But it is happening.
 
 
 **More information and more details on new additions will be released soon!**
