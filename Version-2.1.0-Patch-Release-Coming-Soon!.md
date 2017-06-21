@@ -36,7 +36,7 @@ After hard debating, the removal of the menustrip will give BB a Clean Design.
   - Hangman
 
 - UI Upgrades 
-  - Adding Windows Metro Framework. (see [here](http://www.c-sharpcorner.com/article/how-to-use-modernui-framework-in-windows-forms/ )
+  - Adding Windows Metro Framework. (see [here](http://www.c-sharpcorner.com/article/how-to-use-modernui-framework-in-windows-forms/ ) )
 
 
 
