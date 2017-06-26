@@ -39,6 +39,9 @@ After hard debating, the removal of the menustrip will give BB a Clean Design.
   - Adding Windows Metro Framework. (see [here](http://www.c-sharpcorner.com/article/how-to-use-modernui-framework-in-windows-forms/ ) )
   - WIP, so may not be entirely added in this update. But it is happening.
 
+ - Adjustments to the UI on the Nav. Bar, including moving of the clock it is now on the start up UI instead of in browser.
+
+
 *Other Notes*
 
 I am working on a few tweaks, first off, revamping of BeffsEasyNotes, it will be getting a UI Revamp. I am working on a different settings layout, including redesigning using the Windows Metro Framework. I am also working on eliminating multiple checkboxes for settings, instead there will be toggle buttons.
