@@ -43,7 +43,12 @@ After hard debating, the removal of the menustrip will give BB a Clean Design.
 
 I am working on a few tweaks, first off, revamping of BeffsEasyNotes, it will be getting a UI Revamp. I am working on a different settings layout, including redesigning using the Windows Metro Framework. I am also working on eliminating multiple checkboxes for settings, instead there will be toggle buttons.
 
-More details to come on these notes, and some may occcur in later releases. Undecided currently.
+**New Feature Coming : Site Restore**
+
+I have been working on a new feature, and design wise it will be more modern, and creative unlike the "Restore from last session" for Bad-Shutdowns with  lets say Chrome Firefox, or other major browsers, it will be a better way to restore your  last session, even if it wasn't a bad shutdown. 
+
+See all the details [here](https://github.com/jdc20181/BeffsBrowser/wiki/Site-Restore-Feature-Coming-soon!)
+
 
 
 
