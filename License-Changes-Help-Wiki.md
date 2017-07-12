@@ -1,10 +1,10 @@
-#About
+# About
 
 Effective 3.21.17 BeffsBrowser will be moved to a more simple license. The *MIT license*. 
 
 The change is simply because *The Mozilla Public License* is too "complex" and I simply don't want user's stressed over the license. 
 
-#Understanding
+# Understanding
 
 The License will be displayed in the newly added license area. I also added the disclaimer for the icons, it doesn't require such attributes,but I decided to accredit the author of the icons - Which I really do appreciate!
 
@@ -31,6 +31,6 @@ Many "Commercial" products use open source components, for example IOS - they us
 By **NOT** showing the license, with the copyright notice you are breachign the license, therefore should not use my project or any components. 
 
 
-#License
+# License
 
-See [License](https://github.com/jdc20181/BeffsBrowser/wiki/License-Changes-Effective-Version-1.6.2)
+See [License](https://github.com/jdc20181/BeffsBrowser/blob/master/LICENSE)
