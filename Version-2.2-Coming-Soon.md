@@ -12,6 +12,9 @@
 
 - Fixed Tab Heading Bug
 
+- Optomizing Misc Panels, When you close a panel the main panel will appear. 
+  - Closing the start up panel will now close the application. 
+
 
 
 *More details to be released*
