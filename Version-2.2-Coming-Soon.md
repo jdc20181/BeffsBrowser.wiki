@@ -4,7 +4,9 @@
 
  - BrowserRestore Beta, currently in development, and announced in last releases notes. 
 
- - Extensions, including some Firefox Extensions. 
+ - Extensions, ~~including some Firefox Extensions~~ . 
+
+
 
 **Bug Fixes**
 
