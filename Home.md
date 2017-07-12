@@ -1,5 +1,6 @@
 Welcome to the Beffsbrowser wiki!
 
-I am constantly adding new wiki pages - so you can navigate to those by using the menu to the right of your screen.
+The Wiki is the Help Desk solution to many issues with BeffsBrowser. Always check through the wiki before creating a issue, as major issues that have work arounds will be displayed in a dedicated wiki page. 
 
-Thanks for supporting  BeffsBrowser and the open source community
+The wiki is also the place for announcment details, and release notes. 
+
