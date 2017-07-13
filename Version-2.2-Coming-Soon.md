@@ -6,7 +6,7 @@
 
  ~~- Extensions, including some Firefox Extensions~~ . 
 
-     - Feature will be delayed for a long period of time - most likely will come in a later release down the road.
+ Feature will be delayed for a long period of time - most likely will come in a later release down the road.
 
 
  - More control over Tabs, introducing first, Close All Tabs to the right. 
