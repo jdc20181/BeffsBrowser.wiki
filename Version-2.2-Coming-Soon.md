@@ -12,6 +12,8 @@
 **Bug Fixes**
 
 - Fixed Tab Heading Bug
+  - Additional fixes were added for this bug.
+
 
 **Enhancments/Changes/Updates**
 
