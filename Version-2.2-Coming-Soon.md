@@ -6,7 +6,8 @@
 
  - Extensions, ~~including some Firefox Extensions~~ . 
 
-
+ - More control over Tabs, introducing first, Close All Tabs to the right. 
+   - Use the context menu by right clicking the head of a tab. 
 
 **Bug Fixes**
 
