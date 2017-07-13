@@ -4,7 +4,9 @@
 
  - BrowserRestore Beta, currently in development, and announced in last releases notes. 
 
- - Extensions, ~~including some Firefox Extensions~~ . 
+ ~~- Extensions, including some Firefox Extensions~~ . 
+     - Feature will be delayed for a long period of time - most likely will come in a later release down the road.
+
 
  - More control over Tabs, introducing first, Close All Tabs to the right. 
    - Use the context menu by right clicking the head of a tab. 
