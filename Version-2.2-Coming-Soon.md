@@ -5,6 +5,7 @@
  - BrowserRestore Beta, currently in development, and announced in last releases notes. 
 
  ~~- Extensions, including some Firefox Extensions~~ . 
+
      - Feature will be delayed for a long period of time - most likely will come in a later release down the road.
 
 
