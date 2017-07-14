@@ -18,7 +18,10 @@
 - Fixed Tab Heading Bug
   - Additional fixes were added for this bug.
 
-- Addressing Printing Bug (Work in progress)
+- Addressed Printing Bug 
+  - Added printing support
+  - Still no Print Preview Support
+  - Printing requires JS to be enabled
 
 **Enhancments/Changes/Updates**
 
