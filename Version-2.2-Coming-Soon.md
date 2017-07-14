@@ -12,7 +12,6 @@
  - More control over Tabs, introducing first, Close All Tabs to the right. 
    - Use the context menu by right clicking the head of a tab. 
 
- - Added Cusor Effects for Page loading. 
 
 **Bug Fixes**
 
@@ -28,5 +27,7 @@
 - Updating Private Browsing Mode
   - Now runs with Gecko, but is not 100% private - some data is collected to websites. 
   - Top parts of pages are cut off, this issue is being investigated, may not be solved before release. 
+
+ - Added Cusor Effects for Page loading. 
 
 *More details to be released*
