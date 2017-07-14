@@ -34,4 +34,6 @@
 
  - Added Cusor Effects for Page loading. 
 
+ - Enhance the Check for updates panel, to handle just checking for a new version rather than a manual URL, I suspose somehow maybe getting the last digits, and if it is equal more than current version number it is valid. 
+
 *More details to be released*
