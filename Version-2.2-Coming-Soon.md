@@ -20,7 +20,7 @@
 
 - Addressed Printing Bug 
   - Added printing support
-  - Still no Print Preview Support
+  ~~- Still no Print Preview Support~~  No plans to add support for print previewing.
   - Printing requires JS to be enabled
 
 **Enhancments/Changes/Updates**
