@@ -41,7 +41,8 @@
     - Added 3 additional quick pick websites. 
     - Changed Facebook's icon to the official one. 
     - The UI is changing for startpage soon, it will be more organized, and have many more quick pick websites. 
-    ~~- Increasing custom sites to 10, gradually will be worked up to the max capacity, 50.~~ Peformance fails with more than 5 
+    
+~~- Increasing custom sites to 10, gradually will be worked up to the max capacity, 50.~~ Peformance fails with more than 5 
 
 
 
