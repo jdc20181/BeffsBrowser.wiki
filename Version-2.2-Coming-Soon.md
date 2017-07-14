@@ -30,8 +30,9 @@
   - Closing the start up panel will now close the application. 
 
 - Updating Private Browsing Mode
-  - Now runs with Gecko, but is not 100% private - some data is collected to websites. 
-  - Top parts of pages are cut off, this issue is being investigated, may not be solved before release. 
+  - Uses Private Browsing settings
+  - Overlap of the tabs will be solved with a tab control. 
+
 
  - Added Cusor Effects for Page loading. 
 
