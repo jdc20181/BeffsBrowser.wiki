@@ -41,4 +41,18 @@
     - Added 3 additional quick pick websites. 
     - Changed Facebook's icon to the official one. 
     - The UI is changing for startpage soon, it will be more organized, and have many more quick pick websites. 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 *More details to be released*
