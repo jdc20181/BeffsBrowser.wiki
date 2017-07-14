@@ -6,7 +6,6 @@
    - Development has started, will partially be added next release. 
 
 
- Feature will be delayed for a long period of time - most likely will come in a later release down the road.
 
 
  - More control over Tabs, introducing first, Close All Tabs to the right. 
@@ -20,7 +19,6 @@
 
 - Addressed Printing Bug 
   - Added printing support
-  ~~- Still no Print Preview Support~~  No plans to add support for print previewing.
   - Printing requires JS to be enabled
 
 **Enhancments/Changes/Updates**
@@ -47,7 +45,6 @@
     - Changed Facebook's icon to the official one. 
     - The UI is changing for startpage soon, it will be more organized, and have many more quick pick websites. 
     
-~~- Increasing custom sites to 10, gradually will be worked up to the max capacity, 50.~~ Peformance fails with more than 5 
 
 
 
