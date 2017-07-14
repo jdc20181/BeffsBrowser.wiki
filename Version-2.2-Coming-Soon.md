@@ -37,4 +37,8 @@
 
  - Enhance the Check for updates panel, to handle just checking for a new version rather than a manual URL, I suspose somehow maybe getting the last digits, and if it is equal more than current version number it is valid. 
 
+ - StartPage Updates
+    - Added 3 additional quick pick websites. 
+    - Changed Facebook's icon to the official one. 
+
 *More details to be released*
