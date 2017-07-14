@@ -3,6 +3,7 @@
  **New Features**
 
  - BrowserRestore Beta, currently in development, and announced in last releases notes. 
+   - Development has started, will partially be added next release. 
 
  ~~- Extensions, including some Firefox Extensions~~ . 
 
