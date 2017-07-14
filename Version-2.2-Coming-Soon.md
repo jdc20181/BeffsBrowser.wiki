@@ -18,6 +18,7 @@
 - Fixed Tab Heading Bug
   - Additional fixes were added for this bug.
 
+- Addressing Printing Bug (Work in progress)
 
 **Enhancments/Changes/Updates**
 
