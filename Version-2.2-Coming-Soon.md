@@ -32,7 +32,12 @@
 - Updating Private Browsing Mode
   - Uses Private Browsing settings
   - Overlap of the tabs will be solved with a tab control. 
-
+  - Tabs were added
+  - Dynmaic loading was added
+  - Removed Settings - Not compatible with Gecko.
+  - Added FullScreen Support 
+  - Dynamic Sized, looks nearly the same as Normal BeffsBrowser
+  
 
  - Added Cusor Effects for Page loading. 
 
