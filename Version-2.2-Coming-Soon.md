@@ -48,7 +48,13 @@
 
 
 
+**Temporary Removal of several Key features**
 
+- BeffsEasyNotes 
+
+- BeffsEasyScreenCapture
+
+These caused issues during the investigation/trouble shooting of the initial issues with building BB, once these issues are solved, the next release will continue as normal, however, these features will be disabled for rebuilding. Some of the components of these tools were removed during the trouble shooting process making things like the notifyer and spell check to be removed. 
 
 
 
