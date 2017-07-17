@@ -15,3 +15,9 @@ While I value the author of the spellcheck, very much, and appreciate the public
 The changes will be visual updates, and under the hood as well as mechanical updates. 
 
 Stay tuned, I will post only the major changes 👍 
+
+Current Plans:
+
+New Design
+
+*List will be updated, will be ready by Version 2.6*
