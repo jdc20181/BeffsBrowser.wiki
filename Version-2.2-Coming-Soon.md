@@ -51,7 +51,7 @@
 
  - Feature Renovations: BeffsEasyNotes
     - See the changes in BeffsEasyNotes 2.0 including the name Change in this [wiki](https://github.com/jdc20181/BeffsBrowser/wiki/BeffsEasyNotes-2.0)!
-
+    - Planned to be completed by version 2.6
 
 
 
