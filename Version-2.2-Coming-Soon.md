@@ -3,8 +3,7 @@
  **New Features**
 
  - BrowserRestore Beta, currently in development, and announced in last releases notes. 
-   - Development has started, will partially be added next release. 
-
+    - Completed, the Browser Restore Viewer will not happen. Each Session is removed after it is restored. 
 
 
 
