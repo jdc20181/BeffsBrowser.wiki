@@ -46,15 +46,14 @@
     - The UI is changing for startpage soon, it will be more organized, and have many more quick pick websites. 
     
 
+ - Dependency Removal: Notification System for BeffsEasyCapture Tool. 
+   - The Notification system is unneccessary, and was removed. 
+
+ - Feature Renovations: BeffsEasyNotes
+    - See the changes in BeffsEasyNotes 2.0 including the name Change in this [wiki](https://github.com/jdc20181/BeffsBrowser/wiki/BeffsEasyNotes-2.0)!
 
 
-**Temporary Removal of several Key features**
 
-- BeffsEasyNotes 
-
-- BeffsEasyScreenCapture
-
-These caused issues during the investigation/trouble shooting of the initial issues with building BB, once these issues are solved, the next release will continue as normal, however, these features will be disabled for rebuilding. Some of the components of these tools were removed during the trouble shooting process making things like the notifyer and spell check to be removed. 
 
 
 
