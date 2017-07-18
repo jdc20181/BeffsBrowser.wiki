@@ -57,6 +57,10 @@
     - Planned to be completed by version 2.6
 
 
+- Enhancments to Update Screen
+    - Auto-Update Notifications (will run each time you open BB)
+    - Updates Panel Enhancements.
+    
 
 
 
