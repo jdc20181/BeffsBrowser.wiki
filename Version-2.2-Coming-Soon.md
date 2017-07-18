@@ -20,6 +20,9 @@
   - Added printing support
   - Printing requires JS to be enabled
 
+- Addressing issues with REcapache for reporting bugs. 
+  
+
 **Enhancments/Changes/Updates**
 
 - Optomizing Misc Panels, When you close a panel the main panel will appear. 
