@@ -51,8 +51,7 @@
  - Dependency Removal: Notification System for BeffsEasyCapture Tool. 
    - The Notification popup system is unneccessary, and was removed - instead, you will just see the picture in the form immediately
    - Updating the Save system, Auto-Save. Saves based on Date, and Time.
-         - Addressing saving issues. BeffsEasyCapture may be removed.
-
+   - Note that since this new save system will be completely beta, you can resave the image. 
 
 
  - Feature Renovations: BeffsEasyNotes
