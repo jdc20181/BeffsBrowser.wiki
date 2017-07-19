@@ -63,7 +63,8 @@
     - Auto-Update Notifications (will run each time you open BB)
     - Updates Panel Enhancements.
     
-
+- Settings improvments
+  - Updated UI more.
 
 
 
