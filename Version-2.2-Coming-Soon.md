@@ -70,6 +70,12 @@
 - Paint is being Discontinued
   - Failed to meet the proceedings to move forward in development will be removed as of V 2.2
 
+- Calendar Discontinued
+  - Development for this feature has been discontinued.
+
+- Weather Discontiued
+  - All dev plans for this feature have been discontinued.
+
 
 
 
