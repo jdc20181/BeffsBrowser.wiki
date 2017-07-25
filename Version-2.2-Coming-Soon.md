@@ -66,6 +66,12 @@
 - Settings improvments
   - Updated UI more.
 
+- Enhancments: Under The Hood fixes
+  - Increased Rendering Speed.
+  - Addressed rendering bugs.
+  - Optomized performance.
+  - Optomized Navigation.
+
 
 **Discontinued Features**
 
