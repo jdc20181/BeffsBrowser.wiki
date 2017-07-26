@@ -10,3 +10,10 @@ Some plans:
 
 - Fix more bugs.
 
+**Simplifying Update Panel**
+
+Moving forward instead of a ENTIRE panel - It will be simplified!
+
+No more Panel, the icon will sit on the startup screen (You will then be taken to BB Window to download the update)
+
+Auto-Updates are on the way! You will be prompted, and it will install. 
