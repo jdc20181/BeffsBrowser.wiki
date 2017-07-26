@@ -36,7 +36,7 @@
   - Removed Settings - Not compatible with Gecko.
   - Added FullScreen Support 
   - Dynamic Sized, looks nearly the same as Normal BeffsBrowser
-  
+  - Applied the same stability fixes under the hood as main browser.
 
  - Added Cusor Effects for Page loading. 
 
@@ -71,6 +71,7 @@
   - Addressed rendering bugs.
   - Optomized performance.
   - Optomized Navigation.
+
 
 
 **Discontinued Features**
