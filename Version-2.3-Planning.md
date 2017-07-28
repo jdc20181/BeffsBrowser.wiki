@@ -1,6 +1,6 @@
 **Whats in this release?**
 
-This release will be focused on Private Browsing and optomizing performance. 
+This release will be focused on Private Browsing and optomizing performance. As well as Feature updates and under the hood mechanics that will make BB more stable.
 
 Some plans:
 
