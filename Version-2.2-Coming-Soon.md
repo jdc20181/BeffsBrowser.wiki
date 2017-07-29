@@ -90,7 +90,11 @@
 
 
 
-
+- Depreciation Life Cycle: Arcade is being Depreciated/Discontinued:
+    - Removed Buttons Game
+    - Removed Tappy Bird
+    - Remaining Games will be removed in the next version of BB. 
+    - Official Notice in this [wiki](https://github.com/jdc20181/BeffsBrowser/wiki/Depreciation-of-Arcade-Moving-BeffsBrowser-Forward)
 
 
 
