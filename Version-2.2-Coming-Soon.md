@@ -72,7 +72,10 @@
   - Optomized performance.
   - Optomized Navigation.
 
-
+- UI Updates
+  - Flat buttons are now used
+  - Changed Background to something more colorful.
+  - Updated UI of Tab Control, more of these updates will come along in this release and several future releases.
 
 **Discontinued Features**
 
