@@ -25,6 +25,9 @@
 
 **Enhancments/Changes/Updates**
 
+- Changes in design to URL box - Take a look at 2.3 notes for additional future changes
+
+
 - Optomizing Misc Panels, When you close a panel the main panel will appear. 
   - Closing the start up panel will now close the application. 
 
