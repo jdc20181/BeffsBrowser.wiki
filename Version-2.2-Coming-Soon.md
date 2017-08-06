@@ -1,3 +1,5 @@
+**Version 2.2 has been released**
+
 # Version 2.2 Release Notes
 
  **New Features**
