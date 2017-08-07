@@ -16,7 +16,7 @@ Some plans:
 
 - Design/Layout Changes
 
-
+- Simplified Updating mechanism
 
 **Simplifying Update Panel**
 
@@ -25,6 +25,19 @@ Moving forward instead of a ENTIRE panel - It will be simplified!
 No more Panel, the icon will sit on the startup screen (You will then be taken to BB Window to download the update)
 
 Auto-Updates are on the way! You will be prompted, and it will install. 
+
+
+**Simplified Under the Hood of Updates**
+
+A simplier but more powerful system will replace the old update system, the new system will consist of the same old panel, but will not show the download button unless there is a update. For easier convience a Update button will be included on the main panel, this will be shown when an update is ready. 
+
+Upon clicking the update button, the new release will be downloaded and then you will be prompt for authorization and further instructions through setup. 
+
+Moving this direction will make BB updates faster and less dependent on Front end/ User interaction for updates. 
+
+**In some cases updates will fail to download due to your security policy,firewall, filters, or anti virus software, you can manually download the update by going to the latest release and downloading the MSI file.**
+
+
 
 **Design settings BETA**
 
