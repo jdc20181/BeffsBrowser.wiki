@@ -1,3 +1,9 @@
+
+**Not Final Plan notes**
+
+Release will be at End of September to Early october for this release. Things may change during that time frame, these notes aren't final and will be changing frequently during the devlopment period.
+
+
 **Whats in this release?**
 
 This release will be focused on Private Browsing and optomizing performance. As well as Feature updates and under the hood mechanics that will make BB more stable.
