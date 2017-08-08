@@ -24,6 +24,9 @@ Some plans:
 
 - Simplified Updating mechanism
 
+- Archiving/depreciation of arcade
+
+
 **Simplifying Update Panel**
 
 Moving forward instead of a ENTIRE panel - It will be simplified!
@@ -60,3 +63,11 @@ The design controls are going to be pretty simple, however, eventually they will
 Part 1 was launched with Version 2.2, Version 2.3 will have improvments ,finishing touches on the new design, and new layout configuring. 
 
 
+**Depreciation of Arcade, shifting focus to utilities, and extending BB**
+
+Over the last few releases, I have focused mainly on the browser component and the whole shell of BB, and other misc under the hood components as well as some designer things, the focus will now shift on improving bb, and a more effecient useful browser is what everyone wants. 
+
+To achieve this officially as of 2.3, arcade will no longer be accessible. 
+
+
+Arcade has seen better days, and the legacy it has had on BB will not be forgotten. 
