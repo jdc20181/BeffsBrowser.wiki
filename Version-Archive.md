@@ -54,6 +54,41 @@ This is a little bit before the orignal launch date, which was July 4, 2015.
 
 - [Start-Page 2.0](https://github.com/jdc20181/BeffsBrowser/wiki/New-Start-Page-Coming-Soon!) *Planned to be released v2!*
 
+**Resolved. Feature will be released as planned :)**
+
+# OverView
+
+Currently - V1 is a little short of a Custom experience. So I want to change that. 
+
+Coming in the update, you will now be able to save up to (5) sites. 
+
+**Features**
+
+Save up to (5) of your favorite sites 
+
+Popular Sites (Youtube, Facebook, Twitter just to name a few) Built in you can use your slots for something special!
+
+HTTPS Quality! I have taken pride in using my resources provided by github to my full advantage. Anything you navigate to by me is SECURE!
+
+And so much more!!!
+
+**FUTURE FEATURES**
+
+More slots. 
+
+Customize Default Slots
+
+Custom icons
+
+Custom Background
+
+
+
+
+Finished product See the screenshot [here](http://prntscr.com/fblf7s)
+
+
+
 - [New Settings Layout (And more settings!)](https://github.com/jdc20181/BeffsBrowser/wiki/New-Settings-Area-Coming-V2)
 
 # Overview
@@ -78,6 +113,23 @@ V 1.6.3 will feature a new UI, and then after that more and more settings option
 - [Arcade Enhancments/NewFeatures](https://github.com/jdc20181/BeffsBrowser/wiki/Arcade-Enhancments-New-Features-V2)
 
 - [BeffsBrowser Browser Enhancments](https://github.com/jdc20181/BeffsBrowser/wiki/BeffsBrowser-2.0-Enhancments)
+# Features that make your browsing experience better
+
+**Tab Warning Settings**
+
+Some browsers like FireFox have a dialog that warns when you are closing a window with 2 or more tabs. While this feature has been around in BB for a while now, it needs a small enhancment. When you get v2.0 and open settings you will now be able to disable this dialog completely. **Work will be lost - so if you use any sites that may lose your work I suggest to keep warning enabled!**
+
+By **Default** it will be **enabled** so you will get this warning. 
+
+**Bug Fix**
+
+The tab warning dialog would only appear if you had 2 tabs, it should have shown when you had 2 or MORE tabs. This has been resolved. 
+
+**NEW! BB will let you know you are offline!**
+
+From a older beta feature comes a new one! NetNotifier will be at your side telling you when you don't have access to the internet! This feature is in development and will have more details once it is done!
+
+
 
 - [BeffsBrowsers' Webbrowser Engine is being changed to Gecko!](https://github.com/jdc20181/BeffsBrowser/wiki/New-Webbrowser-Engine-for-V2-Update!)
 
