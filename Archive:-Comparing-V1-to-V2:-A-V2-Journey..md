@@ -1,3 +1,5 @@
+**Archived**
+
 # Overview look
 
 Version 2.0 of BeffsBrowser will bring a obstacle of new challenges in developing a larger and more effecient product. The end goal is to keep maintaining this until I can no longer. Version 2 will start off quiet with a few new features and by 2.5 will be completely transformed into the "future" BeffsBrowser. 
