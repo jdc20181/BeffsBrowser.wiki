@@ -26,6 +26,9 @@ Some plans:
 
 - Archiving/depreciation of arcade
 
+- Auto-Saving Settings Beta (see below for important details)
+
+- Added Duck Duck Go as a Search Engine option!
 
 **Simplifying Update Panel**
 
@@ -69,5 +72,13 @@ Over the last few releases, I have focused mainly on the browser component and t
 
 To achieve this officially as of 2.3, arcade will no longer be accessible. 
 
-
 Arcade has seen better days, and the legacy it has had on BB will not be forgotten. 
+
+
+
+**Settings Auto-Saving Beta**
+
+Settings will begin Auto saving over the next few releases, in 2.3 your search provider settings will be autosaved. Eventually everything in Settings will be autosaved.
+
+During the beta period, please be advised *not* to overuse settings, changing constantly within a small amount of time, it could produce unwanted results. 
+
