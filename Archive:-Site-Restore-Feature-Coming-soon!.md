@@ -1,3 +1,9 @@
+
+**Archive**
+
+Feature was added
+
+
 **A New Smart feature that makes BeffsBrowser more powerful!**
 
 I have been working on a few improvements, and the one that is the most used I personally think, is restoring the last session of your browser. This is usually only done if you accidently hit the exit button, Chrome detects these unexpected shutdowns and triggers a prompt to restore your last browser session. 
