@@ -30,6 +30,11 @@ Some plans:
 
 - Added Duck Duck Go as a Search Engine option!
 
+- Updated Splash Screen
+    - Removed Version From Splash screen.
+    - Adapting new background secondary to the primary Back-Color used through out much of BB.
+    - Smaller
+
 **Simplifying Update Panel**
 
 Moving forward instead of a ENTIRE panel - It will be simplified!
