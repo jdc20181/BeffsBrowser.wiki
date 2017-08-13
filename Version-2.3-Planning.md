@@ -30,10 +30,11 @@ Some plans:
 
 - Added Duck Duck Go as a Search Engine option!
 
-- Updated Splash Screen
-    - Removed Version From Splash screen.
-    - Adapting new background secondary to the primary Back-Color used through out much of BB.
-    - Smaller
+- Splash Screen Removal (see below)
+
+- More Color changes
+  - The colors presented in the last update for the various panels are simply "too" blue. So I am going to change it a little bit, so coming up you will have a better UI Experience.
+
 
 **Simplifying Update Panel**
 
@@ -44,16 +45,13 @@ No more Panel, the icon will sit on the startup screen (You will then be taken t
 Auto-Updates are on the way! You will be prompted, and it will install. 
 
 
-**Simplified Under the Hood of Updates**
+**Updates to  "Updates"**
 
-A simplier but more powerful system will replace the old update system, the new system will consist of the same old panel, but will not show the download button unless there is a update. For easier convience a Update button will be included on the main panel, this will be shown when an update is ready. 
+*Changed*
 
-Upon clicking the update button, the new release will be downloaded and then you will be prompt for authorization and further instructions through setup. 
+Old system will stay for now, a replacement plan is going to be worked on and tested. As of now the old system under the hood part will remain, however, the download button can be found right on the startup panel OR in the check for updates panel. 
 
-Moving this direction will make BB updates faster and less dependent on Front end/ User interaction for updates. 
-
-**In some cases updates will fail to download due to your security policy,firewall, filters, or anti virus software, you can manually download the update by going to the latest release and downloading the MSI file.**
-
+The idea is to check for updates automatically then prompt you with the icon to download the new ones. 
 
 
 **Design settings BETA**
@@ -86,4 +84,16 @@ Arcade has seen better days, and the legacy it has had on BB will not be forgott
 Settings will begin Auto saving over the next few releases, in 2.3 your search provider settings will be autosaved. Eventually everything in Settings will be autosaved.
 
 During the beta period, please be advised *not* to overuse settings, changing constantly within a small amount of time, it could produce unwanted results. 
+
+**Removal of Splash Screen**
+
+It is unclear whether this will make it to the release but currently I am testing what happens without the splash screen. 
+
+Right now it looks pretty good, the main form opens pretty quickly, so instead of a splash screen it just goes directly to the application decreasing load time by a couple seconds (really its only a few seconds)
+
+The one thing I did notice, however, was it kinda glitched at the beginning, and I don't like how it does that, so after more testing I will conclude whether it is safe to remove the splash screen. 
+
+The splash screen is the *best* way to see what version you are running at startup, however, upon removal the version will be labeled on the main panel. That way you can know what version you are using. 
+
+
 
