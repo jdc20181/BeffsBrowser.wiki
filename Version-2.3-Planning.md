@@ -92,15 +92,8 @@ During the beta period, please be advised *not* to overuse settings, changing co
 
 **Removal of Splash Screen**
 
-It is unclear whether this will make it to the release but currently I am testing what happens without the splash screen. 
+*Testing Conclusion*
 
-Right now it looks pretty good, the main form opens pretty quickly, so instead of a splash screen it just goes directly to the application decreasing load time by a couple seconds (really its only a few seconds)
+More tests are going to be conducted, and it will be decided whether to a) Reduce Splash screen time or b) Remove it entirely. 
 
-The one thing I did notice, however, was it kinda glitched at the beginning, and I don't like how it does that, so after more testing I will conclude whether it is safe to remove the splash screen. 
-
-The splash screen is the *best* way to see what version you are running at startup, however, upon removal the version will be labeled on the main panel. That way you can know what version you are using. 
-
-*Testing update*
-
-In Version 2.3 it will be tested without the splash screen, so I can do some controlled testing. More conclusive results will be announced during a small patch update 2 weeks afte 2.3 release.
-
+Subject to change - as more tests are done.
