@@ -35,6 +35,11 @@ Some plans:
 - More Color changes
   - The colors presented in the last update for the various panels are simply "too" blue. So I am going to change it a little bit, so coming up you will have a better UI Experience.
 
+- Adjustments to Private Browsing
+  - Fullscreen will go to maxamized window upon closing instead of a small window.
+
+- Dynmaic Notifications, for Settings, and other actions. 
+   - In Testing
 
 **Simplifying Update Panel**
 
@@ -95,5 +100,7 @@ The one thing I did notice, however, was it kinda glitched at the beginning, and
 
 The splash screen is the *best* way to see what version you are running at startup, however, upon removal the version will be labeled on the main panel. That way you can know what version you are using. 
 
+*Testing update*
 
+In Version 2.3 it will be tested without the splash screen, so I can do some controlled testing. More conclusive results will be announced during a small patch update 2 weeks afte 2.3 release.
 
