@@ -2,10 +2,11 @@
 
 ShortCut          | Function
 
-Alt + Shift + Tab | New Tab
+Ctrl + Tab | New Tab
 
-Alt + Shift + F   | Enter FullScreen
+Alt + F   | Enter FullScreen
 
-Alt + Shift + E   | Exit Fullscreen
+Alt  + E   | Exit Fullscreen
 
 
+**Subject to change in testing**
