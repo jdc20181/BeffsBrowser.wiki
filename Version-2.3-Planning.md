@@ -32,15 +32,13 @@ Some plans:
 
 - Splash Screen Removal (see below)
 
-- More Color changes
-  - The colors presented in the last update for the various panels are simply "too" blue. So I am going to change it a little bit, so coming up you will have a better UI Experience.
-
 - Adjustments to Private Browsing
   - Fullscreen will go to maxamized window upon closing instead of a small window.
 
 - Dynmaic Notifications, for Settings, and other actions. 
    - In Testing
 
+- Start Page Design adjustments
 **Simplifying Update Panel**
 
 Moving forward instead of a ENTIRE panel - It will be simplified!
