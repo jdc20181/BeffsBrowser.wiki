@@ -92,8 +92,4 @@ During the beta period, please be advised *not* to overuse settings, changing co
 
 **Removal of Splash Screen**
 
-*Testing Conclusion*
-
-More tests are going to be conducted, and it will be decided whether to a) Reduce Splash screen time or b) Remove it entirely. 
-
-Subject to change - as more tests are done.
+The Splash screen will be successfully removed Temp. during the 2.3 release. During this period, it will be determined whether to keep it. Many other browsers do not have such splash screens. 
