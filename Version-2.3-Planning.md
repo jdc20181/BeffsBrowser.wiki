@@ -39,6 +39,12 @@ Some plans:
    - In Testing
 
 - Start Page Design adjustments
+
+- Tweaks to Tab Warning dialog. 
+  - Will be adding this to private browsing also.
+
+
+
 **Simplifying Update Panel**
 
 Moving forward instead of a ENTIRE panel - It will be simplified!
