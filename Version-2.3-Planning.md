@@ -1,7 +1,7 @@
 
 **Not Final Plan notes**
 
-Release will be at End of September to Early october for this release. Things may change during that time frame, these notes aren't final and will be changing frequently during the devlopment period.
+Release Scheduled for September. (12th-25th is the target)
 
 
 **Whats in this release?**
