@@ -45,24 +45,6 @@ Some plans:
 
 
 
-**Simplifying Update Panel**
-
-Moving forward instead of a ENTIRE panel - It will be simplified!
-
-No more Panel, the icon will sit on the startup screen (You will then be taken to BB Window to download the update)
-
-Auto-Updates are on the way! You will be prompted, and it will install. 
-
-
-**Updates to  "Updates"**
-
-*Changed*
-
-Old system will stay for now, a replacement plan is going to be worked on and tested. As of now the old system under the hood part will remain, however, the download button can be found right on the startup panel OR in the check for updates panel. 
-
-The idea is to check for updates automatically then prompt you with the icon to download the new ones. 
-
-
 **Design settings BETA**
 
 In version 2.2, the URL box design was changed. In this next update, you will be able to set some custom settings for the design and appearance of BeffsBrowser. 
@@ -70,13 +52,9 @@ In version 2.2, the URL box design was changed. In this next update, you will be
 The design controls are going to be pretty simple, however, eventually they will become more and more advance with updates. At this time only a few things are planned to be customized and more details will be given soon!
 
 
-
-
-
 **Changes to Settings Panel Part 2**
 
 Part 1 was launched with Version 2.2, Version 2.3 will have improvments ,finishing touches on the new design, and new layout configuring. 
-
 
 **Depreciation of Arcade, shifting focus to utilities, and extending BB**
 
@@ -85,8 +63,6 @@ Over the last few releases, I have focused mainly on the browser component and t
 To achieve this officially as of 2.3, arcade will no longer be accessible. 
 
 Arcade has seen better days, and the legacy it has had on BB will not be forgotten. 
-
-
 
 **Settings Auto-Saving Beta**
 
