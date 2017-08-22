@@ -6,6 +6,7 @@
 
 **Any questions during the beta period should be asked immediately**
 
+**Term API is a broad term used, and is meant to be the snippet required for the backend work of your Extension to launch from BeffsBrowser**
 
 
 Extensions SDK & API 
