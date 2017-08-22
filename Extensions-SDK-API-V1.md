@@ -1,4 +1,4 @@
-**NOT completed documentation. Just an overview is available for now**
+**NOT completed documentation. Just an overview is available for now - This documentation is Version 1, and doesn't include much information. The system is still in development.**
 
 Extensions SDK & API 
 
