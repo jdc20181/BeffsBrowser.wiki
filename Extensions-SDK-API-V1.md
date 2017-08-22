@@ -1,5 +1,13 @@
 **NOT completed documentation. Just an overview is available for now - This documentation is Version 1, and doesn't include much information. The system is still in development.**
 
+**A Actual Set of SDK Tools, including samples will be developed and released later on**
+
+**The API Code you have to submit with your extention needs to be in VB.NET or it will not be accepted**
+
+**Any questions during the beta period should be asked immediately**
+
+
+
 Extensions SDK & API 
 
 V. 1.0 Beta
