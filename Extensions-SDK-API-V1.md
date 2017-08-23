@@ -44,7 +44,7 @@ Error Handling and feedback registering is not required but recommended, as Beff
 
 Documentation related to completing tasks mentioned:
 
-Checking for file existence – https://msdn.microsoft.com/enus/library/system.io.file.exists(v=vs.110).aspx
+Checking for file existence – https://msdn.microsoft.com/en-us/library/y1036s54(v=vs.100).aspx
 
 Process.Start (Launching the app) -
 
