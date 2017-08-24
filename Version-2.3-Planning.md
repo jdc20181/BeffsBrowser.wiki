@@ -43,7 +43,7 @@ Some plans:
 - Tweaks to Tab Warning dialog. 
   - Will be adding this to private browsing also.
 
-
+- Extensions **Beta** (See below)
 
 **Design settings BETA**
 
@@ -73,3 +73,8 @@ During the beta period, please be advised *not* to overuse settings, changing co
 **Removal of Splash Screen**
 
 The Splash screen will be successfully removed Temp. during the 2.3 release. During this period, it will be determined whether to keep it. Many other browsers do not have such splash screens. 
+
+
+**Extensions Beta**
+
+Simple System, to start a more complex api is coming soon. (Details aren't ready yet!)
