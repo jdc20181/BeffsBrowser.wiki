@@ -49,3 +49,5 @@ Checking for file existence – https://msdn.microsoft.com/en-us/library/y1036s5
 Process.Start (Launching the app) -
 
 https://msdn.microsoft.com/en-us/library/e8zac0ca.aspx 
+
+**Understand this is version 1, a better system is still in development**
