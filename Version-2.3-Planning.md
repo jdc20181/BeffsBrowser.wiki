@@ -46,7 +46,7 @@ Some plans:
 - Extensions **Beta** (See below)
 
 - Updates to Restore mechanism. 
-  - Addressing a bug with first time installers having massive amounts of tabs opening (this shouldn't be happening) (Bug is fixed with the addition of the new paremeters)
+  - Addressing a bug with first time installers having massive amounts of tabs opening (Bug is fixed with the addition of the new paremeters)
   - Adding a Enable/Disable setting - Enabled by default.
   - Updating the paremeters to only save if there is 2 or more tabs. **Major Change**
 
