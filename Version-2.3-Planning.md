@@ -76,6 +76,8 @@ Settings will begin Auto saving over the next few releases, in 2.3 your search p
 
 During the beta period, please be advised *not* to overuse settings, changing constantly within a small amount of time, it could produce unwanted results. 
 
+All new settings will be auto-Saved. Old Settings during the beta testing stage will remain as they are, but will begin transitioning. 
+
 **Removal of Splash Screen**
 
 The Splash screen will be successfully removed Temp. during the 2.3 release. During this period, it will be determined whether to keep it. Many other browsers do not have such splash screens. 
