@@ -45,6 +45,12 @@ Some plans:
 
 - Extensions **Beta** (See below)
 
+- Updates to Restore mechanism. 
+  - Addressing a bug with first time installers having massive amounts of tabs opening (this shouldn't be happening) (Bug is fixed with the addition of the new paremeters)
+  - Adding a Enable/Disable setting - Enabled by default.
+  - Updating the paremeters to only save if there is 2 or more tabs. **Major Change**
+
+
 **Design settings BETA**
 
 In version 2.2, the URL box design was changed. In this next update, you will be able to set some custom settings for the design and appearance of BeffsBrowser. 
