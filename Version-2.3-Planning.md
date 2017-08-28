@@ -28,7 +28,9 @@ Some plans:
 
 - Auto-Saving Settings Beta (see below for important details)
 
-- Added Duck Duck Go as a Search Engine option!
+- Added 2 new Search engine options
+   - Duck Duck Go (Search with Privacy)
+   - Yahoo Search (Search.Yahoo.Com)
 
 - Splash Screen Removal (see below)
 
