@@ -51,7 +51,7 @@ Some plans:
   - Addressing a bug with first time installers having massive amounts of tabs opening (Bug is fixed with the addition of the new paremeters)
   - Adding a Enable/Disable setting - Enabled by default.
   - Updating the paremeters to only save if there is 2 or more tabs. **Major Change**
-
+  - Restore will only work if you have 2+ tabs, however - it will not work if you have a large number, like somewhere around 120+ More details on this will be released soon.
 
 **Design settings BETA**
 
