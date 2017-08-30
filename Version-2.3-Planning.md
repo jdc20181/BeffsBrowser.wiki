@@ -53,6 +53,8 @@ Some plans:
   - Updating the paremeters to only save if there is 2 or more tabs. **Major Change**
   - Restore will only work if you have 2+ tabs, however - it will not work if you have a large number, like somewhere around 120+ More details on this will be released soon.
 
+- Bug Fix - Borderless Forms don't like to move around, so I tweaked it with a under the hood component that allows it to be moved around, this was especially needed for developers with multi-monitor setups.
+
 **Design settings BETA**
 
 In version 2.2, the URL box design was changed. In this next update, you will be able to set some custom settings for the design and appearance of BeffsBrowser. 
