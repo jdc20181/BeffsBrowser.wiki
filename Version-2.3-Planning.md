@@ -89,5 +89,4 @@ The Splash screen will be successfully removed Temp. during the 2.3 release. Dur
 
 **Fixes to Borderless Forms - Making them moveable again**
 
-In the works right now is a fix to make the majority of the forms that are borderless moveable again. The issue I am facing is a small glitch in the code that makes this work. So this issue is still ongoing and being worked on. 
-
+Fixed! I fixed the small glitch, seems to be caused by the background image, easily fixed. You must click the border to drag it, you may have had a easier experience with a bordered form, however, you can click up to the middle of the form to drag it, just can't click in the middle, it will not move. 
