@@ -55,6 +55,8 @@ Some plans:
 
 - Bug Fix - Borderless Forms don't like to move around, so I tweaked it with a under the hood component that allows it to be moved around, this was especially needed for developers with multi-monitor setups. (see below)
 
+
+
 **Design settings BETA**
 
 In version 2.2, the URL box design was changed. In this next update, you will be able to set some custom settings for the design and appearance of BeffsBrowser. 
