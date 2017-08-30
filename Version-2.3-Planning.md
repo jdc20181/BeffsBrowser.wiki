@@ -53,7 +53,7 @@ Some plans:
   - Updating the paremeters to only save if there is 2 or more tabs. **Major Change**
   - Restore will only work if you have 2+ tabs, however - it will not work if you have a large number, like somewhere around 120+ More details on this will be released soon.
 
-- Bug Fix - Borderless Forms don't like to move around, so I tweaked it with a under the hood component that allows it to be moved around, this was especially needed for developers with multi-monitor setups.
+- Bug Fix - Borderless Forms don't like to move around, so I tweaked it with a under the hood component that allows it to be moved around, this was especially needed for developers with multi-monitor setups. (see below)
 
 **Design settings BETA**
 
@@ -87,6 +87,7 @@ All new settings will be auto-Saved. Old Settings during the beta testing stage 
 The Splash screen will be successfully removed Temp. during the 2.3 release. During this period, it will be determined whether to keep it. Many other browsers do not have such splash screens. 
 
 
-**Extensions Beta**
+**Fixes to Borderless Forms - Making them moveable again**
 
-Simple System, to start a more complex api is coming soon. (Details aren't ready yet!)
+In the works right now is a fix to make the majority of the forms that are borderless moveable again. The issue I am facing is a small glitch in the code that makes this work. So this issue is still ongoing and being worked on. 
+
