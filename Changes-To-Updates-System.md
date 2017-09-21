@@ -1,0 +1,5 @@
+# Only Minor Build Updates
+
+In a version number you have MAJOR.MINOR.PATCH, as you could tell here lately everything has been MINOR builds, however, thats litterally all there has been. This is going to change. The only change is to new users. So instead of 2.3.0 they may have 2.3.2 or 2.3.6 this is because I am going to do a daily build and release fixes, as they are available. Most of you will barely notice any changes. The biggest change will be when a release is made. All those changes will be announced. 
+
+Yes, you can update to the next version but these might be weekly patches, depending. You will **NOT** however get notification in BB about the patch updates. These are simply "builds" if you have Version 2.3.1 for example you will have the second build of 2.3 (2.3.0, 2.3.1) - And this may include minor fixes. For example a minor tweak to a UI or something like that. 
