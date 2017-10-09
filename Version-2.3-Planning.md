@@ -1,7 +1,6 @@
+**Final Version 2.3 Notes**
 
-**Not Final Plan notes**
-
-Release Scheduled for September. (12th-25th is the target)
+All things listed are final, and completed pretty well. A patch release will be released sometime in November to patch things up a bit and add more fixes.
 
 
 **Whats in this release?**
@@ -35,17 +34,12 @@ Some plans:
 - Splash Screen Removal (see below)
 
 - Adjustments to Private Browsing
-  - Fullscreen will go to maxamized window upon closing instead of a small window.
-
-- Dynmaic Notifications, for Settings, and other actions. 
-   - In Testing
+  - Fullscreen will go to maxamized window upon Exiting out of FS Mode instead of a small window.
 
 - Start Page Design adjustments
 
 - Tweaks to Tab Warning dialog. 
   - Will be adding this to private browsing also.
-
-
 
 - Updates to Restore mechanism. 
   - Addressing a bug with first time installers having massive amounts of tabs opening (Bug is fixed with the addition of the new paremeters)
