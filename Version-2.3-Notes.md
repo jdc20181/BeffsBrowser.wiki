@@ -49,6 +49,10 @@ Some plans:
 
 - Bug Fix - Borderless Forms don't like to move around, so I tweaked it with a under the hood component that allows it to be moved around, this was especially needed for developers with multi-monitor setups. (see below)
 
+
+- Last moment design improvement, updated history panel with dynamic background (the list is now the same as the background instead of white!)
+
+
 **Installer Based Issues**
 
 - Bug Fix (in progress)- Some users reported issues with Application Data files installing, resulting in warnings. This issue is being investigated. 
