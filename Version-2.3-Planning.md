@@ -45,7 +45,7 @@ Some plans:
 - Tweaks to Tab Warning dialog. 
   - Will be adding this to private browsing also.
 
-- Extensions **Beta** (See below)
+
 
 - Updates to Restore mechanism. 
   - Addressing a bug with first time installers having massive amounts of tabs opening (Bug is fixed with the addition of the new paremeters)
