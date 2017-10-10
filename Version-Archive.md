@@ -5,6 +5,177 @@ ALL VERSION NOTES ARE "AS IS" NO WARRANTIES OR SUPPORT QUESTIONS WILL BE ANSWERE
 Some links may be broken, so don't count on the links working. This is for archiving purposes only.
 
 
+
+# Version 2.2 Release Notes
+
+ **New Features**
+
+ - BrowserRestore Beta, currently in development, and announced in last releases notes. 
+    - Completed, the Browser Restore Viewer will not happen. Each Session is removed after it is restored. 
+
+
+
+ - More control over Tabs, introducing first, Close All Tabs to the right. 
+   - Use the context menu by right clicking the head of a tab. 
+
+
+**Bug Fixes**
+
+- Fixed Tab Heading Bug
+  - Additional fixes were added for this bug.
+
+- Addressed Printing Bug 
+  - Added printing support
+  - Printing requires JS to be enabled
+
+- Addressing issues with REcapache for reporting bugs. 
+  
+
+**Enhancments/Changes/Updates**
+
+- Changes in design to URL box - Take a look at 2.3 notes for additional future changes
+
+
+- Optomizing Misc Panels, When you close a panel the main panel will appear. 
+  - Closing the start up panel will now close the application. 
+
+- Updating Private Browsing Mode
+  - Uses Private Browsing settings
+  - Overlap of the tabs will be solved with a tab control. 
+  - Tabs were added
+  - Dynmaic loading was added
+  - Removed Settings - Not compatible with Gecko.
+  - Added FullScreen Support 
+  - Dynamic Sized, looks nearly the same as Normal BeffsBrowser
+  - Applied the same stability fixes under the hood as main browser.
+
+ - Added Cusor Effects for Page loading. 
+
+ - Enhance the Check for updates panel, to handle just checking for a new version rather than a manual URL, I suspose somehow maybe getting the last digits, and if it is equal more than current version number it is valid. 
+
+ - StartPage Updates
+    - Added 3 additional quick pick websites. 
+    - Changed Facebook's icon to the official one. 
+    - The UI is changing for startpage soon, it will be more organized, and have many more quick pick websites. 
+    
+
+ - Dependency Removal: Notification System for BeffsEasyCapture Tool. 
+   - The Notification popup system is unneccessary, and was removed - instead, you will just see the picture in the form immediately
+   - Updating the Save system, Auto-Save. Saves based on Date, and Time.
+   - Note that since this new save system will be completely beta, you can resave the image. 
+
+
+ - Feature Renovations: BeffsEasyNotes
+    - See the changes in BeffsEasyNotes 2.0 including the name Change in this [wiki](https://github.com/jdc20181/BeffsBrowser/wiki/BeffsEasyNotes-2.0)!
+    - Planned to be completed by version 2.6
+
+
+- Enhancments to Update Screen
+    - Auto-Update Notifications (will run each time you open BB)
+    - Updates Panel Enhancements.
+    
+- Settings improvments
+  - Updated UI more.
+
+- Enhancments: Under The Hood fixes
+  - Increased Rendering Speed.
+  - Addressed rendering bugs.
+  - Optomized performance.
+  - Optomized Navigation.
+
+- UI Updates
+  - Flat buttons are now used
+  - Changed Background to something more colorful.
+  - Updated UI of Tab Control, more of these updates will come along in this release and several future releases.
+
+**Discontinued Features**
+
+- Paint is being Discontinued
+  - Failed to meet the proceedings to move forward in development will be removed as of V 2.2
+
+- Calendar Discontinued
+  - Development for this feature has been discontinued.
+
+- Weather Discontiued
+  - All dev plans for this feature have been discontinued.
+
+
+
+- Depreciation Life Cycle: Arcade is being Depreciated/Discontinued:
+    - Removed Buttons Game
+    - Removed Tappy Bird
+    - Remaining Games will be removed in the next version of BB. 
+    - Official Notice in this [wiki](https://github.com/jdc20181/BeffsBrowser/wiki/Depreciation-of-Arcade-Moving-BeffsBrowser-Forward)
+
+
+
+*More details to be released*
+
+
+# Version 2.1 is around the corner!
+
+With Version 2.0 Released, it will be time for some improvement, with a patch release. This release will include stability, and other misc. Fixes. 
+
+**Notes**
+
+- Fixing/Changing Mechanics for Favorites
+
+This will fix Double Entries indefiently. 
+
+- Updating the UI of Favorites and History
+
+The History, and Favorites UI will now match that of Settings page, with the same background. Grouping these special dialogs, and parts will make BB more professional.
+
+
+~~- Adding Weather Feature (BETA)~~ *Won't be ready*
+
+- Removal of Top MenuStrip
+
+After hard debating, the removal of the menustrip will give BB a Clean Design. 
+
+- Fixing Bugs to make performance better
+
+- Addressing the hangup on launch caused by Gecko (May be addressed using a second splash screen while it loads)
+
+- Cleaning up BeffsEasyNotes, and readdressing key issues.
+
+- Slots Game Fixes 
+   - Custom Quick Bets (WIP, you will have the option of 2 quickbets for now during testing)
+   - When you have less than required to bid, quick bets will be disabled e.g  Quick bets 100 and larger if you have a balance of less than 100.
+   - Bug Fix
+   - Added some new mechanics (Can't say a lot right now, will add more details later!)
+ 
+- Discontinued Arcade Features:
+  - Math quiz 
+  - Hangman
+
+- UI Upgrades 
+  - Adding Windows Metro Framework. (see [here](http://www.c-sharpcorner.com/article/how-to-use-modernui-framework-in-windows-forms/ ) )
+  - WIP, so may not be entirely added in this update. But it is happening.
+
+ - Adjustments to the UI on the Nav. Bar, including moving of the clock it is now on the start up UI instead of in browser.
+
+
+*Other Notes*
+
+I am working on a few tweaks, first off, revamping of BeffsEasyNotes, it will be getting a UI Revamp. I am working on a different settings layout, including redesigning using the Windows Metro Framework. I am also working on eliminating multiple checkboxes for settings, instead there will be toggle buttons.
+
+**New Feature Coming : Site Restore**
+
+I have been working on a new feature, and design wise it will be more modern, and creative unlike the "Restore from last session" for Bad-Shutdowns with  lets say Chrome Firefox, or other major browsers, it will be a better way to restore your  last session, even if it wasn't a bad shutdown. 
+
+See all the details [here](https://github.com/jdc20181/BeffsBrowser/wiki/Site-Restore-Feature-Coming-soon!)
+
+
+
+
+
+
+
+
+**More information and more details on new additions will be released soon!**
+
+ 
 # Version 2.0 
 
 # Overview
