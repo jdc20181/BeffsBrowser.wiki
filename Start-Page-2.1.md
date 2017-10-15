@@ -11,3 +11,8 @@ For the most part its a pretty great design, and yes it is mobile responsive ðŸ’
 **New Feature: Previews**
 
 Not only will the new cards be larger, they will have more features. Previewing links can be a more of a visual quality, we see it on social media, it can tell things like headlines etc. While this preview I am using, will be similar it will only be showing a preview of the site. 
+
+
+**More features are coming!**
+
+More features will be added along the way stay tuned!
