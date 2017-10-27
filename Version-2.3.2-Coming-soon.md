@@ -15,3 +15,9 @@ There so far has been 2 other releases, prior to 2.3.2 since the beginning of fa
 
 - Multiple Monitors Handling
   - Security patch for multiple monitors, where forms would go crazy 😜 
+
+
+- Installer information updates
+  - Adding Website URL 
+  - Adding Discord Server link. 
+
