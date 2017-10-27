@@ -21,3 +21,6 @@ There so far has been 2 other releases, prior to 2.3.2 since the beginning of fa
   - Adding Website URL 
   - Adding Discord Server link. 
 
+- EasyNotes New Features
+  - In Development: Autosave, Saves with random name "DocumentRandomString" You can always rename it! 
+ 
