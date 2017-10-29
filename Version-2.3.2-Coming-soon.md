@@ -24,5 +24,14 @@ There so far has been 2 other releases, prior to 2.3.2 since the beginning of fa
 - EasyNotes New Features
   - Autosave, Saves with random name "DocumentRandomString" You can always rename it! 
   - Don't want Autosave? Thats fine! There will be a setting, enabled by default, but you can turn it off anytime! 
-  - Why is the Menu buttons white when you click? Me either, being looked into. 
+  - The menustrip is currently undergoing some changes to reflect your settings e.g. darkmode, during this process, for now you will be using the defaults upon hovers. Upon clicking it will blend with the theme settings. 
+  - Additional issues are being addressed. 
+  - Accuracy improvments with WordCount. 
+  - Added Status Strip
+  - Added Character Count
+  - Moved wordcount to Status strip at the bottom! 
+  - Adding more Icons (Will resolve designer issues!)
+
+
+
   
