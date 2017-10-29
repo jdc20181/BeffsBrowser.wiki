@@ -31,7 +31,7 @@ There so far has been 2 other releases, prior to 2.3.2 since the beginning of fa
   - Added Character Count
   - Moved wordcount to Status strip at the bottom! 
   - Adding more Icons (Will resolve designer issues!)
-  - Password protection cancelled. Protection will be Retired in V2.3.2
+  - Password protection cancelled. Protection will be Retired in V2.3.2 - Plans for it to return later on with improvements. 
    
 
 
