@@ -23,6 +23,6 @@ There so far has been 2 other releases, prior to 2.3.2 since the beginning of fa
 
 - EasyNotes New Features
   - Autosave, Saves with random name "DocumentRandomString" You can always rename it! 
-  - Don't want Autosave? Thats fine! There will be a setting, enabled by default, but you can turn it off anytime!
+  - Don't want Autosave? Thats fine! There will be a setting, enabled by default, but you can turn it off anytime! 
   - Why is the Menu buttons white when you click? Me either, being looked into. 
- 
+  
