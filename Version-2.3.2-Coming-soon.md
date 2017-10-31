@@ -22,7 +22,8 @@ There so far has been 2 other releases, prior to 2.3.2 since the beginning of fa
   - Adding Discord Server link. 
 
 - EasyNotes New Features
-  - Autosave, Saves with random name "DocumentRandomString" You can always rename it! 
+  - Autosave, Saves with random name "DocumentRandomString" You can always rename it
+  - Autosave saves every, 3 mins. (See below for the change) - Initial Autosave is in the first 60 seconds.
   - Don't want Autosave? Thats fine! There will be a setting, enabled by default, but you can turn it off anytime! 
   - The menustrip is currently undergoing some changes to reflect your settings e.g. darkmode, during this process, for now you will be using the defaults upon hovers. Upon clicking it will blend with the theme settings. 
   - Additional issues are being addressed. 
@@ -32,8 +33,8 @@ There so far has been 2 other releases, prior to 2.3.2 since the beginning of fa
   - Moved wordcount to Status strip at the bottom! 
   - Adding more Icons (Will resolve designer issues!)
   - Password protection cancelled. Protection will be Retired in V2.3.2 - Plans for it to return later on with improvements. 
-   
-
+  - Possible Setting to change Time interval for Autosaving - In Development. 
+ 
 
 
   
