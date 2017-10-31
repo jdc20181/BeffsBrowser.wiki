@@ -10,11 +10,8 @@ There so far has been 2 other releases, prior to 2.3.2 since the beginning of fa
 - Task Manager Changes
    - Adding CPU and Memory usage counters
    - Read Only viewing of process list. 
-   - Bandwidth Test using SpeedTest API (from my SpeedTest project)
-    
-
-- Multiple Monitors Handling
-  - Security patch for multiple monitors, where forms would go crazy 😜 
+   - Bandwidth Test using SpeedTest API (from my SpeedTest project - Early Beta)
+   
 
 
 - Installer information updates
@@ -33,7 +30,13 @@ There so far has been 2 other releases, prior to 2.3.2 since the beginning of fa
   - Moved wordcount to Status strip at the bottom! 
   - Adding more Icons (Will resolve designer issues!)
   - Password protection cancelled. Protection will be Retired in V2.3.2 - Plans for it to return later on with improvements. 
-  - Possible Setting to change Time interval for Autosaving - In Development. 
+  - Added Setting to change Auto-Save intervals, Min is 3 mins, Max interval is 10 mins. (You can not change the initial Autosave time its automatic)
+  
+
+ - Multiple Monitors Handling is in Development. 
+
+ 
+
  
 
 
