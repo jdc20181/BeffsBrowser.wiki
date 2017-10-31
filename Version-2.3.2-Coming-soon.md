@@ -4,6 +4,16 @@ There so far has been 2 other releases, prior to 2.3.2 since the beginning of fa
 
 *Understand this release has not began development, and these just pre-notes.*
 
+**Extra Notes:**
+
+- Final Fall Release
+
+- Last release until LATE December 
+
+- Final V2.3 Release! 
+
+
+
 
 **Feature List**
 
