@@ -15,5 +15,5 @@ Below it is listed when The versions are ended. For Windows 7 its only for the o
 |------------|---------------|------------------------|
 | Vista      | No            | Version 2.5            |
 | 7          | Yes, with SP1 |  No SP 1? Non-SP1 ends V2.5|
-| 8/8.1      | Yes           |                        |
-| 10         | Yes           |                        |
+| 8/8.1      | Yes           |     -                   |
+| 10         | Yes           |        -                |
