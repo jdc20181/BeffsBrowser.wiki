@@ -1,4 +1,4 @@
-# Windows OS supported in V3 
+# Changes to Compatibility 
 
 While version 3 is still months away, I want you to be prepared for the large changes coming in v3. These include ending support for several OS versions. 
 
@@ -6,7 +6,7 @@ While version 3 is still months away, I want you to be prepared for the large ch
 
 In Version 3.0 Release a .NET Framework upgrade is planned, Older OS versions, like Windows Vista will no longer be supported during the transitioning to V3.  
 
-Below it is listed when The versions are ended. For Windows 7 its only for the orignal OS version release, anything higher is compatible. 
+Below it is listed when The versions are ended. For Windows 7 its only for the orignal OS version release, anything higher is compatible. Additional details are listed below. 
 
 
 
@@ -21,10 +21,11 @@ Below it is listed when The versions are ended. For Windows 7 its only for the o
 
 
 
+**Reccomended OS**
 
+As of Version 2.5, 8/8.1 or Windows 10 will be reccomended. The minimum requirements will remain Windows 7, with SP1.
 
-
-
+The rest of the requirments shouldn't change much. 
 
 
 
