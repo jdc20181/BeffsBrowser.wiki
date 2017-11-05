@@ -12,6 +12,7 @@ There so far has been 2 other releases, prior to 2.3.2 since the beginning of fa
 
 - Final V2.3 Release! 
 
+- Highly focused on EasyNotes, and improving performance of other utilities. 
 
 
 
@@ -43,11 +44,10 @@ There so far has been 2 other releases, prior to 2.3.2 since the beginning of fa
   - Added Setting to change Auto-Save intervals, Min is 3 mins, Max interval is 10 mins. (You can not change the initial Autosave time its automatic)
   
 
- - Multiple Monitors Handling is in Development. 
-
+ - Multiple Monitors Handling is in Development. ✔️ 
+   - Self-Resolved with a previous release, as it turns out, centering the form on start up resolves this, if you have an issue with any forms still not being center open an issue. ✔️ 
  
 
- 
-
+ - 
 
   
