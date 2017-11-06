@@ -1,6 +1,6 @@
-**Fall Release #3** 
+**Winter Release** 
 
-There so far has been 2 other releases, prior to 2.3.2 since the beginning of fall, and this version is planned to be packed similar to version 2.3.1, with changes, and improvements to help make BeffsBrowser a better application. 
+This release is re-scheduled to be launched in December, this is due to lack of time.  
 
 *Understand this release has not began development, and these just pre-notes.*
 
