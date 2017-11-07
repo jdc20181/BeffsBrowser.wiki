@@ -48,6 +48,8 @@ This release is re-scheduled to be launched in December, this is due to lack of 
    - Self-Resolved with a previous release, as it turns out, centering the form on start up resolves this, if you have an issue with any forms still not being center open an issue. ✔️ 
  
 
-
+- Screenshot Updates
+  - Screenshots will autosave with .Png Extension
+  - Screenshots save to BeffsEasyCapture Folder, in your pictures.
 
   
