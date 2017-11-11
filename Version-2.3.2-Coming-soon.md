@@ -52,4 +52,5 @@ This release is re-scheduled to be launched in December, this is due to lack of 
   - Screenshots will autosave with .Png Extension
   - Screenshots save to BeffsEasyCapture Folder, in your pictures.
 
-  
+
+
