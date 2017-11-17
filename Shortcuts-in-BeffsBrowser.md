@@ -1,3 +1,9 @@
+Some new Shortcuts were added to the chart but are not a part of BeffsBrowser's current release. 
+
+
+
+
+
 |        Task        |     ShortCut     |      Location      |
 |:------------------:|:----------------:|:------------------:|
 |      Navigate      |       Enter      |      Browsing      |
