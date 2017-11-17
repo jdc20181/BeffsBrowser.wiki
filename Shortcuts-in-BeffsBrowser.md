@@ -18,8 +18,8 @@ Some new Shortcuts were added to the chart but are not a part of BeffsBrowser's 
 |  Launch Favorites  | Ctrl + Shift + F |  Main Browser Only |
 |   Capture Screen   |   Ctrl+Shift+C   |  BeffsEasyCapture  |
 |    Save Capture    |    Alt+Shift+S   |  BeffsEasyCapture  |
-| Browser-Select All | Alt+A            | Main Browser Only  |
-| Browser-Copy       | Ctrl+C           | Main Browser Only  |
-| Browser-Paste/go   | Ctrl+N           | Main Browser Only  |
-| Browser-Paste      | Ctrl+V           | MainBrowserOnly    |
-| Browser-Cut        | Ctrl+Del         | MainBrowserOnly    |
+| Browser-Select All | Alt+A            | Browsing  |
+| Browser-Copy       | Ctrl+C           |Browsing  |
+| Browser-Paste/go   | Ctrl+N           | Browsing |
+| Browser-Paste      | Ctrl+V           | Browsing    |
+| Browser-Cut        | Ctrl+Del         | Browsing    |
