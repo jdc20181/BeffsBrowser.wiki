@@ -59,3 +59,11 @@ This release is re-scheduled to be launched in December, this is due to lack of 
 
 
 - Auto-Fill (In Development - Due Febuary release at latest)
+
+- Browser ShortCuts 
+  - Added `Alt+A` for Selecting all text in URL box
+  - Added `Ctrl+C` for Copying selected Text in URL Box
+  - Added `Ctrl+N` for Pasting and navigating text in URL box, this will, either search or navigate to a website. 
+  - Added `ctrl+V` for pasting, only. 
+  - Added `ctrl+del` for removing selected text from URL box. 
+  - See all the Shortcuts [here](https://github.com/jdc20181/BeffsBrowser/wiki/Shortcuts-in-BeffsBrowser)
