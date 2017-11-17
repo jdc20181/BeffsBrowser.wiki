@@ -21,3 +21,5 @@ Some new Shortcuts were added to the chart but are not a part of BeffsBrowser's 
 | Browser-Select All | Alt+A            | Main Browser Only  |
 | Browser-Copy       | Ctrl+C           | Main Browser Only  |
 | Browser-Paste/go   | Ctrl+N           | Main Browser Only  |
+| Browser-Paste      | Ctrl+V           | MainBrowserOnly    |
+| Browser-Cut        | Ctrl+Del         | MainBrowserOnly    |
