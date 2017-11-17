@@ -1,33 +1,17 @@
-*Subject to change*
-
-Enter = Navigate
-
-~~ctrl + S = Save Page~~ **Removed**
-
-~~Ctrl + P = Print Preview~~ **Removed**
-
-Ctrl + Shift + S = Settings
-
-ALT+ F = Forward *Tweak Due to a issue with another shortcut native to the browser wrapper, I changed the Shortcut*
-
-Ctrl + B = Backward
-
-Ctrl + Tab = New tab
-
-Ctrl + Alt + R = Refresh *Pending another change*
-
-~~Ctrl + E = Stop~~ **Removed**
-
-Ctrl + F = FullScreen
-
-Ctrl + Shift + E = Exit FullScreen
-
-Ctrl + Alt + F = Save Site To Favorites
-
-Ctrl + Shift + F = Manage Favorites
-
-*BeffsEasyCapture*
-
- CTRL+Shift+C= Capture
-
- Alt+Shift+S = Save
+|        Task        |     ShortCut     |      Location      |
+|:------------------:|:----------------:|:------------------:|
+|      Navigate      |       Enter      |      Browsing      |
+|    Open Settings   |  Ctrl+ Shift + S |  MainBrowser Only  |
+|       Forward      |       Alt+F      |      Browsing      |
+|        Back        |     Ctrl + B     |      Browsing      |
+|       New Tab      |    Ctrl + Tab    |      Browsing      |
+|       Refresh      |  Ctrl + Alt + R  |      Browsing      |
+|     Full Screen    |     Ctrl + F     |      Browsing      |
+|   Exit Fullscreen  | Ctrl + Shift + E |      Browsing      |
+|    Save Favorite   |  Ctrl + Alt + F  |  Main Browser Only |
+|  Launch Favorites  | Ctrl + Shift + F |  Main Browser Only |
+|   Capture Screen   |   Ctrl+Shift+C   |  BeffsEasyCapture  |
+|    Save Capture    |    Alt+Shift+S   |  BeffsEasyCapture  |
+| Browser-Select All | Alt+A            | Main Browser Only  |
+| Browser-Copy       | Ctrl+C           | Main Browser Only  |
+| Browser-Paste/go   | Ctrl+N           | Main Browser Only  |
