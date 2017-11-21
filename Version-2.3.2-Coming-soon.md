@@ -2,7 +2,11 @@
 
 This release is re-scheduled to be launched in December, this is due to lack of time.  
 
-*Understand this release has not began development, and these just pre-notes.*
+*Finalizing Stages*
+
+I will be working the next couple days to begin Finalizing this release. This is the last planned release for 2017, and 2.4.0 will be released sometime in January when time allows. 
+
+
 
 **Extra Notes:**
 
