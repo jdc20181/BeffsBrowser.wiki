@@ -4,7 +4,7 @@ This release is re-scheduled to be launched in December, this is due to lack of 
 
 *Finalizing Stages*
 
-I will be working the next couple days to begin Finalizing this release. This is the last planned release for 2017, and 2.4.0 will be released sometime in January when time allows. 
+About 75% completed, doing some last checks to make sure everything is stable. Once everything is all good to go and works, it will be released. Expected Release time is in December.
 
 
 
