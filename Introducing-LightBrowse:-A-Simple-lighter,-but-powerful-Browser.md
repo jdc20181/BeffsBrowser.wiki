@@ -41,3 +41,10 @@ Minimum OS: Light Browse is starting with a Newer framework meaning compatibilit
 
 StartPage: A New version of Startpage called LightPage, will work similar to Startpage without custom sites. You will have several quick sites to choose from. 
 
+**Links**
+
+- [Download](http://beffsbrowser.tk/LightBrowse/Download.html)
+
+- [Website](http://beffsbrowser.tk/LightBrowse/)
+
+- [GitHub](https://github.com/jdc20181/LightBrowse)
