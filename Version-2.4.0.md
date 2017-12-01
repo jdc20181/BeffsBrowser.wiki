@@ -25,3 +25,11 @@ WARNING: This is all for informational purposes only,once the final 2.3 release 
 
 
 - Bug Fixes, and issues will also be addressed. 
+
+- Help Center Updates
+  - Updating UI
+  - Adding New Help Guide with common issues and ways to resolve. 
+  - Adding Safe-Restore, resetting BeffsBrowser to defaults with select settings and data, to resolve common issues. 
+  
+
+
