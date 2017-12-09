@@ -6,6 +6,8 @@ This release is re-scheduled to be launched in December, this is due to lack of 
 
 About 75% completed, doing some last checks to make sure everything is stable. Once everything is all good to go and works, it will be released. Expected Release time is in December.
 
+Working on final testing, this should take less than 2 weeks. 
+
 
 
 **Extra Notes:**
