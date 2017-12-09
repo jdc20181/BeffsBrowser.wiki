@@ -32,4 +32,5 @@ WARNING: This is all for informational purposes only,once the final 2.3 release 
   - Adding Safe-Restore, resetting BeffsBrowser to defaults with select settings and data, to resolve common issues. 
   
 
-
+- Addressing solutions to a previous issue, that was temporarily resolved. 
+  - Issue [27](https://github.com/jdc20181/BeffsBrowser/issues/27)
