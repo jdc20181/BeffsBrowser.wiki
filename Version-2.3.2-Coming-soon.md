@@ -76,3 +76,5 @@ About 75% completed, doing some last checks to make sure everything is stable. O
 - Addressing an issue with URL Texts always going to lowercase, resulting in errors such as Error 404 pages. 
   - Removing any code that forces the text to lowercase until a solution is found this of course will need to be examined, and tested before performed. 
 
+- Bug: Search Engine settings
+  - A bug related to search engine settings has been resolved. 
