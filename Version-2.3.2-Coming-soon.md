@@ -81,7 +81,7 @@ Working on final testing, this should take less than 2 weeks.
 - Bug: Search Engine settings
   - A bug related to search engine settings has been resolved. 
 
-- Optomizing Resources
+- Optimizing Resources
   - Reducing the number of images that is compiled reducing the Application size. 
   - Fixing TickBoxes to use a reduced Size image, rather than a non-blended color.
  
