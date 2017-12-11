@@ -1,13 +1,6 @@
-**Winter Release** 
+**Released!**
 
-This release is re-scheduled to be launched in December, this is due to lack of time.  
-
-*Finalizing Stages*
-
-About 75% completed, doing some last checks to make sure everything is stable. Once everything is all good to go and works, it will be released. Expected Release time is in December.
-
-Working on final testing, this should take less than 2 weeks. 
-
+Version 2.3.2 has been released and is ready for download!
 
 
 **Extra Notes:**
@@ -29,11 +22,6 @@ Working on final testing, this should take less than 2 weeks.
    - Read Only viewing of process list. 
    - Bandwidth Test using SpeedTest API (from my SpeedTest project - Early Beta)
    
-
-
-- Installer information updates
-  - Adding Website URL 
-  - Adding Discord Server link. 
 
 - EasyNotes New Features
   - Autosave, Saves with random name "DocumentRandomString" You can always rename it
