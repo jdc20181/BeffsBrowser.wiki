@@ -1,12 +1,11 @@
 **Version 2.4.0 Planning**
 
-WARNING: This is all for informational purposes only,once the final 2.3 release is out, I will give confirmation of what will have time to make it into the 2.4.0 release. 
 
 **Notes**
 
 - Release will be January 2018 (hopefully sooner!)
 
-- Release will be focused on features. 
+- Release will be focused on features & Fixes/Improvements
 
 - Release will address major issues, and minor ones too 
 
@@ -22,7 +21,7 @@ WARNING: This is all for informational purposes only,once the final 2.3 release 
 - MainBrowser
   - Restore Browser is getting some updates to the core it runs on. 
   - Making adjustments to the navigation process to reduce errors with valid websites. 
-
+  - Quck-Fixes to make the browsing in BB smoothe. 
 
 - Bug Fixes, and issues will also be addressed. 
 
@@ -34,3 +33,28 @@ WARNING: This is all for informational purposes only,once the final 2.3 release 
 
 - Addressing solutions to a previous issue, that was temporarily resolved. 
   - Issue [27](https://github.com/jdc20181/BeffsBrowser/issues/27)
+
+- Updates Dialog Changes
+  - Checks for them automatically upon opening (removes the button)
+  - Reducing the Size
+
+- Settings Updates
+  - Automatic Updates are here! (Sort of!) 
+  - Smoothing things out in the UI department!
+  - Fonts & Sizing settings (See Below)
+    
+
+
+- UI Fixes! 
+  - Reducing the number of images used for UI by using a single image in Resources this can help reduce application size. 
+  - Improving Text Sizes and fonts, will be used more standardized fonts and sizing, this can be turned off in settings. 
+
+
+
+**Font & Sizing Settings**
+
+You will have (3) options to choose from; Classic, Standard, Enhanced. 
+
+Classic refers to the current fonts and sizes used in BB, Standard will be a improved quality in the readability of the application, and Enhanced will make text Extra large with Simple font settings. 
+
+
