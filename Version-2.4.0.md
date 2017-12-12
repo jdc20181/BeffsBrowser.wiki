@@ -17,7 +17,8 @@
 - EasyNotes Updates:
   - Adding more file formats, you can save in ODT,RTF, and TXT. 
   - Adjusting Darkmode. 
- 
+  
+
 - MainBrowser
   - Restore Browser is getting some updates to the core it runs on. 
   - Making adjustments to the navigation process to reduce errors with valid websites. 
@@ -40,10 +41,19 @@
   - Fonts & Sizing settings (See Below)
     
 
-
 - UI Fixes! 
   - Reducing the number of images used for UI by using a single image in Resources this can help reduce application size. 
   - Improving Text Sizes and fonts, will be used more standardized fonts and sizing, this can be turned off in settings. 
+
+
+- Safe-Restore Stability Fixes
+  - Tweaked some processes, including adding a timer to complete certain tasks. 
+  - Updated some of the core components, to make it more smoothe. 
+
+
+
+
+
 
 
 
@@ -52,5 +62,3 @@
 You will have (3) options to choose from; Classic, Standard, Enhanced. 
 
 Classic refers to the current fonts and sizes used in BB, Standard will be a improved quality in the readability of the application, and Enhanced will make text Extra large with Simple font settings. 
-
-
