@@ -62,3 +62,8 @@
 You will have (3) options to choose from; Classic, Standard, Enhanced. 
 
 Classic refers to the current fonts and sizes used in BB, Standard will be a improved quality in the readability of the application, and Enhanced will make text Extra large with Simple font settings. 
+
+*Note*
+
+
+Making progress on changing from individual images to using resources, last changed was Check for updates
