@@ -73,3 +73,8 @@ Version 2.3.2 has been released and is ready for download!
   - Reducing the number of images that is compiled reducing the Application size. 
   - Fixing TickBoxes to use a reduced Size image, rather than a non-blended color.
  
+- Help Center Updates
+  - Updating UI
+  - Adding New Help Guide with common issues and ways to resolve. 
+  - Adding Safe-Restore, resetting BeffsBrowser to defaults with select settings and data, to resolve common issues. 
+  - Note: This was not meant to be released yet, but it was completed before the release, so I went ahead and kept it, use at your own risk as it may not be stable. 
