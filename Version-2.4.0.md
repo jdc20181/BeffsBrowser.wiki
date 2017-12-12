@@ -25,11 +25,7 @@
 
 - Bug Fixes, and issues will also be addressed. 
 
-- Help Center Updates
-  - Updating UI
-  - Adding New Help Guide with common issues and ways to resolve. 
-  - Adding Safe-Restore, resetting BeffsBrowser to defaults with select settings and data, to resolve common issues. 
-  
+
 
 - Addressing solutions to a previous issue, that was temporarily resolved. 
   - Issue [27](https://github.com/jdc20181/BeffsBrowser/issues/27)
