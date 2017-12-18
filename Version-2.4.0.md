@@ -12,7 +12,7 @@
 **Features**
 
 - EasyCapture Updates
-  - Want to change the image format? Great news in this update I am adding settings to reflect the options of changing to other file formats. Supported formats: Png,Jpg,TIF. **GIF is NOT supported. **
+  - Want to change the image format? Great news in this update I am adding settings to reflect the options of changing to other file formats. Supported formats: Png,Jpg,TIF. **GIF is NOT supported.**
   
 - EasyNotes Updates:
   - Adding more file formats, you can save in ODT,RTF, and TXT. 
