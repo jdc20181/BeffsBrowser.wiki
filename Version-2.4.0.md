@@ -63,6 +63,15 @@ You will have (3) options to choose from; Classic, Standard, Enhanced.
 
 Classic refers to the current fonts and sizes used in BB, Standard will be a improved quality in the readability of the application, and Enhanced will make text Extra large with Simple font settings. 
 
+**Automatic-Updates**
+
+Automatic Updates have arrived, however unlike the major browsers, updates will never be forced. Ever. It is important you are recieving the updates however, so to make things easier, I am adding in the Updates. 
+
+Auto-Updates, will be on a timer, after about 30 seconds, you will be prompt to install the new updates if there are any, if not you will receive a "You are up to date enjoy browsing!" This will show once and close automatically after 2-3 seconds. This process will be added over the course of several updates including a setting to turn this off completely. Remember, cancelling the update will cancel for that session, and will delay from showing it again for 24 hours. 
+
+
+
+
 *Note*
 
 
