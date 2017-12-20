@@ -1,44 +1,32 @@
-**Updated for Version 2.0**
-
-
 **System Requirements**
 
- **Minimum**
-
-**Windows 7**
-
-Yes! BeffsBrowser is compatible with Windows 7, as long as you have all the other requirements, only a select few users may experience issues when installing on Windows 7, if you are using the latest update it should work without fail.
-
-
-**Windows .NET Framework 4.5.0 OR newer**
-
-4.5 has always been used in the development of BeffsBrowser, you should have that or a newer version (with backwards compatibility) to use BeffsBrowser. 
-
-
-**Computer Specifics**
-
-*350 MB of storage space + 500MB for data storage (See below for details)*
-
-350MB is slightly higher only because there is more dependencies included in the installation than previously. This may need to be boosted again before release depending how much space it takes up. 
-
-500MB is the least I can say that is required to store data, if you only browse a few times a week you can get by on KB instead of MB but for a general overview its good to ahve this much space open.
-
-*1GB of Ram*
-
-This is what gives your videos, games, photos and more the quality you deserve. Using less RAM is what ALL of us want that is why BB is developed using LESS Ram than other big-time Browsers.
 
 
 
-**Reccomended**
 
-Just Reccomended Numbers for better performance!
-
-
-Windows 8 or newer
-
-350MB of storage space for the application and 1Gb for data storage (Favorites, History etc)
-
-4 GB of Ram or larger
+|      Spec      |              Min              |        Reccomended       |
+|:--------------:|:-----------------------------:|:------------------------:|
+|    HD Space    |             200 MB            |      350MB  - 500MB      |
+| .NET Framework |          4.5 or newer         | 4.6.0 (Coming in V. 3.0) |
+|       RAM      |             1 GB              |      4 GB or higher      |
+|       OS       | Windows 7 with SP1 or greater |      Windows 8.1/10      |
 
 
+**HD Space**
+
+BB only needs about 100MB to install alone, however, you need additional space for things like Favorites and History. These are all stored locally and take no more than about 100MB of space. You can get by with 200MB of space but 350-500 MB is reccomended to allow for a lot of browsing and a lot of favorites/bookmarks.
+
+**.NET Framework**
+
+A Framework upgrade is being performed in V. 3.0, and will use 4.6.0 or greater. It has yet to be decided, as there is compatibility checking that will need to be performed before the switch is made. Windows 7 users can use BB with backward compatibility - however, this gets tougher to do in Windows 8/8.1 so make sure you have the newer frameworks installed. 
+
+
+**RAM**
+
+To have a smooth experience with high-resource using processes like Youtube, netflix, etc. It is reccomended to have at least 4GB of RAM, at min, you need 1GB of Ram to run BB without causing issues. 
+
+
+**OS**
+
+Windows 7 SP1 or newer is the minimum, it is reccomended to have Windows 8.1 or Windows 10. 
 
