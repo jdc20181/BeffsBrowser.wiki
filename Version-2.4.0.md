@@ -9,6 +9,12 @@
 
 - Release will address major issues, and minor ones too 
 
+- Windows Vista Users: This is the last supported release for Windows Vista, after V. 2.4.0 BB will no longer be supported with Vista. 
+
+- Windows 7 Users, make sure you have at minimum Service Pack 1 installed. Original Versions of Windows 7 are no longer supported. 
+
+
+
 **Features**
 
 - EasyCapture Updates
