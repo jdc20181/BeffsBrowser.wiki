@@ -50,12 +50,11 @@
 - UI Fixes! 
   - Reducing the number of images used for UI by using a single image in Resources this can help reduce application size. 
   - Improving Text Sizes and fonts, will be used more standardized fonts and sizing, this can be turned off in settings. 
-
+  
 
 - Safe-Restore Stability Fixes
-  - Tweaked some processes, including adding a timer to complete certain tasks. 
   - Updated some of the core components, to make it more smoothe. 
-
+ 
 
 
 
@@ -81,4 +80,4 @@ Auto-Updates, will be on a timer, after about 30 seconds, you will be prompt to 
 *Note*
 
 
-Making progress on changing from individual images to using resources, last changed was Check for updates
+Making progress on changing from individual images to using resources, last changed was Easy Note Settings
