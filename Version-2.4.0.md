@@ -4,6 +4,7 @@
 **Notes**
 
 - Release will be January 2018 (hopefully sooner!)
+  - Target Release Date: January 6th, 2018
 
 - Release will be focused on features & Fixes/Improvements
 
@@ -81,3 +82,7 @@ Auto-Updates, will be on a timer, after about 30 seconds, you will be prompt to 
 
 
 Making progress on changing from individual images to using resources, last changed was Easy Note Settings
+
+**Version 2.4.1**
+
+Version 2.4.1 will be released shortly after 2.4.0, and will include some improvements and new features as well as a few returning features! See the [wiki](https://github.com/jdc20181/BeffsBrowser/wiki/Version-2.4.1)
