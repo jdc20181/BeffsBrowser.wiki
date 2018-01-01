@@ -1,17 +1,31 @@
 *Coming Feb. 2018*
 
-Each release I include some of the future features, as they are a work in progress, Visual studio has no exclusive way to exclude forms and code in general from being compiled, so I have to manually disable access. 
+Each release includes some work-in-progress features that aren't visibily accessible, visual studio don't have a feature to exclude specific forms from compiling, so I have to close off access manually. 
 
-*but why?*
+But that is all about to change, I am going to begin allowing early testing of these features in a AS IS state, some of which may not entirely function. This will be done using a system to keep track of users using the beta system. 
 
-Yea I thought the same, so for the next several versions, there will be a public beta testers mode, soon after I will dual release, with one requiring a serial ID, which will be privately communicated to you via GOOGLE forms sign up. 
 
-Limited email support will be available for those using Beta features. 
+To apply you need to do the following:
 
-YOU MUST:
+- Provide a valid email
 
-- Stay up to date to participate
+- Provide your first name 
 
-- Willing to promptly report issues
+- Consent to recieve a couple of emails, such as confirmation email, and update email no more than a few times a week. 
 
-- Use BeffsBrowser 2-3 times daily to do tasks
+All data in this form is kept confidential, and is secured using Google's SSL and encryption. 
+
+You will not be spammed, and will be able to unsubscribe from email at any given time. 
+
+
+
+
+You need to do the following Daily Tasks to remain in the program:
+
+- Stay updated, you need to always use the latest version during testing periods. 
+
+- Willing to provide detailed reports
+
+- Active in participation
+
+
