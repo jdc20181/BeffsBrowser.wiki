@@ -4,6 +4,9 @@ Each release includes some work-in-progress features that aren't visibily access
 
 But that is all about to change, I am going to begin allowing early testing of these features in a AS IS state, some of which may not entirely function. This will be done using a system to keep track of users using the beta system. 
 
+[Application Form](http://bit.ly/2CnbB8A)
+
+
 
 To apply you need to do the following:
 
