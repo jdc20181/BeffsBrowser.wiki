@@ -4,7 +4,7 @@
 **Notes**
 
 - Release will be January 2018 (hopefully sooner!)
-  - Target Release Date: January 6th, 2018
+  - Target Release Date: January 12th 2018 (No later than 1/18/18!)
 
 - Release will be focused on features & Fixes/Improvements
 
