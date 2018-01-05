@@ -63,7 +63,7 @@ Dual Browsing is coming to BeffsBrowser!
 
 Note:
 
-When enabled your history is automatically cleared for security purposes! 
+When enabled your history is automatically cleared for security purposes! In the future, some settings will be enforced by default to make the feature secure and reliable. These include default search engines, homepages etc. 
 
 **More to come!**
 
