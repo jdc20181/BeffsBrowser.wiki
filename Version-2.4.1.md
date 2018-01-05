@@ -12,7 +12,7 @@ BeffsBrowser is heading closer to V3, with that said there are some much needed 
 
  - Windows 7 
 
- - Windows 8 (NOT reccomended compatible)
+ - Windows 8 (NOT reccomended compatible, 8.1 will remain compatible!)
 
 From my research, Microsoft has "Backward compatibility" meaning if its possible BeffsBrowser may still run on Vista, but it is provided AS IS and not guaranteed, and not all features will work in teh future, due to the under-the-hood upgrades outside of the framework.
 
