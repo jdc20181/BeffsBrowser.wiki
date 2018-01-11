@@ -4,7 +4,7 @@
 **Notes**
 
 - Release will be January 2018 (hopefully sooner!)
-  - Target Release Date: January 12th 2018 (No later than 1/18/18!)
+  - Target Release Date: January 12th is the target date to launch 2.4.0, however if there is any issues in the final build before release, it will be pushed to Febuary 5th, 2018.
 
 - Release will be focused on features & Fixes/Improvements
 
