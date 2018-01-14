@@ -6,6 +6,8 @@
 
 **Compatibility Changes Effective Feb. 1, 2018!**
 
+*note: This has been pushed back due to the 2.4.0 release pushback, expect the compatiblity changes to be effective when 2.4.0 is released, and mandatory with the 2.4.1 release*
+
 BeffsBrowser is heading closer to V3, with that said there are some much needed under-the-hood upgrades needed for many components of BeffsBrowser, in this version I am going to be attempting to upgrade the .NET Framework, effective 2.4.1 the following will become "unsupported" (Read below for details)
 
  - Windows Vista 
