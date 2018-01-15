@@ -30,6 +30,11 @@ This release is a spin-off release of V. 2.4.0, but includes many changes and im
 - Adds Text-Coloring Support  
  - NOTE: This is unsupported when dark-mode is enabled!
 
+- Adds support for more file formats (Previously planned in 2.4.0)
+    -  You can save in ODT,RTF, and TXT. 
+
+
+
 *EasyCapture*
 
 - Begins Compiling support for GIF formats, please note this is in EARLY testing, and can be shelved at any time for further development before publically released. 
@@ -39,6 +44,9 @@ This release is a spin-off release of V. 2.4.0, but includes many changes and im
 - Under the hood upgrades!
   - Security fixes 
   - Faster load times
+
+  - Want to change the image format? Great news in this update I am adding settings to reflect the options of changing to other file formats. Supported formats: Png,Jpg,TIF. **GIF is NOT supported.**
+
 
 *studio Mode*
 
@@ -71,5 +79,7 @@ When enabled your history is automatically cleared for security purposes! In the
 
 
 
+
+  
 
 
