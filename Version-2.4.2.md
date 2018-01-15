@@ -24,7 +24,7 @@ From my research, Microsoft has "Backward compatibility" meaning if its possible
 
 **Features of this release**
 
-This release is a spin-off release of V. 2.4.0, but includes many changes and improvments! 
+This release is a spin-off release of V. 2.4.0, which adds in what didn't make it in the 2.4.0 Release  and includes many changes and improvments! 
 
 *EasyNotes*
 
