@@ -85,4 +85,4 @@ Making progress on changing from individual images to using resources, last chan
 
 **Version 2.4.2**
 
-Version 2.4.2 will be released shortly after 2.4.0, and will include some improvements and new features as well as a few returning features! See the [wiki](https://github.com/jdc20181/BeffsBrowser/wiki/Version-2.4.1)
+Version 2.4.2 will be released shortly after 2.4.0, and will include some improvements and new features as well as a few returning features! See the [wiki](https://github.com/jdc20181/BeffsBrowser/wiki/Version-2.4.2)
