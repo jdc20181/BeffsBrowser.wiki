@@ -3,8 +3,7 @@
 
 **Notes**
 
-- Release Date: Feb. 2018 
-  - Due to lack of time to prepare the final build for release, the release has been pushed to Feb. 2018, an exact date isn't quite clear, however the target date is no later than Feb. 5, 2018. If we pass that deadline Feb. 12th will be the next target date. 
+
 
 
 - Release will be focused on features & Fixes/Improvements
@@ -21,11 +20,11 @@
 
 - EasyCapture Updates
   - Want to change the image format? Great news in this update I am adding settings to reflect the options of changing to other file formats. Supported formats: Png,Jpg,TIF. **GIF is NOT supported.**
-  
+  - Moved to V. 2.4.1
 - EasyNotes Updates:
   - Adding more file formats, you can save in ODT,RTF, and TXT. 
   - Adjusting Darkmode. 
-  
+  - Moved to V. 2.4.1 
 
 - MainBrowser
   - Restore Browser is getting some updates to the core it runs on. 
