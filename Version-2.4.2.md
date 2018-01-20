@@ -78,6 +78,15 @@ Note:
 
 When enabled your history is automatically cleared for security purposes! In the future, some settings will be enforced by default to make the feature secure and reliable. These include default search engines, homepages etc. 
 
+
+**Browser Updates**
+
+- Adding Zoom Features (finally), along with shortcuts
+
+
+
+
+
 **More to come!**
 
 
