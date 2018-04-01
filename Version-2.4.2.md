@@ -28,7 +28,7 @@ This release is a spin-off release of V. 2.4.0, which adds in what didn't make i
 
 *EasyNotes*
 
-- Adds Spell Check
+~~- Adds Spell Check~~
 
 - Adds Text-Coloring Support  
  - NOTE: This is unsupported when dark-mode is enabled!
@@ -40,9 +40,9 @@ This release is a spin-off release of V. 2.4.0, which adds in what didn't make i
 
 *EasyCapture*
 
-- Begins Compiling support for GIF formats, please note this is in EARLY testing, and can be shelved at any time for further development before publically released. 
 
-- Begins adding support for Studio Mode [SEE BELOW]
+
+- Begins adding support for Studio Mode [Coming soon] 
 
 - Under the hood upgrades!
   - Security fixes 
@@ -51,9 +51,7 @@ This release is a spin-off release of V. 2.4.0, which adds in what didn't make i
   - Want to change the image format? Great news in this update I am adding settings to reflect the options of changing to other file formats. Supported formats: Png,Jpg,TIF. **GIF is NOT supported.**
 
 
-*studio Mode*
 
-Previously, I had plans to add a paint-like program to BeffsBrowser, but now instead you will be able to write text, draw and even maybe add some shapes to your screenshots, and maybe even your own pre-saved images, this will come over time!
 
 
 
