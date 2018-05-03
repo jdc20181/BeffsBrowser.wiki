@@ -1,25 +1,9 @@
 **Version 2.4.2**
 
-*Renamed to 2.4.2 due to an issue with the installer*
+*Finalizing Release*
 
+Currently finalizing this release and will have it up very soon!
 
-*EARLY notes could and will change!*
-
-*Mid-Winter Release*
-
-**Compatibility Changes Effective Feb. 1, 2018!**
-
-*note: This has been pushed back due to the 2.4.0 release pushback, expect the compatiblity changes to be effective when 2.4.0 is released, and mandatory with the 2.4.2 release*
-
-BeffsBrowser is heading closer to V3, with that said there are some much needed under-the-hood upgrades needed for many components of BeffsBrowser, in this version I am going to be attempting to upgrade the .NET Framework, effective 2.4.1 the following will become "unsupported" (Read below for details)
-
- - Windows Vista 
-
- - Windows 7 
-
- - Windows 8 (NOT reccomended compatible, 8.1 will remain compatible!)
-
-From my research, Microsoft has "Backward compatibility" meaning if its possible BeffsBrowser may still run on Vista, but it is provided AS IS and not guaranteed, and not all features will work in teh future, due to the under-the-hood upgrades outside of the framework.
 
 
 **Features of this release**
@@ -71,6 +55,8 @@ Dual Browsing is coming to BeffsBrowser!
 
 
 - Merging Private Browsing with Main window BETA TESTING turn on Beta Testing mode via settings
+
+*WIP*
 
 Note:
 
