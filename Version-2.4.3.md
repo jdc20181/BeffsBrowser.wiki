@@ -18,5 +18,11 @@ This update will patch up a few left over bugs, and enable the auto-updating sys
   - Shut-off switch, of course you can turn this off! It is HIGHLY experimental. 
   - Unsafe Site Database BETA (Details coming soon)
   
+- History System updates
+  - Transferring records to XML 
+  - Visual Changes to History including Dates, site titles and more!
+  - Shred History with Ease with a Temp. History system. Set an Expiration date and more!
+  - See [History Storage](https://github.com/jdc20181/BeffsBrowser/wiki/History-Storage)for additional information
+
 
 *Incomplete List*
