@@ -36,7 +36,9 @@ Not gonna be home? No problem! We will silently download the update and have an 
   Need to save data or doing something time consuming, just make it wait! Delay updates up to 5 days at once. After the 5 days is up these will automatically update
 
 
-
+- Unified Browser: Switch to normal to private mode with one instant click! 
+  - This is currently in early stages of testing, private browsing will still be accessible through it's own window, but this is a optional feature you can use instead. 
+  - An indicator will display if you are in private mode.
 
 
 
