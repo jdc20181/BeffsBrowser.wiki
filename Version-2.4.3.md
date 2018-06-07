@@ -19,11 +19,10 @@ This update will patch up a few left over bugs, and enable the auto-updating sys
   - Unsafe Site Database BETA (Details coming soon)
   
 - History System updates
-  - Transferring records to XML 
+ ~~ - Transferring records to XML ~~
   - Visual Changes to History including Dates, site titles and more!
   - Shred History with Ease with a Temp. History system. Set an Expiration date and more!
-  - Legacy Viewer for archived viewing of the old storage of your browsing history, if you wish to disable this, and completely transfer to the new system please clear the history file or Delete it completely, by choosing this in Settings. 
-  - See [History Storage](https://github.com/jdc20181/BeffsBrowser/wiki/History-Storage) for additional information
+  - See [History Storage Updates](https://github.com/jdc20181/BeffsBrowser/wiki/History-Storage-Updates)
   
 - Some Settings will now require administrative approval before changing See [Security Enhancements for 2018](https://github.com/jdc20181/BeffsBrowser/wiki/Security-Enhancements).
 
