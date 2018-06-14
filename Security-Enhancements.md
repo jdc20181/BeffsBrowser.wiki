@@ -7,3 +7,5 @@ BeffsBrowser is PERFECT for small scale businesses, and even schools. However, o
 - Automatically Reset settings when users are through - While this may not be important, it is something that could enhance the next user's experience. This also saves history to an admin viewable file, that you must manually open into the administrative system that runs along side the project. 
 
 *Document incomplete*
+
+**Discontinued**
