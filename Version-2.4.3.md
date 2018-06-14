@@ -19,8 +19,7 @@ This update will patch up a few left over bugs, and enable the auto-updating sys
   - Unsafe Site Database BETA (Details coming soon)
   
 
-  
-- Some Settings will now require administrative approval before changing See [Security Enhancements for 2018](https://github.com/jdc20181/BeffsBrowser/wiki/Security-Enhancements).
+
 
 - Updates Enhancements 
   - Auto-Updates
