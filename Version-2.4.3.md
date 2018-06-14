@@ -40,6 +40,19 @@ Not gonna be home? No problem! We will silently download the update and have an 
   - An indicator will display if you are in private mode.
 
 
+- Addressing a few bugs with several different features 😥 These shouldn't be this way!
+ - Fixed a UI bug, you should now know there is settings for extension types in EasyCapture!
+ - Fixed another UI bug, do you really need two save buttons? 
+ 
+- Updated settings for Easy Capture
+  - Adding Timed capture (BETA) 
+  - Adding a toggle switch for timed capture (just in case you want to disable it for the moment, but keep the settings)
+  - possible test of imgur API. W/ URL generation to clipboard. 
+  
+- EasyNotes updates
+ - More settings
+ - tweaks to autosave system
+ - Testing saving to Google Drive, in beta testing, unsure if it will stick around or make it to the release. 
 
 
 *Incomplete List*
