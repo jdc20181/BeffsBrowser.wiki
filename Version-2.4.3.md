@@ -41,8 +41,8 @@ Not gonna be home? No problem! We will silently download the update and have an 
 
 
 - Addressing a few bugs with several different features 😥 These shouldn't be this way!
- - Fixed a UI bug, you should now know there is settings for extension types in EasyCapture!
- - Fixed another UI bug, do you really need two save buttons? 
+  - Fixed a UI bug, you should now know there is settings for extension types in EasyCapture!
+  - Fixed another UI bug, do you really need two save buttons? 
  
 - Updated settings for Easy Capture
   - Adding Timed capture (BETA) 
@@ -50,9 +50,30 @@ Not gonna be home? No problem! We will silently download the update and have an 
   - possible test of imgur API. W/ URL generation to clipboard. 
   
 - EasyNotes updates
- - More settings
- - tweaks to autosave system
- - Testing saving to Google Drive, in beta testing, unsure if it will stick around or make it to the release. 
+  - More settings
+  - tweaks to autosave system
+  - Testing saving to Google Drive, in beta testing, unsure if it will stick around or make it to the release. 
 
+
+- Dual Browsing is now added and fully enabled, the private window is still there as an option *but will not get anymore updates*
+
+
+**New Settings & Options N' More!**
+
+Now until V. 2.5.0 expect MANY new settings and options to be added, as well as a UI overhaul in response to the changes. 
+
+V. 2.4.3 will bring many of the UI changes, but will look like a construction zone until complete, so be weary of this, and understand there could be bugs. 
+
+Settings will open much faster, in the past there was known issues with settings UI lagging or showing incorrect settings. This should be resolved now.
+
+New Feature: Settings Configuration, with this you can configure based on your device type, e.g. Desktop, laptop, tablet. Most of the processes are already automatic, however some of the settings are manually executed. 
+
+Experimental Settings (low priority) - Testing is what much of this project is and has been since day one, a way for me to adapt my skills and improve. With that said, there will be some experimental settings with low priority in development, one of them has a higher priority, but many others are simply to iffy to say they are stable. 
+
+- Introducing power saver
+    - Saves your battery from draining too quickly, if you are on a laptop, just go to settings and configure as a laptop. 
+    
+- Experimental section for settings has been added. 
+    - Adding a Experimental "do not track" option 
 
 *Incomplete List*
