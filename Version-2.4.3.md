@@ -1,5 +1,15 @@
 **Version 2.4.3**
 
+**Release Date**
+
+Expected: July 15th
+
+Due: August 1st
+
+Expected Delays will push the release back to **No later** than August 1st. However, nothing can ever be predicted, so if more technical obstacles occur the date maybe subject to change.
+
+
+______________________________________________________
 This update will patch up a few left over bugs, and enable the auto-updating system for all users. 
 
 - Adds Auto-Updating integration
