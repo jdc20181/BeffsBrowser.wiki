@@ -71,4 +71,11 @@ Experimental Settings (low priority) - Testing is what much of this project is a
 - Experimental section for settings has been added. 
     - Adding a Experimental "do not track" option 
 
+**Updates to Browser Restore**
+
+Browser Restore was added as part of the update to V 2.0, it is now going to get some much needed updates, and upgrades. 
+See [Feature: Browser Restore](https://github.com/jdc20181/BeffsBrowser/wiki/Feature:-Browser-Restore) for additional details on updates and updates to come.
+
+Updates coming in this release will be outlined in the link given above. In addition in future updates the outlines will be published in that wiki page. 
+
 *Incomplete List*
