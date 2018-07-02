@@ -8,4 +8,8 @@ A few surprises will be awaiting in the Version 2.5 (Fall Release) of BeffsBrows
   - Smoothing things out with a fresh look. Nothing a new coat of paint won't fix.
   - Cleaning up the mess on the browser UI
 
+- Start Up UI Changes
+  - You can now Turn off the start up UI, this will automatically launch the browser and minimize the Start UI. 
+  - Changes to fix the feel.
+
 *More to be released*
