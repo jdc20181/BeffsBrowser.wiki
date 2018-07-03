@@ -88,4 +88,17 @@ See [Feature: Browser Restore](https://github.com/jdc20181/BeffsBrowser/wiki/Fea
 
 Updates coming in this release will be outlined in the link given above. In addition in future updates the outlines will be published in that wiki page. 
 
+
+**Experimental: New History System**
+
+
+A New system has been added, and is in testing. 
+
+
+
+
+
+
+
+
 *Incomplete List*
