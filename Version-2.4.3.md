@@ -89,10 +89,19 @@ See [Feature: Browser Restore](https://github.com/jdc20181/BeffsBrowser/wiki/Fea
 Updates coming in this release will be outlined in the link given above. In addition in future updates the outlines will be published in that wiki page. 
 
 
-**Experimental: New History System**
+**New History Storage System!**
 
+A new system has been tested and is performing well. 
 
-A New system has been added, and is in testing. 
+**Tab Behavior Updates**
+
+- Smooth UI design
+
+- Tab Dragging
+
+- Nav Box updates current Tab's URL immediately, which resolves a few bugs.
+
+- Addressed minor flaws and other bugs
 
 
 
