@@ -104,10 +104,15 @@ A new system has been tested and is performing well.
 - Addressed minor flaws and other bugs
 
 
+**Security Updates**
 
+ - Secure Site Indicator has been added. 
 
+ - Indicator if you are in safe Mode has been added.
 
+ - Several known Security Flaws have been fixed.
 
+ - Security enhancements to FullScreen Mode
 
 
 *Incomplete List*
