@@ -2,7 +2,7 @@
 
 **Release Date**
 
-Expected: July 15th
+Expected: July 15th (delayed by a couple of days)
 
 Due: August 1st
 
@@ -88,6 +88,7 @@ See [Feature: Browser Restore](https://github.com/jdc20181/BeffsBrowser/wiki/Fea
 
 Updates coming in this release will be outlined in the link given above. In addition in future updates the outlines will be published in that wiki page. 
 
+The new system is similar to the new history system, and is being tested currently, in Lightbrowse, this feature could be delayed in this release. 
 
 **New History Storage System!**
 
