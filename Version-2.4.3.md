@@ -115,5 +115,6 @@ A new system has been tested and is performing well.
 
  - Security enhancements to FullScreen Mode
 
+**No More ding dong dinnnnng!**
 
-*Incomplete List*
+Added a fix to where you no longer hear the ding dong dinnnnng from your machine....That was annoying enough!
