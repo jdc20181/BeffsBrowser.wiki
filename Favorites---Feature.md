@@ -9,6 +9,10 @@ Going forward, the feature will be getting upgrades - including a revamp of how 
 **Known issues with the Favs backend Upgrades**
 
 - Creates a NULL reference to tab control add control event, this handles the URL information events. 
+  - Revert to old system
+  
 
 - Doesn't always open tabs. 
 
+- More than one window could create an exception, or cause undesired results. 
+  - Make Favorites window child based. 
