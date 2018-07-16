@@ -52,7 +52,7 @@ Not gonna be home? No problem! We will silently download the update and have an 
 - Updated settings for Easy Capture
   - Adding Timed capture (BETA) 
   - Adding a toggle switch for timed capture (just in case you want to disable it for the moment, but keep the settings)
-  - possible test of imgur API. W/ URL generation to clipboard. 
+  - Testing of the Imgur API is completed and should be making its way in this release!
   
 - EasyNotes updates
   - More settings
