@@ -4,7 +4,7 @@
 
 Expected: July 15th (delayed by a couple of days)
 
-Due: August 1st
+Due: ~~August 1st~~ Pushed to be released in September. More testing is necessary before release. 
 
 Expected Delays will push the release back to **No later** than August 1st. However, nothing can ever be predicted, so if more technical obstacles occur the date maybe subject to change.
 
