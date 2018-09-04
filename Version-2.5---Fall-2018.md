@@ -18,5 +18,7 @@ A few surprises will be awaiting in the Version 2.5 (Fall Release) of BeffsBrows
 
 - Introducing Blu, your personal assistant. 
 
+- User Accounts BETA
+  - Sync to the cloud
 
 *More to be released*
