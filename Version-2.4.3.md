@@ -96,7 +96,7 @@ A new system has been tested and is performing well.
 
 **Tab Behavior Updates**
 
-- Smooth UI design
+- Smooth UI design (more smoothing to come)
 
 - Tab Dragging
 
@@ -114,6 +114,11 @@ A new system has been tested and is performing well.
  - Several known Security Flaws have been fixed.
 
  - Security enhancements to FullScreen Mode
+
+ - Fix for updates, they should be done over a secure connection.
+
+ - Integration of a Safe-Site algorithm is being added. This will warn of insecure sites. 
+ 
 
 **No More ding dong dinnnnng!**
 
