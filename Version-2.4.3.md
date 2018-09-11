@@ -50,7 +50,9 @@ Not gonna be home? No problem! We will silently download the update and have an 
 - Addressing a few bugs with several different features 😥 These shouldn't be this way!
   - Fixed a UI bug, you should now know there is settings for extension types in EasyCapture!
   - Fixed another UI bug, do you really need two save buttons? 
- 
+  - Fixed a bug where if you closed the start up screen it closed the entire app. Instead it will be minimized to your system tray automatically. You can force shutdown via the system tray as well. 
+
+
 - Updated settings for Easy Capture
   - Adding Timed capture (BETA) 
   - Adding a toggle switch for timed capture (just in case you want to disable it for the moment, but keep the settings)
