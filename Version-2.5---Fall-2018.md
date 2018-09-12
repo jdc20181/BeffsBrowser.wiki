@@ -23,4 +23,5 @@ A few surprises will be awaiting in the Version 2.5 (Fall Release) of BeffsBrows
 
 - Automatic Strong Password Generation: Generating and remembering passwords could never be easier. 
  
+- Minor JS Notifications support with a small under the hood upgrade [pending]
 *More to be released*
