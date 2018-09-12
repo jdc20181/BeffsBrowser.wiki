@@ -21,4 +21,6 @@ A few surprises will be awaiting in the Version 2.5 (Fall Release) of BeffsBrows
 - User Accounts BETA
   - Sync to the cloud
 
+- Automatic Strong Password Generation: Generating and remembering passwords could never be easier. 
+ 
 *More to be released*
