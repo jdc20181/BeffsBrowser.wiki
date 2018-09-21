@@ -9,7 +9,7 @@
 |    HD Space    |             200 MB            |      350MB  - 500MB      |
 | .NET Framework |          4.5 or newer         | 4.6.0 (Coming in V. 3.0) |
 |       RAM      |             1 GB              |      4 GB or higher      |
-|       OS       | Windows 7 with SP1 or greater |      Windows 8.1/10      |
+|       OS       | Windows 8.1 |      Windows 10     |
 
 
 **HD Space**
@@ -28,5 +28,9 @@ To have a smooth experience with high-resource using processes like Youtube, net
 
 **OS**
 
-Windows 7 SP1 or newer is the minimum, it is reccomended to have Windows 8.1 or Windows 10. 
+Windows 8.1 is the minimum OS version supported. Windows 7 still will work, but some features may appear broken or unusable. 
 
+
+**NOTICE: Operating System Support**
+
+While BeffsBrowser will work on Windows 7, it is now unsupported. Some features will not work on Windows 7. 
