@@ -2,14 +2,9 @@
 
 **Release Date**
 
-Expected: July 15th (delayed by a couple of days)
+Release Date is now targeted for the first week of October, the technical issues have been sorted out. 
 
-Due: ~~August 1st~~ Pushed to be released in September. More testing is necessary before release. 
-
-Release date is now on Track for October 1st. While I can not guarantee this release date the release is on track in the right direction. 
-
-A Road-Map to plan out features is in the works and will be released sometime Friday evening. (9/7) 
-
+**Note: Windows 7 will no longer be supported with some features**
 
 ______________________________________________________
 This update will patch up a few left over bugs, and enable the auto-updating system for all users. 
