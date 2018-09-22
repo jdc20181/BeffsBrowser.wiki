@@ -2,6 +2,12 @@
 
 A few surprises will be awaiting in the Version 2.5 (Fall Release) of BeffsBrowser. Those will be released closer to time, as they are in development.
 
+
+
+**This release will be close to being released by end of Fall, closer to winter**
+
+
+
 **What to expect**
 
 - A Complete re-write of some of the browser components and systems are on the way.
