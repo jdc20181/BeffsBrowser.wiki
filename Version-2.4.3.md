@@ -2,7 +2,7 @@
 
 **Release Date**
 
-Release Date is now targeted for the first week of October, the technical issues have been sorted out. 
+Release Date is TBD, release is delayed due to more unseen technical issues. 
 
 **Note: Windows 7 will no longer be supported with some features**
 
