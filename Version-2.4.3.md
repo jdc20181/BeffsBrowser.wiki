@@ -122,3 +122,41 @@ A new system has been tested and is performing well.
 **No More ding dong dinnnnng!**
 
 Added a fix to where you no longer hear the ding dong dinnnnng from your machine....That was annoying enough!
+
+
+*Experimental Features:* 
+
+**Set BeffsBrowser as your preferred Browser & More!**
+
+
+**Start BeffsBrowser on startup!**
+
+Development Stage: 
+
+Support for starting BeffsBrowser on startup is currently in a pre-release testing phase.  This feature will be in BETA during the release of V. 2.4.3 
+
+
+By starting up BB on startup of your machine, you can return back to work doing the things you love, or getting right back into that paper that is due tomorrow. Whatever it may be, it will be there when you need it.  This feature will also include quick launch. 
+
+This feature will be controlled through your settings interface. 
+
+NOTE: This feature is intended for Windows 10. While it will work on Windows 7/8/8.1, some of the functionality will be limited. 
+
+
+
+
+
+**Set BB as your default Browser**
+
+Support for setting BeffsBrowser will be rolled out in a later release. 
+
+NOTE: This feature will be limited to support on Windows 10. 
+
+**Details on Release Delay** 
+
+As of now, the delay will be until after November, most likely after the first of the year. 
+
+There is a lot of work that goes into an update. In a normal perfect world I would be working with multiple branches, with multiple compilations, however, BeffsBrowser is only compiled into one release, thus creating a possibility of instability.
+
+With that said, a bug was found, and eliminated by rolling back a couple of the features outlined here, that are meant to make this a product update vs. a performance update.  
+
