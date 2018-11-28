@@ -1,6 +1,6 @@
 **Version 2.5 Coming soon!**
 
-A few surprises will be awaiting in the Version 2.5 (Fall Release) of BeffsBrowser. Those will be released closer to time, as they are in development.
+A few surprises will be awaiting in the Version 2.5 of BeffsBrowser. Those will be released closer to time, as they are in development.
 
 
 
