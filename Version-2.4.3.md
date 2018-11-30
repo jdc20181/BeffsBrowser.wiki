@@ -17,6 +17,9 @@ This update will patch up a few left over bugs, and enable the auto-updating sys
 
 - UI Updates 
 
+- Adds new Settings Navigation
+  - Organized settings, by category. Find all your settings in one convenient location! (Each feature will still open the respective settings page)
+
 - Fixing incomplete features, broken buttons, and dead ends. 
 
 - Adding Security Rules (Feature Name: SiteSafe)
