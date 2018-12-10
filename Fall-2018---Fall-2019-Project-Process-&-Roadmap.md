@@ -25,18 +25,18 @@ This Fall (2018)
 
 - Imgur API integration with EasyCapture 
 
--  Cloud Storage integration (Google Drive, OneCloud etc.)
 
-- User Accounts (Cloud Data Management)
+
 
 
 
 Next Year (2019):
 
-- Initial Release of BeffsBrowser Mobile 
+- Initial Release of BeffsBrowser Mobile [DELAYED]
 
--  Change over to C# 
+-  Change over to C# [CANCELLED]
 
--  Change over to WPF 
+-  Change over to WPF [CANCELLED]
 
+-  Cloud Storage integration (Google Drive, OneCloud etc.)
 All items listed are subject to change and highlights for latest information about new features look at the version release notes. 
