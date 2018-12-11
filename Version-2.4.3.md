@@ -159,3 +159,16 @@ There is a lot of work that goes into an update. In a normal perfect world I wou
 
 With that said, a bug was found, and eliminated by rolling back a couple of the features outlined here, that are meant to make this a product update vs. a performance update.  
 
+
+**START PAGE IS BEING DISCONTINUED IMPORTANT!** 
+
+Effective Immediately, StartPage is being discontinued. This feature is being rebuilt to load directly from BB, this will significantly reduce bandwidth usage, as well as helping provide a handler for offline status. 
+
+
+**Bugs & Known Issues**
+
+- Browser Performance, is significantly slower, this is due to all of the extra processing, determining if a secure connection is being established. Pages that do not have HTTPS are most noted to have this issue. [Low Priority] 
+
+- StartPage's Domain has expired. Freenom is causing an issue with anti virus thinking its a malware link. Do not be alarmed. 
+
+- Issue with how Minimizing the Start Menu of BB is handled, it is still being shown. This issue is unknown, and is being investigated. (Windows 10)
