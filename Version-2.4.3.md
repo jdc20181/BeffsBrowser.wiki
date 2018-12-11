@@ -22,14 +22,10 @@ This update will patch up a few left over bugs, and enable the auto-updating sys
 
 - Fixing incomplete features, broken buttons, and dead ends. 
 
-- Adding Security Rules (Feature Name: SiteSafe)
+- Adding Security Rules
   - HTTPS enforcement
   - Pop-Up Blocker, please note this may cause issues with youtube and other sites that open things into a module window. 
-  - Shut-off switch, of course you can turn this off! It is HIGHLY experimental. 
-  - Unsafe Site Database BETA (Details coming soon)
-  
-
-
+  - Added a Beta feature, where even if you type in http if a https connection exists, you will be redirected. [Tested]
 
 - Updates Enhancements 
   - Auto-Updates
