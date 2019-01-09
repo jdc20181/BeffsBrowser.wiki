@@ -14,7 +14,7 @@ Below it is listed when The versions are ended. For Windows 7 its only for the o
 | OS Version | Supported     | Last Supported Version |
 |------------|---------------|------------------------|
 | Vista      | No            | Version 2.4           |
-| 7          | Yes, with SP1 |  No SP 1? Non-SP1 ends V2.5|
+| 7          | No | V2.4.3|
 | 8.1 (8 should be compatible but 8.1 is reccomended)      | Yes           |  -                |
 | 10         | Yes           |        -                |
 
