@@ -4,6 +4,8 @@
 
 Release Date is TBD, release is delayed due to more unseen technical issues. 
 
+The Update is now on track and should be ready in early February!
+ 
 **Note: Windows 7 will no longer be supported with some features**
 
 ______________________________________________________
@@ -172,3 +174,14 @@ Effective Immediately, StartPage is being discontinued. This feature is being re
 - StartPage's Domain has expired. Freenom is causing an issue with anti virus thinking its a malware link. Do not be alarmed. 
 
 - Issue with how Minimizing the Start Menu of BB is handled, it is still being shown. This issue is unknown, and is being investigated. (Windows 10)
+
+
+**Migration to new History Storage**
+
+
+The migration to XML is under way, please note this system is in Beta, and will still be working with the old system. 
+
+If you wish to opt out of the old storage system and understand the risks, you can do so by choosing the one time migration process in the history management panel. 
+
+
+For Complete details read [History Management Migration](https://github.com/jdc20181/BeffsBrowser/wiki/History-Storage-&-Management-Migration)
