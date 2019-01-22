@@ -11,6 +11,10 @@ The Update is now on track and should be ready in early February!
 ______________________________________________________
 This update will patch up a few left over bugs, and enable the auto-updating system for all users. 
 
+
+- Error Handling BETA
+  - Error Handling of HTTPS enforcement.
+
 - Open links into new tabs [beta]
 
 - Adds Auto-Updating integration
