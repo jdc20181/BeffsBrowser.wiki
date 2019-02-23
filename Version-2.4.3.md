@@ -5,12 +5,19 @@
 Release Date is TBD, release is delayed due to more unseen technical issues. 
 
 The Update is now on track and should be ready in early February!
- 
+
+
+After a few delays, the release will be ready Monday, Feb 23. if all final testing goes well. 
+
+
 **Note: Windows 7 will no longer be supported with some features**
 
 ______________________________________________________
 This update will patch up a few left over bugs, and enable the auto-updating system for all users. 
 
+
+- Added fixes for the http/https/search integration
+  - Unexpected result if you do not type http/https, instead it should automatically detect if the value is valid. 
 
 - Error Handling BETA
   - Error Handling of HTTPS enforcement.
