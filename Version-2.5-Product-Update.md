@@ -22,12 +22,13 @@ A few surprises will be awaiting in the Version 2.5 of BeffsBrowser. Those will 
 - Addressing inability to open links in new tabs 
 - Redesigning Context Menus. 
 
-- Introducing Blu, your personal assistant. 
-
-- User Accounts BETA
-  - Sync to the cloud
 
 - Automatic Strong Password Generation: Generating and remembering passwords could never be easier. 
  
 - Minor JS Notifications support with a small under the hood upgrade [pending]
+
+- Website Data Center
+  - Displays the number of links, images, and other types of elements, this can be used for diagnostics if a page is not loaded correctly. 
+  - Coming soon: Element Blocker,block ads, popups and other annoying widgets. 
+
 *More to be released*
