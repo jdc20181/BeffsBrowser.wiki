@@ -10,6 +10,8 @@ The Update is now on track and should be ready in early February!
 After a few delays, the release will be ready Monday, Feb 23. if all final testing goes well. 
 
 
+
+
 **Note: Windows 7 will no longer be supported with some features**
 
 ______________________________________________________
