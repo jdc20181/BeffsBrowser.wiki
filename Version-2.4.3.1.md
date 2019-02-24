@@ -1,0 +1,13 @@
+This release is a patch release to touch up and finish up what is missing or broken in the 2.4.3 release. This release should be ready faster. Some features may get rolled back in this release as well. 
+
+- Fixes to navigation related issues
+
+- Fixes to UI
+
+- Fixes for auto updating (should be working now)
+
+- Added a fix for windows feedback noise (The ding)
+
+- Added fixes for navigation speed (Was getting to be a bit slow)
+
+*To be updated*
