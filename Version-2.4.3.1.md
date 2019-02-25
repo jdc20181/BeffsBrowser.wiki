@@ -10,4 +10,5 @@ This release is a patch release to touch up and finish up what is missing or bro
 
 - Added fixes for navigation speed (Was getting to be a bit slow)
 
+- Added a legacy notice to legacy Private browsing
 *To be updated*
