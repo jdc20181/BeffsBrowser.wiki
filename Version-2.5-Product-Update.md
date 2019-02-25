@@ -18,8 +18,8 @@ A few surprises will be awaiting in the Version 2.5 of BeffsBrowser. Those will 
   - You can now Turn off the start up UI, this will automatically launch the browser and minimize the Start UI. 
   - Changes to fix the feel.
 
-- Addressing unexpected behavior with URLs without 'https://'  
-- Addressing inability to open links in new tabs 
+- Addressing unexpected behavior with URLs without 'https://'  (Fixed in 2.4.3.1)
+- Addressing inability to open links in new tabs (Fixed in 2.4.3.1)
 - Redesigning Context Menus. 
 
 
