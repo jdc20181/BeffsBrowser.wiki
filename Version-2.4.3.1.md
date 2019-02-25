@@ -1,6 +1,7 @@
 This release is a patch release to touch up and finish up what is missing or broken in the 2.4.3 release. This release should be ready faster. Some features may get rolled back in this release as well. 
 
 - Fixes to navigation related issues
+  - Issue is narrowed down to CloudFlare and related services with enforced https redirect. 
 
 - Fixes to UI
 
@@ -11,5 +12,11 @@ This release is a patch release to touch up and finish up what is missing or bro
 - Added fixes for navigation speed (Was getting to be a bit slow)
 
 - Added a legacy notice to legacy Private browsing
+
+- Added fixes for Legacy ScreenCapture
+
+- Optimized the new Imgur upload enabled Screen-Capture.  
+
+
 
 *To be updated*
