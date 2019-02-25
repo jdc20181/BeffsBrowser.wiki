@@ -16,6 +16,7 @@ This release is a patch release to touch up and finish up what is missing or bro
 - Added fixes for Legacy ScreenCapture
 
 - Optimized the new Imgur upload enabled Screen-Capture.  
+  - Added ability to copy links, with link shown. 
 
 - Addressing unexpected behavior with URLs without 'https://'  
 
