@@ -17,6 +17,8 @@ This release is a patch release to touch up and finish up what is missing or bro
 
 - Optimized the new Imgur upload enabled Screen-Capture.  
 
+- Addressing unexpected behavior with URLs without 'https://'  
 
+- Addressing inability to open links in new tabs 
 
 *To be updated*
