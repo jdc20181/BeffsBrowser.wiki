@@ -22,4 +22,7 @@ This release is a patch release to touch up and finish up what is missing or bro
 
 - Addressing inability to open links in new tabs 
 
+- Makes the switch to the new History Storage
+  - Adds a migration option. 
+ 
 *To be updated*
