@@ -2,13 +2,11 @@
 
 **Release Date**
 
-Release Date is TBD, release is delayed due to more unseen technical issues. 
+Released. 
 
-The Update is now on track and should be ready in early February!
+**Unstable Release warning**  
 
-
-After a few delays, the release will be ready Monday, Feb 23. if all final testing goes well. 
-
+Due to some issues with this release it has been marked as a pre-release. It is very unstable and has quite a few bugs that were not found in testing and only discovered after producing the release. 
 
 
 
