@@ -1,3 +1,5 @@
+**This wiki page is out of date or no longer relevant** 
+
 *Please either use the Github Issues or the Report Bugs feature under the help menu in Beffsbrowser*
 
 
