@@ -1,6 +1,6 @@
 *Please either use the Github Issues or the Report Bugs feature under the help menu in Beffsbrowser*
 
-For license questions - you can create a issue here on github - if you need to know what the license is - its Mozilla Public License Version 2.0 -
+
 
 *Please allow 24-48 hours for a response, sending multiple reports regarding the same issue will only take me longer to sort thanks!*
 
